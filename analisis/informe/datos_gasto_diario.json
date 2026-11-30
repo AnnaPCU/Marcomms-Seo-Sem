@@ -1,8 +1,2393 @@
 {
- "desde": "2026-11-09",
- "hasta": "2026-11-11",
- "generado": "2026-11-12T14:44:56",
+ "desde": "2026-11-01",
+ "hasta": "2026-11-29",
+ "generado": "2026-11-30T17:15:03",
  "filas": [
+  {
+   "ads_id": "24256799941",
+   "campana": "CU Argentina - Agro sostentible - Search",
+   "fecha": "2026-11-01",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 2,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24251193083",
+   "campana": "CU Argentina - Agroexportación - Search",
+   "fecha": "2026-11-01",
+   "coste": 511.19,
+   "clics": 2,
+   "impresiones": 12,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24256799947",
+   "campana": "CU Argentina - Cadena de Custodia - Search",
+   "fecha": "2026-11-01",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 1,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24256799950",
+   "campana": "CU Argentina - GHG - Search",
+   "fecha": "2026-11-01",
+   "coste": 1834.24,
+   "clics": 1,
+   "impresiones": 12,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24256799944",
+   "campana": "CU Argentina - Industria - Search",
+   "fecha": "2026-11-01",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 11,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24052475400",
+   "campana": "CU Canada - Canada Gap - Search",
+   "fecha": "2026-11-01",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 5,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24052475415",
+   "campana": "CU Canada - Forestry - Search",
+   "fecha": "2026-11-01",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 4,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24052475409",
+   "campana": "CU Canada - GLOBALG.A.P. - Search",
+   "fecha": "2026-11-01",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 4,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24052475277",
+   "campana": "CU Canada - Smeta - Search",
+   "fecha": "2026-11-01",
+   "coste": 2381.92,
+   "clics": 1,
+   "impresiones": 2,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321047",
+   "campana": "CU Canada- Aqua / Fisheries - Search",
+   "fecha": "2026-11-01",
+   "coste": 1308.69,
+   "clics": 1,
+   "impresiones": 1,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321086",
+   "campana": "CU España - Bioenergia - Search",
+   "fecha": "2026-11-01",
+   "coste": 2606.79,
+   "clics": 1,
+   "impresiones": 1,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321059",
+   "campana": "CU España - Biomasa - Search",
+   "fecha": "2026-11-01",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 1,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321098",
+   "campana": "CU España - CAEs - Search",
+   "fecha": "2026-11-01",
+   "coste": 2080.34,
+   "clics": 2,
+   "impresiones": 38,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321092",
+   "campana": "CU España - Forestal - Search",
+   "fecha": "2026-11-01",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 11,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24052475271",
+   "campana": "CU España - IFS - SEARCH",
+   "fecha": "2026-11-01",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 13,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321083",
+   "campana": "CU España - Plasticos - Search",
+   "fecha": "2026-11-01",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 2,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321074",
+   "campana": "CU España - Smeta - Search",
+   "fecha": "2026-11-01",
+   "coste": 1920.8,
+   "clics": 1,
+   "impresiones": 1,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321089",
+   "campana": "CU España - Textile - Search",
+   "fecha": "2026-11-01",
+   "coste": 754.6,
+   "clics": 1,
+   "impresiones": 25,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321068",
+   "campana": "CU Portugal - Bioenergia - Search",
+   "fecha": "2026-11-01",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 5,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24164537216",
+   "campana": "CU United States - Organic - USDA NOP - Search",
+   "fecha": "2026-11-01",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 17,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24231149722",
+   "campana": "PCU - Argentina - ISO 27001 - Search",
+   "fecha": "2026-11-01",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 4,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24231149731",
+   "campana": "PCU - España - Competidores ISO 27001 - Search",
+   "fecha": "2026-11-01",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 1,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24231149728",
+   "campana": "PCU - España - ISO 27001 - Search",
+   "fecha": "2026-11-01",
+   "coste": 1214.02,
+   "clics": 2,
+   "impresiones": 43,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321071",
+   "campana": "PS Argentina - Bioenergia / Biocombustibles - Search",
+   "fecha": "2026-11-01",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 9,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321056",
+   "campana": "PS Argentina - SuSe - ESG / Reportes - Search",
+   "fecha": "2026-11-01",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 1,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24052475412",
+   "campana": "PS Argentina - SuSe - Huella de agua - Search",
+   "fecha": "2026-11-01",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 2,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321044",
+   "campana": "PS Argentina - SuSe - Huella de carbono / GEI - Search",
+   "fecha": "2026-11-01",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 16,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321053",
+   "campana": "PS Argentina - SuSo - Agricultura regenerativa- Search",
+   "fecha": "2026-11-01",
+   "coste": 1106.75,
+   "clics": 2,
+   "impresiones": 31,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24052475406",
+   "campana": "PS Argentina - SuSo - Trazabilidad / EUDR - Search",
+   "fecha": "2026-11-01",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 2,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24256799941",
+   "campana": "CU Argentina - Agro sostentible - Search",
+   "fecha": "2026-11-02",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 16,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24251193083",
+   "campana": "CU Argentina - Agroexportación - Search",
+   "fecha": "2026-11-02",
+   "coste": 2425.15,
+   "clics": 10,
+   "impresiones": 175,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24256799938",
+   "campana": "CU Argentina - Biocombustible - Search",
+   "fecha": "2026-11-02",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 21,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24256799947",
+   "campana": "CU Argentina - Cadena de Custodia - Search",
+   "fecha": "2026-11-02",
+   "coste": 2970.18,
+   "clics": 2,
+   "impresiones": 22,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24256799950",
+   "campana": "CU Argentina - GHG - Search",
+   "fecha": "2026-11-02",
+   "coste": 942.81,
+   "clics": 1,
+   "impresiones": 45,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24256799944",
+   "campana": "CU Argentina - Industria - Search",
+   "fecha": "2026-11-02",
+   "coste": 3535.44,
+   "clics": 4,
+   "impresiones": 80,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24409220059",
+   "campana": "CU Argentina - Smeta - Search",
+   "fecha": "2026-11-02",
+   "coste": 3742.91,
+   "clics": 1,
+   "impresiones": 8,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24052475400",
+   "campana": "CU Canada - Canada Gap - Search",
+   "fecha": "2026-11-02",
+   "coste": 4022.03,
+   "clics": 1,
+   "impresiones": 5,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24052475415",
+   "campana": "CU Canada - Forestry - Search",
+   "fecha": "2026-11-02",
+   "coste": 8350.0,
+   "clics": 2,
+   "impresiones": 36,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24052475409",
+   "campana": "CU Canada - GLOBALG.A.P. - Search",
+   "fecha": "2026-11-02",
+   "coste": 3954.1,
+   "clics": 1,
+   "impresiones": 50,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24052475277",
+   "campana": "CU Canada - Smeta - Search",
+   "fecha": "2026-11-02",
+   "coste": 1613.92,
+   "clics": 1,
+   "impresiones": 18,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321047",
+   "campana": "CU Canada- Aqua / Fisheries - Search",
+   "fecha": "2026-11-02",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 2,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321086",
+   "campana": "CU España - Bioenergia - Search",
+   "fecha": "2026-11-02",
+   "coste": 1660.58,
+   "clics": 1,
+   "impresiones": 4,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321098",
+   "campana": "CU España - CAEs - Search",
+   "fecha": "2026-11-02",
+   "coste": 1747.94,
+   "clics": 2,
+   "impresiones": 69,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321092",
+   "campana": "CU España - Forestal - Search",
+   "fecha": "2026-11-02",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 22,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24052475274",
+   "campana": "CU España - GMP+ - Search",
+   "fecha": "2026-11-02",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 1,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24052475271",
+   "campana": "CU España - IFS - SEARCH",
+   "fecha": "2026-11-02",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 47,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321074",
+   "campana": "CU España - Smeta - Search",
+   "fecha": "2026-11-02",
+   "coste": 2610.81,
+   "clics": 2,
+   "impresiones": 4,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321089",
+   "campana": "CU España - Textile - Search",
+   "fecha": "2026-11-02",
+   "coste": 899.08,
+   "clics": 1,
+   "impresiones": 24,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321068",
+   "campana": "CU Portugal - Bioenergia - Search",
+   "fecha": "2026-11-02",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 5,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321062",
+   "campana": "CU Portugal - Forestal - Search",
+   "fecha": "2026-11-02",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 6,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321077",
+   "campana": "CU Portugal - Smeta - Search",
+   "fecha": "2026-11-02",
+   "coste": 2335.18,
+   "clics": 1,
+   "impresiones": 29,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321080",
+   "campana": "CU Portugal - Textile - Search",
+   "fecha": "2026-11-02",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 4,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24164537216",
+   "campana": "CU United States - Organic - USDA NOP - Search",
+   "fecha": "2026-11-02",
+   "coste": 29216.39,
+   "clics": 3,
+   "impresiones": 48,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24231149725",
+   "campana": "PCU - Argentina - Competidores ISO 27001 - Search",
+   "fecha": "2026-11-02",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 1,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24231149722",
+   "campana": "PCU - Argentina - ISO 27001 - Search",
+   "fecha": "2026-11-02",
+   "coste": 4155.33,
+   "clics": 4,
+   "impresiones": 92,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24231149731",
+   "campana": "PCU - España - Competidores ISO 27001 - Search",
+   "fecha": "2026-11-02",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 1,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24231149728",
+   "campana": "PCU - España - ISO 27001 - Search",
+   "fecha": "2026-11-02",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 1,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321071",
+   "campana": "PS Argentina - Bioenergia / Biocombustibles - Search",
+   "fecha": "2026-11-02",
+   "coste": 2185.48,
+   "clics": 2,
+   "impresiones": 87,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321050",
+   "campana": "PS Argentina - CeSu - Preparacion para certificaciones - Search",
+   "fecha": "2026-11-02",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 3,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321056",
+   "campana": "PS Argentina - SuSe - ESG / Reportes - Search",
+   "fecha": "2026-11-02",
+   "coste": 2009.86,
+   "clics": 2,
+   "impresiones": 64,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24052475412",
+   "campana": "PS Argentina - SuSe - Huella de agua - Search",
+   "fecha": "2026-11-02",
+   "coste": 874.94,
+   "clics": 1,
+   "impresiones": 36,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321044",
+   "campana": "PS Argentina - SuSe - Huella de carbono / GEI - Search",
+   "fecha": "2026-11-02",
+   "coste": 4137.38,
+   "clics": 4,
+   "impresiones": 181,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24052475403",
+   "campana": "PS Argentina - SuSo - Abastecimiento sostenible - Search",
+   "fecha": "2026-11-02",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 8,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321053",
+   "campana": "PS Argentina - SuSo - Agricultura regenerativa- Search",
+   "fecha": "2026-11-02",
+   "coste": 1326.18,
+   "clics": 3,
+   "impresiones": 283,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24052475406",
+   "campana": "PS Argentina - SuSo - Trazabilidad / EUDR - Search",
+   "fecha": "2026-11-02",
+   "coste": 4047.5,
+   "clics": 1,
+   "impresiones": 6,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24256799941",
+   "campana": "CU Argentina - Agro sostentible - Search",
+   "fecha": "2026-11-03",
+   "coste": 1520.59,
+   "clics": 2,
+   "impresiones": 47,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24251193083",
+   "campana": "CU Argentina - Agroexportación - Search",
+   "fecha": "2026-11-03",
+   "coste": 5251.65,
+   "clics": 25,
+   "impresiones": 420,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24256799938",
+   "campana": "CU Argentina - Biocombustible - Search",
+   "fecha": "2026-11-03",
+   "coste": 2954.77,
+   "clics": 2,
+   "impresiones": 45,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24256799947",
+   "campana": "CU Argentina - Cadena de Custodia - Search",
+   "fecha": "2026-11-03",
+   "coste": 1515.97,
+   "clics": 3,
+   "impresiones": 110,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24256799950",
+   "campana": "CU Argentina - GHG - Search",
+   "fecha": "2026-11-03",
+   "coste": 4992.25,
+   "clics": 5,
+   "impresiones": 89,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24256799944",
+   "campana": "CU Argentina - Industria - Search",
+   "fecha": "2026-11-03",
+   "coste": 2331.74,
+   "clics": 2,
+   "impresiones": 117,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24409220059",
+   "campana": "CU Argentina - Smeta - Search",
+   "fecha": "2026-11-03",
+   "coste": 10068.55,
+   "clics": 3,
+   "impresiones": 7,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24052475400",
+   "campana": "CU Canada - Canada Gap - Search",
+   "fecha": "2026-11-03",
+   "coste": 2897.03,
+   "clics": 1,
+   "impresiones": 20,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24052475415",
+   "campana": "CU Canada - Forestry - Search",
+   "fecha": "2026-11-03",
+   "coste": 9059.47,
+   "clics": 3,
+   "impresiones": 52,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24052475409",
+   "campana": "CU Canada - GLOBALG.A.P. - Search",
+   "fecha": "2026-11-03",
+   "coste": 3593.64,
+   "clics": 1,
+   "impresiones": 24,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24052475277",
+   "campana": "CU Canada - Smeta - Search",
+   "fecha": "2026-11-03",
+   "coste": 2890.83,
+   "clics": 2,
+   "impresiones": 29,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321047",
+   "campana": "CU Canada- Aqua / Fisheries - Search",
+   "fecha": "2026-11-03",
+   "coste": 4523.4,
+   "clics": 2,
+   "impresiones": 10,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321086",
+   "campana": "CU España - Bioenergia - Search",
+   "fecha": "2026-11-03",
+   "coste": 2991.99,
+   "clics": 1,
+   "impresiones": 12,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321059",
+   "campana": "CU España - Biomasa - Search",
+   "fecha": "2026-11-03",
+   "coste": 2349.32,
+   "clics": 1,
+   "impresiones": 4,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321098",
+   "campana": "CU España - CAEs - Search",
+   "fecha": "2026-11-03",
+   "coste": 2921.26,
+   "clics": 4,
+   "impresiones": 98,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321092",
+   "campana": "CU España - Forestal - Search",
+   "fecha": "2026-11-03",
+   "coste": 4477.31,
+   "clics": 2,
+   "impresiones": 100,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24052475274",
+   "campana": "CU España - GMP+ - Search",
+   "fecha": "2026-11-03",
+   "coste": 6742.68,
+   "clics": 1,
+   "impresiones": 8,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24052475271",
+   "campana": "CU España - IFS - SEARCH",
+   "fecha": "2026-11-03",
+   "coste": 4459.29,
+   "clics": 1,
+   "impresiones": 149,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321083",
+   "campana": "CU España - Plasticos - Search",
+   "fecha": "2026-11-03",
+   "coste": 4408.85,
+   "clics": 2,
+   "impresiones": 23,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321074",
+   "campana": "CU España - Smeta - Search",
+   "fecha": "2026-11-03",
+   "coste": 2212.82,
+   "clics": 2,
+   "impresiones": 20,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321089",
+   "campana": "CU España - Textile - Search",
+   "fecha": "2026-11-03",
+   "coste": 4082.37,
+   "clics": 5,
+   "impresiones": 55,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321068",
+   "campana": "CU Portugal - Bioenergia - Search",
+   "fecha": "2026-11-03",
+   "coste": 3943.2,
+   "clics": 1,
+   "impresiones": 11,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321065",
+   "campana": "CU Portugal - Biomasa - Search",
+   "fecha": "2026-11-03",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 4,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321062",
+   "campana": "CU Portugal - Forestal - Search",
+   "fecha": "2026-11-03",
+   "coste": 4217.32,
+   "clics": 1,
+   "impresiones": 5,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321095",
+   "campana": "CU Portugal - Plasticos - Search",
+   "fecha": "2026-11-03",
+   "coste": 4535.02,
+   "clics": 1,
+   "impresiones": 6,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321077",
+   "campana": "CU Portugal - Smeta - Search",
+   "fecha": "2026-11-03",
+   "coste": 4098.0,
+   "clics": 2,
+   "impresiones": 23,
+   "conversiones": 1.0
+  },
+  {
+   "ads_id": "24057321080",
+   "campana": "CU Portugal - Textile - Search",
+   "fecha": "2026-11-03",
+   "coste": 4519.78,
+   "clics": 4,
+   "impresiones": 44,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24164538908",
+   "campana": "CU United States - Organic - PrimusGFS - Search",
+   "fecha": "2026-11-03",
+   "coste": 18403.32,
+   "clics": 1,
+   "impresiones": 2,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24164537216",
+   "campana": "CU United States - Organic - USDA NOP - Search",
+   "fecha": "2026-11-03",
+   "coste": 25134.38,
+   "clics": 3,
+   "impresiones": 33,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24231149725",
+   "campana": "PCU - Argentina - Competidores ISO 27001 - Search",
+   "fecha": "2026-11-03",
+   "coste": 3807.49,
+   "clics": 1,
+   "impresiones": 8,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24231149722",
+   "campana": "PCU - Argentina - ISO 27001 - Search",
+   "fecha": "2026-11-03",
+   "coste": 15619.49,
+   "clics": 14,
+   "impresiones": 297,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24231149731",
+   "campana": "PCU - España - Competidores ISO 27001 - Search",
+   "fecha": "2026-11-03",
+   "coste": 4525.9,
+   "clics": 1,
+   "impresiones": 3,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24231149728",
+   "campana": "PCU - España - ISO 27001 - Search",
+   "fecha": "2026-11-03",
+   "coste": 2271.74,
+   "clics": 2,
+   "impresiones": 9,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321071",
+   "campana": "PS Argentina - Bioenergia / Biocombustibles - Search",
+   "fecha": "2026-11-03",
+   "coste": 4488.2,
+   "clics": 2,
+   "impresiones": 49,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321050",
+   "campana": "PS Argentina - CeSu - Preparacion para certificaciones - Search",
+   "fecha": "2026-11-03",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 27,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321056",
+   "campana": "PS Argentina - SuSe - ESG / Reportes - Search",
+   "fecha": "2026-11-03",
+   "coste": 4490.12,
+   "clics": 3,
+   "impresiones": 58,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24052475412",
+   "campana": "PS Argentina - SuSe - Huella de agua - Search",
+   "fecha": "2026-11-03",
+   "coste": 4078.81,
+   "clics": 1,
+   "impresiones": 13,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321044",
+   "campana": "PS Argentina - SuSe - Huella de carbono / GEI - Search",
+   "fecha": "2026-11-03",
+   "coste": 1307.32,
+   "clics": 2,
+   "impresiones": 345,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24052475403",
+   "campana": "PS Argentina - SuSo - Abastecimiento sostenible - Search",
+   "fecha": "2026-11-03",
+   "coste": 4468.8,
+   "clics": 1,
+   "impresiones": 20,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321053",
+   "campana": "PS Argentina - SuSo - Agricultura regenerativa- Search",
+   "fecha": "2026-11-03",
+   "coste": 2183.19,
+   "clics": 6,
+   "impresiones": 526,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24052475406",
+   "campana": "PS Argentina - SuSo - Trazabilidad / EUDR - Search",
+   "fecha": "2026-11-03",
+   "coste": 1049.65,
+   "clics": 1,
+   "impresiones": 16,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24256799941",
+   "campana": "CU Argentina - Agro sostentible - Search",
+   "fecha": "2026-11-04",
+   "coste": 2966.89,
+   "clics": 3,
+   "impresiones": 34,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24251193083",
+   "campana": "CU Argentina - Agroexportación - Search",
+   "fecha": "2026-11-04",
+   "coste": 8499.35,
+   "clics": 24,
+   "impresiones": 516,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24256799938",
+   "campana": "CU Argentina - Biocombustible - Search",
+   "fecha": "2026-11-04",
+   "coste": 978.28,
+   "clics": 1,
+   "impresiones": 59,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24256799947",
+   "campana": "CU Argentina - Cadena de Custodia - Search",
+   "fecha": "2026-11-04",
+   "coste": 1693.63,
+   "clics": 3,
+   "impresiones": 128,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24256799950",
+   "campana": "CU Argentina - GHG - Search",
+   "fecha": "2026-11-04",
+   "coste": 3581.21,
+   "clics": 3,
+   "impresiones": 20,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24256799944",
+   "campana": "CU Argentina - Industria - Search",
+   "fecha": "2026-11-04",
+   "coste": 2712.29,
+   "clics": 4,
+   "impresiones": 134,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24409220059",
+   "campana": "CU Argentina - Smeta - Search",
+   "fecha": "2026-11-04",
+   "coste": 2759.6,
+   "clics": 2,
+   "impresiones": 27,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24052475400",
+   "campana": "CU Canada - Canada Gap - Search",
+   "fecha": "2026-11-04",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 51,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24052475415",
+   "campana": "CU Canada - Forestry - Search",
+   "fecha": "2026-11-04",
+   "coste": 4933.08,
+   "clics": 2,
+   "impresiones": 25,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24052475409",
+   "campana": "CU Canada - GLOBALG.A.P. - Search",
+   "fecha": "2026-11-04",
+   "coste": 2863.24,
+   "clics": 1,
+   "impresiones": 24,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24052475277",
+   "campana": "CU Canada - Smeta - Search",
+   "fecha": "2026-11-04",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 34,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321047",
+   "campana": "CU Canada- Aqua / Fisheries - Search",
+   "fecha": "2026-11-04",
+   "coste": 2851.22,
+   "clics": 1,
+   "impresiones": 12,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321086",
+   "campana": "CU España - Bioenergia - Search",
+   "fecha": "2026-11-04",
+   "coste": 3382.35,
+   "clics": 2,
+   "impresiones": 24,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321059",
+   "campana": "CU España - Biomasa - Search",
+   "fecha": "2026-11-04",
+   "coste": 3989.69,
+   "clics": 1,
+   "impresiones": 6,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321098",
+   "campana": "CU España - CAEs - Search",
+   "fecha": "2026-11-04",
+   "coste": 2398.5,
+   "clics": 3,
+   "impresiones": 118,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321092",
+   "campana": "CU España - Forestal - Search",
+   "fecha": "2026-11-04",
+   "coste": 4913.37,
+   "clics": 6,
+   "impresiones": 24,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24052475274",
+   "campana": "CU España - GMP+ - Search",
+   "fecha": "2026-11-04",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 18,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24052475271",
+   "campana": "CU España - IFS - SEARCH",
+   "fecha": "2026-11-04",
+   "coste": 4529.42,
+   "clics": 2,
+   "impresiones": 16,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321083",
+   "campana": "CU España - Plasticos - Search",
+   "fecha": "2026-11-04",
+   "coste": 4506.31,
+   "clics": 2,
+   "impresiones": 34,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321074",
+   "campana": "CU España - Smeta - Search",
+   "fecha": "2026-11-04",
+   "coste": 3181.99,
+   "clics": 3,
+   "impresiones": 83,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321089",
+   "campana": "CU España - Textile - Search",
+   "fecha": "2026-11-04",
+   "coste": 2770.01,
+   "clics": 3,
+   "impresiones": 112,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321068",
+   "campana": "CU Portugal - Bioenergia - Search",
+   "fecha": "2026-11-04",
+   "coste": 4532.32,
+   "clics": 1,
+   "impresiones": 25,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321062",
+   "campana": "CU Portugal - Forestal - Search",
+   "fecha": "2026-11-04",
+   "coste": 4412.78,
+   "clics": 1,
+   "impresiones": 4,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24052475268",
+   "campana": "CU Portugal - GMP+ - SEARCH",
+   "fecha": "2026-11-04",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 1,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321095",
+   "campana": "CU Portugal - Plasticos - Search",
+   "fecha": "2026-11-04",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 9,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321077",
+   "campana": "CU Portugal - Smeta - Search",
+   "fecha": "2026-11-04",
+   "coste": 3908.13,
+   "clics": 2,
+   "impresiones": 60,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321080",
+   "campana": "CU Portugal - Textile - Search",
+   "fecha": "2026-11-04",
+   "coste": 4518.35,
+   "clics": 3,
+   "impresiones": 73,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24164538908",
+   "campana": "CU United States - Organic - PrimusGFS - Search",
+   "fecha": "2026-11-04",
+   "coste": 29963.34,
+   "clics": 1,
+   "impresiones": 6,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24164537216",
+   "campana": "CU United States - Organic - USDA NOP - Search",
+   "fecha": "2026-11-04",
+   "coste": 17739.75,
+   "clics": 3,
+   "impresiones": 29,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24231149725",
+   "campana": "PCU - Argentina - Competidores ISO 27001 - Search",
+   "fecha": "2026-11-04",
+   "coste": 1321.68,
+   "clics": 1,
+   "impresiones": 4,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24231149722",
+   "campana": "PCU - Argentina - ISO 27001 - Search",
+   "fecha": "2026-11-04",
+   "coste": 25494.73,
+   "clics": 18,
+   "impresiones": 221,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24231149731",
+   "campana": "PCU - España - Competidores ISO 27001 - Search",
+   "fecha": "2026-11-04",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 15,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24231149728",
+   "campana": "PCU - España - ISO 27001 - Search",
+   "fecha": "2026-11-04",
+   "coste": 3331.4,
+   "clics": 2,
+   "impresiones": 105,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321071",
+   "campana": "PS Argentina - Bioenergia / Biocombustibles - Search",
+   "fecha": "2026-11-04",
+   "coste": 3562.57,
+   "clics": 5,
+   "impresiones": 119,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321050",
+   "campana": "PS Argentina - CeSu - Preparacion para certificaciones - Search",
+   "fecha": "2026-11-04",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 31,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321056",
+   "campana": "PS Argentina - SuSe - ESG / Reportes - Search",
+   "fecha": "2026-11-04",
+   "coste": 3752.77,
+   "clics": 3,
+   "impresiones": 85,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24052475412",
+   "campana": "PS Argentina - SuSe - Huella de agua - Search",
+   "fecha": "2026-11-04",
+   "coste": 3434.83,
+   "clics": 1,
+   "impresiones": 51,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321044",
+   "campana": "PS Argentina - SuSe - Huella de carbono / GEI - Search",
+   "fecha": "2026-11-04",
+   "coste": 4536.3,
+   "clics": 5,
+   "impresiones": 339,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24052475403",
+   "campana": "PS Argentina - SuSo - Abastecimiento sostenible - Search",
+   "fecha": "2026-11-04",
+   "coste": 4520.11,
+   "clics": 2,
+   "impresiones": 30,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321053",
+   "campana": "PS Argentina - SuSo - Agricultura regenerativa- Search",
+   "fecha": "2026-11-04",
+   "coste": 4522.49,
+   "clics": 10,
+   "impresiones": 466,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24052475406",
+   "campana": "PS Argentina - SuSo - Trazabilidad / EUDR - Search",
+   "fecha": "2026-11-04",
+   "coste": 921.16,
+   "clics": 1,
+   "impresiones": 18,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24256799941",
+   "campana": "CU Argentina - Agro sostentible - Search",
+   "fecha": "2026-11-05",
+   "coste": 2912.46,
+   "clics": 2,
+   "impresiones": 25,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24251193083",
+   "campana": "CU Argentina - Agroexportación - Search",
+   "fecha": "2026-11-05",
+   "coste": 6648.31,
+   "clics": 26,
+   "impresiones": 252,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24256799938",
+   "campana": "CU Argentina - Biocombustible - Search",
+   "fecha": "2026-11-05",
+   "coste": 823.34,
+   "clics": 1,
+   "impresiones": 46,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24256799947",
+   "campana": "CU Argentina - Cadena de Custodia - Search",
+   "fecha": "2026-11-05",
+   "coste": 2239.0,
+   "clics": 3,
+   "impresiones": 32,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24256799950",
+   "campana": "CU Argentina - GHG - Search",
+   "fecha": "2026-11-05",
+   "coste": 3028.64,
+   "clics": 3,
+   "impresiones": 24,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24256799944",
+   "campana": "CU Argentina - Industria - Search",
+   "fecha": "2026-11-05",
+   "coste": 2648.96,
+   "clics": 4,
+   "impresiones": 170,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24409220059",
+   "campana": "CU Argentina - Smeta - Search",
+   "fecha": "2026-11-05",
+   "coste": 6747.77,
+   "clics": 3,
+   "impresiones": 27,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24052475400",
+   "campana": "CU Canada - Canada Gap - Search",
+   "fecha": "2026-11-05",
+   "coste": 4335.03,
+   "clics": 1,
+   "impresiones": 63,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24052475415",
+   "campana": "CU Canada - Forestry - Search",
+   "fecha": "2026-11-05",
+   "coste": 5163.93,
+   "clics": 2,
+   "impresiones": 32,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24052475409",
+   "campana": "CU Canada - GLOBALG.A.P. - Search",
+   "fecha": "2026-11-05",
+   "coste": 2572.53,
+   "clics": 1,
+   "impresiones": 32,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24052475277",
+   "campana": "CU Canada - Smeta - Search",
+   "fecha": "2026-11-05",
+   "coste": 4238.28,
+   "clics": 2,
+   "impresiones": 31,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321047",
+   "campana": "CU Canada- Aqua / Fisheries - Search",
+   "fecha": "2026-11-05",
+   "coste": 3311.63,
+   "clics": 1,
+   "impresiones": 3,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321086",
+   "campana": "CU España - Bioenergia - Search",
+   "fecha": "2026-11-05",
+   "coste": 2993.7,
+   "clics": 2,
+   "impresiones": 9,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321059",
+   "campana": "CU España - Biomasa - Search",
+   "fecha": "2026-11-05",
+   "coste": 4444.9,
+   "clics": 2,
+   "impresiones": 18,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321098",
+   "campana": "CU España - CAEs - Search",
+   "fecha": "2026-11-05",
+   "coste": 3217.12,
+   "clics": 4,
+   "impresiones": 84,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321092",
+   "campana": "CU España - Forestal - Search",
+   "fecha": "2026-11-05",
+   "coste": 3605.73,
+   "clics": 3,
+   "impresiones": 39,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24052475274",
+   "campana": "CU España - GMP+ - Search",
+   "fecha": "2026-11-05",
+   "coste": 4897.55,
+   "clics": 1,
+   "impresiones": 6,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24052475271",
+   "campana": "CU España - IFS - SEARCH",
+   "fecha": "2026-11-05",
+   "coste": 3236.95,
+   "clics": 2,
+   "impresiones": 50,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321083",
+   "campana": "CU España - Plasticos - Search",
+   "fecha": "2026-11-05",
+   "coste": 2975.17,
+   "clics": 1,
+   "impresiones": 21,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321074",
+   "campana": "CU España - Smeta - Search",
+   "fecha": "2026-11-05",
+   "coste": 2191.08,
+   "clics": 2,
+   "impresiones": 42,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321089",
+   "campana": "CU España - Textile - Search",
+   "fecha": "2026-11-05",
+   "coste": 3943.57,
+   "clics": 3,
+   "impresiones": 41,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321068",
+   "campana": "CU Portugal - Bioenergia - Search",
+   "fecha": "2026-11-05",
+   "coste": 3898.83,
+   "clics": 1,
+   "impresiones": 28,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321065",
+   "campana": "CU Portugal - Biomasa - Search",
+   "fecha": "2026-11-05",
+   "coste": 3724.1,
+   "clics": 2,
+   "impresiones": 3,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321062",
+   "campana": "CU Portugal - Forestal - Search",
+   "fecha": "2026-11-05",
+   "coste": 4106.08,
+   "clics": 1,
+   "impresiones": 9,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24052475268",
+   "campana": "CU Portugal - GMP+ - SEARCH",
+   "fecha": "2026-11-05",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 2,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321095",
+   "campana": "CU Portugal - Plasticos - Search",
+   "fecha": "2026-11-05",
+   "coste": 3923.29,
+   "clics": 1,
+   "impresiones": 8,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321077",
+   "campana": "CU Portugal - Smeta - Search",
+   "fecha": "2026-11-05",
+   "coste": 1547.35,
+   "clics": 1,
+   "impresiones": 44,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321080",
+   "campana": "CU Portugal - Textile - Search",
+   "fecha": "2026-11-05",
+   "coste": 3551.22,
+   "clics": 2,
+   "impresiones": 40,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24164538908",
+   "campana": "CU United States - Organic - PrimusGFS - Search",
+   "fecha": "2026-11-05",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 4,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24164537216",
+   "campana": "CU United States - Organic - USDA NOP - Search",
+   "fecha": "2026-11-05",
+   "coste": 20332.23,
+   "clics": 3,
+   "impresiones": 36,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24231149725",
+   "campana": "PCU - Argentina - Competidores ISO 27001 - Search",
+   "fecha": "2026-11-05",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 7,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24231149722",
+   "campana": "PCU - Argentina - ISO 27001 - Search",
+   "fecha": "2026-11-05",
+   "coste": 24017.17,
+   "clics": 13,
+   "impresiones": 217,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24231149731",
+   "campana": "PCU - España - Competidores ISO 27001 - Search",
+   "fecha": "2026-11-05",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 2,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24231149728",
+   "campana": "PCU - España - ISO 27001 - Search",
+   "fecha": "2026-11-05",
+   "coste": 23009.69,
+   "clics": 8,
+   "impresiones": 194,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321071",
+   "campana": "PS Argentina - Bioenergia / Biocombustibles - Search",
+   "fecha": "2026-11-05",
+   "coste": 2926.52,
+   "clics": 4,
+   "impresiones": 200,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321050",
+   "campana": "PS Argentina - CeSu - Preparacion para certificaciones - Search",
+   "fecha": "2026-11-05",
+   "coste": 4374.44,
+   "clics": 1,
+   "impresiones": 12,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321056",
+   "campana": "PS Argentina - SuSe - ESG / Reportes - Search",
+   "fecha": "2026-11-05",
+   "coste": 2429.4,
+   "clics": 2,
+   "impresiones": 16,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24052475412",
+   "campana": "PS Argentina - SuSe - Huella de agua - Search",
+   "fecha": "2026-11-05",
+   "coste": 4518.03,
+   "clics": 2,
+   "impresiones": 14,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321044",
+   "campana": "PS Argentina - SuSe - Huella de carbono / GEI - Search",
+   "fecha": "2026-11-05",
+   "coste": 2501.03,
+   "clics": 5,
+   "impresiones": 88,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24052475403",
+   "campana": "PS Argentina - SuSo - Abastecimiento sostenible - Search",
+   "fecha": "2026-11-05",
+   "coste": 276.38,
+   "clics": 1,
+   "impresiones": 27,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321053",
+   "campana": "PS Argentina - SuSo - Agricultura regenerativa- Search",
+   "fecha": "2026-11-05",
+   "coste": 3482.2,
+   "clics": 8,
+   "impresiones": 350,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24052475406",
+   "campana": "PS Argentina - SuSo - Trazabilidad / EUDR - Search",
+   "fecha": "2026-11-05",
+   "coste": 1429.8,
+   "clics": 1,
+   "impresiones": 19,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24256799941",
+   "campana": "CU Argentina - Agro sostentible - Search",
+   "fecha": "2026-11-06",
+   "coste": 284.44,
+   "clics": 1,
+   "impresiones": 39,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24251193083",
+   "campana": "CU Argentina - Agroexportación - Search",
+   "fecha": "2026-11-06",
+   "coste": 3062.86,
+   "clics": 17,
+   "impresiones": 170,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24256799938",
+   "campana": "CU Argentina - Biocombustible - Search",
+   "fecha": "2026-11-06",
+   "coste": 5777.8,
+   "clics": 2,
+   "impresiones": 5,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24256799947",
+   "campana": "CU Argentina - Cadena de Custodia - Search",
+   "fecha": "2026-11-06",
+   "coste": 2105.02,
+   "clics": 2,
+   "impresiones": 37,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24256799950",
+   "campana": "CU Argentina - GHG - Search",
+   "fecha": "2026-11-06",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 39,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24256799944",
+   "campana": "CU Argentina - Industria - Search",
+   "fecha": "2026-11-06",
+   "coste": 1461.72,
+   "clics": 3,
+   "impresiones": 54,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24409220059",
+   "campana": "CU Argentina - Smeta - Search",
+   "fecha": "2026-11-06",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 14,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24052475400",
+   "campana": "CU Canada - Canada Gap - Search",
+   "fecha": "2026-11-06",
+   "coste": 3040.49,
+   "clics": 1,
+   "impresiones": 13,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24052475415",
+   "campana": "CU Canada - Forestry - Search",
+   "fecha": "2026-11-06",
+   "coste": 3655.23,
+   "clics": 2,
+   "impresiones": 30,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24052475409",
+   "campana": "CU Canada - GLOBALG.A.P. - Search",
+   "fecha": "2026-11-06",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 2,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24052475277",
+   "campana": "CU Canada - Smeta - Search",
+   "fecha": "2026-11-06",
+   "coste": 3061.17,
+   "clics": 1,
+   "impresiones": 13,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321047",
+   "campana": "CU Canada- Aqua / Fisheries - Search",
+   "fecha": "2026-11-06",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 10,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321086",
+   "campana": "CU España - Bioenergia - Search",
+   "fecha": "2026-11-06",
+   "coste": 1639.62,
+   "clics": 1,
+   "impresiones": 8,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321059",
+   "campana": "CU España - Biomasa - Search",
+   "fecha": "2026-11-06",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 9,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321098",
+   "campana": "CU España - CAEs - Search",
+   "fecha": "2026-11-06",
+   "coste": 1741.38,
+   "clics": 2,
+   "impresiones": 115,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321092",
+   "campana": "CU España - Forestal - Search",
+   "fecha": "2026-11-06",
+   "coste": 2587.39,
+   "clics": 2,
+   "impresiones": 31,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24052475274",
+   "campana": "CU España - GMP+ - Search",
+   "fecha": "2026-11-06",
+   "coste": 5114.71,
+   "clics": 1,
+   "impresiones": 7,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24052475271",
+   "campana": "CU España - IFS - SEARCH",
+   "fecha": "2026-11-06",
+   "coste": 2969.07,
+   "clics": 1,
+   "impresiones": 57,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321083",
+   "campana": "CU España - Plasticos - Search",
+   "fecha": "2026-11-06",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 14,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321074",
+   "campana": "CU España - Smeta - Search",
+   "fecha": "2026-11-06",
+   "coste": 1728.67,
+   "clics": 2,
+   "impresiones": 13,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321089",
+   "campana": "CU España - Textile - Search",
+   "fecha": "2026-11-06",
+   "coste": 1123.17,
+   "clics": 1,
+   "impresiones": 36,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321068",
+   "campana": "CU Portugal - Bioenergia - Search",
+   "fecha": "2026-11-06",
+   "coste": 2816.55,
+   "clics": 1,
+   "impresiones": 3,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321065",
+   "campana": "CU Portugal - Biomasa - Search",
+   "fecha": "2026-11-06",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 2,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321062",
+   "campana": "CU Portugal - Forestal - Search",
+   "fecha": "2026-11-06",
+   "coste": 1693.39,
+   "clics": 1,
+   "impresiones": 12,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24052475268",
+   "campana": "CU Portugal - GMP+ - SEARCH",
+   "fecha": "2026-11-06",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 1,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321095",
+   "campana": "CU Portugal - Plasticos - Search",
+   "fecha": "2026-11-06",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 11,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321077",
+   "campana": "CU Portugal - Smeta - Search",
+   "fecha": "2026-11-06",
+   "coste": 2607.25,
+   "clics": 2,
+   "impresiones": 15,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321080",
+   "campana": "CU Portugal - Textile - Search",
+   "fecha": "2026-11-06",
+   "coste": 2590.61,
+   "clics": 1,
+   "impresiones": 19,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24164538908",
+   "campana": "CU United States - Organic - PrimusGFS - Search",
+   "fecha": "2026-11-06",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 5,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24164537216",
+   "campana": "CU United States - Organic - USDA NOP - Search",
+   "fecha": "2026-11-06",
+   "coste": 6413.68,
+   "clics": 1,
+   "impresiones": 49,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24231149725",
+   "campana": "PCU - Argentina - Competidores ISO 27001 - Search",
+   "fecha": "2026-11-06",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 1,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24231149722",
+   "campana": "PCU - Argentina - ISO 27001 - Search",
+   "fecha": "2026-11-06",
+   "coste": 15853.16,
+   "clics": 10,
+   "impresiones": 141,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24231149731",
+   "campana": "PCU - España - Competidores ISO 27001 - Search",
+   "fecha": "2026-11-06",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 9,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24231149728",
+   "campana": "PCU - España - ISO 27001 - Search",
+   "fecha": "2026-11-06",
+   "coste": 30498.09,
+   "clics": 8,
+   "impresiones": 135,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321071",
+   "campana": "PS Argentina - Bioenergia / Biocombustibles - Search",
+   "fecha": "2026-11-06",
+   "coste": 1901.99,
+   "clics": 2,
+   "impresiones": 16,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321050",
+   "campana": "PS Argentina - CeSu - Preparacion para certificaciones - Search",
+   "fecha": "2026-11-06",
+   "coste": 3779.05,
+   "clics": 1,
+   "impresiones": 29,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321056",
+   "campana": "PS Argentina - SuSe - ESG / Reportes - Search",
+   "fecha": "2026-11-06",
+   "coste": 2012.96,
+   "clics": 2,
+   "impresiones": 48,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24052475412",
+   "campana": "PS Argentina - SuSe - Huella de agua - Search",
+   "fecha": "2026-11-06",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 8,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321044",
+   "campana": "PS Argentina - SuSe - Huella de carbono / GEI - Search",
+   "fecha": "2026-11-06",
+   "coste": 1598.13,
+   "clics": 2,
+   "impresiones": 354,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24052475403",
+   "campana": "PS Argentina - SuSo - Abastecimiento sostenible - Search",
+   "fecha": "2026-11-06",
+   "coste": 2418.35,
+   "clics": 1,
+   "impresiones": 33,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321053",
+   "campana": "PS Argentina - SuSo - Agricultura regenerativa- Search",
+   "fecha": "2026-11-06",
+   "coste": 1425.8,
+   "clics": 3,
+   "impresiones": 479,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24052475406",
+   "campana": "PS Argentina - SuSo - Trazabilidad / EUDR - Search",
+   "fecha": "2026-11-06",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 23,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24251193083",
+   "campana": "CU Argentina - Agroexportación - Search",
+   "fecha": "2026-11-07",
+   "coste": 564.06,
+   "clics": 2,
+   "impresiones": 29,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24256799947",
+   "campana": "CU Argentina - Cadena de Custodia - Search",
+   "fecha": "2026-11-07",
+   "coste": 658.51,
+   "clics": 1,
+   "impresiones": 10,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24256799944",
+   "campana": "CU Argentina - Industria - Search",
+   "fecha": "2026-11-07",
+   "coste": 668.94,
+   "clics": 1,
+   "impresiones": 4,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24409220059",
+   "campana": "CU Argentina - Smeta - Search",
+   "fecha": "2026-11-07",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 2,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24052475400",
+   "campana": "CU Canada - Canada Gap - Search",
+   "fecha": "2026-11-07",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 1,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24052475277",
+   "campana": "CU Canada - Smeta - Search",
+   "fecha": "2026-11-07",
+   "coste": 3664.45,
+   "clics": 1,
+   "impresiones": 7,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321047",
+   "campana": "CU Canada- Aqua / Fisheries - Search",
+   "fecha": "2026-11-07",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 4,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321086",
+   "campana": "CU España - Bioenergia - Search",
+   "fecha": "2026-11-07",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 2,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321098",
+   "campana": "CU España - CAEs - Search",
+   "fecha": "2026-11-07",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 20,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321092",
+   "campana": "CU España - Forestal - Search",
+   "fecha": "2026-11-07",
+   "coste": 981.69,
+   "clics": 1,
+   "impresiones": 6,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24052475271",
+   "campana": "CU España - IFS - SEARCH",
+   "fecha": "2026-11-07",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 3,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321074",
+   "campana": "CU España - Smeta - Search",
+   "fecha": "2026-11-07",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 4,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321089",
+   "campana": "CU España - Textile - Search",
+   "fecha": "2026-11-07",
+   "coste": 2824.52,
+   "clics": 3,
+   "impresiones": 3,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321077",
+   "campana": "CU Portugal - Smeta - Search",
+   "fecha": "2026-11-07",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 2,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321080",
+   "campana": "CU Portugal - Textile - Search",
+   "fecha": "2026-11-07",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 1,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24164537216",
+   "campana": "CU United States - Organic - USDA NOP - Search",
+   "fecha": "2026-11-07",
+   "coste": 5455.5,
+   "clics": 1,
+   "impresiones": 6,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24231149722",
+   "campana": "PCU - Argentina - ISO 27001 - Search",
+   "fecha": "2026-11-07",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 1,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24231149728",
+   "campana": "PCU - España - ISO 27001 - Search",
+   "fecha": "2026-11-07",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 3,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321071",
+   "campana": "PS Argentina - Bioenergia / Biocombustibles - Search",
+   "fecha": "2026-11-07",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 2,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321050",
+   "campana": "PS Argentina - CeSu - Preparacion para certificaciones - Search",
+   "fecha": "2026-11-07",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 1,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321056",
+   "campana": "PS Argentina - SuSe - ESG / Reportes - Search",
+   "fecha": "2026-11-07",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 5,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24052475412",
+   "campana": "PS Argentina - SuSe - Huella de agua - Search",
+   "fecha": "2026-11-07",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 1,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321044",
+   "campana": "PS Argentina - SuSe - Huella de carbono / GEI - Search",
+   "fecha": "2026-11-07",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 9,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321053",
+   "campana": "PS Argentina - SuSo - Agricultura regenerativa- Search",
+   "fecha": "2026-11-07",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 28,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24251193083",
+   "campana": "CU Argentina - Agroexportación - Search",
+   "fecha": "2026-11-08",
+   "coste": 159.44,
+   "clics": 1,
+   "impresiones": 12,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24256799947",
+   "campana": "CU Argentina - Cadena de Custodia - Search",
+   "fecha": "2026-11-08",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 1,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24256799944",
+   "campana": "CU Argentina - Industria - Search",
+   "fecha": "2026-11-08",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 2,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321086",
+   "campana": "CU España - Bioenergia - Search",
+   "fecha": "2026-11-08",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 1,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321098",
+   "campana": "CU España - CAEs - Search",
+   "fecha": "2026-11-08",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 1,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321089",
+   "campana": "CU España - Textile - Search",
+   "fecha": "2026-11-08",
+   "coste": 292.79,
+   "clics": 1,
+   "impresiones": 2,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321062",
+   "campana": "CU Portugal - Forestal - Search",
+   "fecha": "2026-11-08",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 1,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321056",
+   "campana": "PS Argentina - SuSe - ESG / Reportes - Search",
+   "fecha": "2026-11-08",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 2,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321044",
+   "campana": "PS Argentina - SuSe - Huella de carbono / GEI - Search",
+   "fecha": "2026-11-08",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 4,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321053",
+   "campana": "PS Argentina - SuSo - Agricultura regenerativa- Search",
+   "fecha": "2026-11-08",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 3,
+   "conversiones": 0.0
+  },
   {
    "ads_id": "24251193083",
    "campana": "CU Argentina - Agroexportación - Search",
@@ -448,8 +2833,8 @@
    "ads_id": "24052475415",
    "campana": "CU Canada - Forestry - Search",
    "fecha": "2026-11-11",
-   "coste": 9022.26,
-   "clics": 4,
+   "coste": 6604.75,
+   "clics": 3,
    "impresiones": 102,
    "conversiones": 0.0
   },
@@ -486,7 +2871,7 @@
    "fecha": "2026-11-11",
    "coste": 4535.46,
    "clics": 3,
-   "impresiones": 10,
+   "impresiones": 8,
    "conversiones": 0.0
   },
   {
@@ -730,6 +3115,4254 @@
    "coste": 0.0,
    "clics": 0,
    "impresiones": 23,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24256799941",
+   "campana": "CU Argentina - Agro sostentible - Search",
+   "fecha": "2026-11-12",
+   "coste": 2313.12,
+   "clics": 1,
+   "impresiones": 47,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24251193083",
+   "campana": "CU Argentina - Agroexportación - Search",
+   "fecha": "2026-11-12",
+   "coste": 8499.39,
+   "clics": 28,
+   "impresiones": 588,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24256799938",
+   "campana": "CU Argentina - Biocombustible - Search",
+   "fecha": "2026-11-12",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 48,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24256799947",
+   "campana": "CU Argentina - Cadena de Custodia - Search",
+   "fecha": "2026-11-12",
+   "coste": 2826.42,
+   "clics": 2,
+   "impresiones": 24,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24256799950",
+   "campana": "CU Argentina - GHG - Search",
+   "fecha": "2026-11-12",
+   "coste": 4763.43,
+   "clics": 1,
+   "impresiones": 38,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24256799944",
+   "campana": "CU Argentina - Industria - Search",
+   "fecha": "2026-11-12",
+   "coste": 4156.12,
+   "clics": 4,
+   "impresiones": 81,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24409220059",
+   "campana": "CU Argentina - Smeta - Search",
+   "fecha": "2026-11-12",
+   "coste": 5067.5,
+   "clics": 2,
+   "impresiones": 39,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24052475400",
+   "campana": "CU Canada - Canada Gap - Search",
+   "fecha": "2026-11-12",
+   "coste": 4487.46,
+   "clics": 2,
+   "impresiones": 25,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24052475415",
+   "campana": "CU Canada - Forestry - Search",
+   "fecha": "2026-11-12",
+   "coste": 5104.07,
+   "clics": 2,
+   "impresiones": 98,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24052475409",
+   "campana": "CU Canada - GLOBALG.A.P. - Search",
+   "fecha": "2026-11-12",
+   "coste": 3002.08,
+   "clics": 1,
+   "impresiones": 2,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24052475277",
+   "campana": "CU Canada - Smeta - Search",
+   "fecha": "2026-11-12",
+   "coste": 4075.6,
+   "clics": 2,
+   "impresiones": 3,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321047",
+   "campana": "CU Canada- Aqua / Fisheries - Search",
+   "fecha": "2026-11-12",
+   "coste": 1697.35,
+   "clics": 1,
+   "impresiones": 3,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321086",
+   "campana": "CU España - Bioenergia - Search",
+   "fecha": "2026-11-12",
+   "coste": 4485.37,
+   "clics": 3,
+   "impresiones": 23,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321059",
+   "campana": "CU España - Biomasa - Search",
+   "fecha": "2026-11-12",
+   "coste": 3767.66,
+   "clics": 2,
+   "impresiones": 12,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321098",
+   "campana": "CU España - CAEs - Search",
+   "fecha": "2026-11-12",
+   "coste": 4526.05,
+   "clics": 5,
+   "impresiones": 225,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321092",
+   "campana": "CU España - Forestal - Search",
+   "fecha": "2026-11-12",
+   "coste": 3460.98,
+   "clics": 3,
+   "impresiones": 58,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24052475274",
+   "campana": "CU España - GMP+ - Search",
+   "fecha": "2026-11-12",
+   "coste": 5891.6,
+   "clics": 1,
+   "impresiones": 10,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24052475271",
+   "campana": "CU España - IFS - SEARCH",
+   "fecha": "2026-11-12",
+   "coste": 3837.26,
+   "clics": 2,
+   "impresiones": 159,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321083",
+   "campana": "CU España - Plasticos - Search",
+   "fecha": "2026-11-12",
+   "coste": 3834.41,
+   "clics": 2,
+   "impresiones": 16,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321074",
+   "campana": "CU España - Smeta - Search",
+   "fecha": "2026-11-12",
+   "coste": 4318.78,
+   "clics": 3,
+   "impresiones": 43,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321089",
+   "campana": "CU España - Textile - Search",
+   "fecha": "2026-11-12",
+   "coste": 3575.02,
+   "clics": 4,
+   "impresiones": 37,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321068",
+   "campana": "CU Portugal - Bioenergia - Search",
+   "fecha": "2026-11-12",
+   "coste": 4522.6,
+   "clics": 2,
+   "impresiones": 35,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321062",
+   "campana": "CU Portugal - Forestal - Search",
+   "fecha": "2026-11-12",
+   "coste": 4159.46,
+   "clics": 3,
+   "impresiones": 22,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321095",
+   "campana": "CU Portugal - Plasticos - Search",
+   "fecha": "2026-11-12",
+   "coste": 4507.2,
+   "clics": 3,
+   "impresiones": 5,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321077",
+   "campana": "CU Portugal - Smeta - Search",
+   "fecha": "2026-11-12",
+   "coste": 4522.53,
+   "clics": 3,
+   "impresiones": 60,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321080",
+   "campana": "CU Portugal - Textile - Search",
+   "fecha": "2026-11-12",
+   "coste": 3596.78,
+   "clics": 2,
+   "impresiones": 58,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24447492636",
+   "campana": "CU United States - Organic - Competidores USDA NOP - Search",
+   "fecha": "2026-11-12",
+   "coste": 12793.81,
+   "clics": 1,
+   "impresiones": 14,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24164538908",
+   "campana": "CU United States - Organic - PrimusGFS - Search",
+   "fecha": "2026-11-12",
+   "coste": 51910.28,
+   "clics": 1,
+   "impresiones": 4,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24164537216",
+   "campana": "CU United States - Organic - USDA NOP - Search",
+   "fecha": "2026-11-12",
+   "coste": 37896.12,
+   "clics": 4,
+   "impresiones": 28,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24231149725",
+   "campana": "PCU - Argentina - Competidores ISO 27001 - Search",
+   "fecha": "2026-11-12",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 2,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24231149722",
+   "campana": "PCU - Argentina - ISO 27001 - Search",
+   "fecha": "2026-11-12",
+   "coste": 17715.35,
+   "clics": 8,
+   "impresiones": 199,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321071",
+   "campana": "PS Argentina - Bioenergia / Biocombustibles - Search",
+   "fecha": "2026-11-12",
+   "coste": 3223.4,
+   "clics": 3,
+   "impresiones": 309,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321050",
+   "campana": "PS Argentina - CeSu - Preparacion para certificaciones - Search",
+   "fecha": "2026-11-12",
+   "coste": 4356.16,
+   "clics": 1,
+   "impresiones": 6,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321056",
+   "campana": "PS Argentina - SuSe - ESG / Reportes - Search",
+   "fecha": "2026-11-12",
+   "coste": 3614.06,
+   "clics": 3,
+   "impresiones": 88,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321044",
+   "campana": "PS Argentina - SuSe - Huella de carbono / GEI - Search",
+   "fecha": "2026-11-12",
+   "coste": 4535.26,
+   "clics": 4,
+   "impresiones": 307,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24052475403",
+   "campana": "PS Argentina - SuSo - Abastecimiento sostenible - Search",
+   "fecha": "2026-11-12",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 28,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321053",
+   "campana": "PS Argentina - SuSo - Agricultura regenerativa- Search",
+   "fecha": "2026-11-12",
+   "coste": 2866.88,
+   "clics": 6,
+   "impresiones": 402,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24052475406",
+   "campana": "PS Argentina - SuSo - Trazabilidad / EUDR - Search",
+   "fecha": "2026-11-12",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 16,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24256799941",
+   "campana": "CU Argentina - Agro sostentible - Search",
+   "fecha": "2026-11-13",
+   "coste": 253.61,
+   "clics": 1,
+   "impresiones": 15,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24251193083",
+   "campana": "CU Argentina - Agroexportación - Search",
+   "fecha": "2026-11-13",
+   "coste": 2638.89,
+   "clics": 9,
+   "impresiones": 120,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24256799938",
+   "campana": "CU Argentina - Biocombustible - Search",
+   "fecha": "2026-11-13",
+   "coste": 699.04,
+   "clics": 1,
+   "impresiones": 14,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24256799947",
+   "campana": "CU Argentina - Cadena de Custodia - Search",
+   "fecha": "2026-11-13",
+   "coste": 2018.71,
+   "clics": 2,
+   "impresiones": 22,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24256799950",
+   "campana": "CU Argentina - GHG - Search",
+   "fecha": "2026-11-13",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 11,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24256799944",
+   "campana": "CU Argentina - Industria - Search",
+   "fecha": "2026-11-13",
+   "coste": 2709.18,
+   "clics": 3,
+   "impresiones": 48,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24409220059",
+   "campana": "CU Argentina - Smeta - Search",
+   "fecha": "2026-11-13",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 14,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24052475400",
+   "campana": "CU Canada - Canada Gap - Search",
+   "fecha": "2026-11-13",
+   "coste": 4496.38,
+   "clics": 2,
+   "impresiones": 10,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24052475415",
+   "campana": "CU Canada - Forestry - Search",
+   "fecha": "2026-11-13",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 17,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24052475409",
+   "campana": "CU Canada - GLOBALG.A.P. - Search",
+   "fecha": "2026-11-13",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 2,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24052475277",
+   "campana": "CU Canada - Smeta - Search",
+   "fecha": "2026-11-13",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 3,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321047",
+   "campana": "CU Canada- Aqua / Fisheries - Search",
+   "fecha": "2026-11-13",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 6,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321086",
+   "campana": "CU España - Bioenergia - Search",
+   "fecha": "2026-11-13",
+   "coste": 4513.45,
+   "clics": 3,
+   "impresiones": 21,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321059",
+   "campana": "CU España - Biomasa - Search",
+   "fecha": "2026-11-13",
+   "coste": 2492.59,
+   "clics": 1,
+   "impresiones": 12,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321098",
+   "campana": "CU España - CAEs - Search",
+   "fecha": "2026-11-13",
+   "coste": 3043.14,
+   "clics": 3,
+   "impresiones": 241,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321092",
+   "campana": "CU España - Forestal - Search",
+   "fecha": "2026-11-13",
+   "coste": 3075.33,
+   "clics": 3,
+   "impresiones": 41,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24052475274",
+   "campana": "CU España - GMP+ - Search",
+   "fecha": "2026-11-13",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 6,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24052475271",
+   "campana": "CU España - IFS - SEARCH",
+   "fecha": "2026-11-13",
+   "coste": 4117.89,
+   "clics": 2,
+   "impresiones": 62,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321083",
+   "campana": "CU España - Plasticos - Search",
+   "fecha": "2026-11-13",
+   "coste": 1828.17,
+   "clics": 1,
+   "impresiones": 10,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321074",
+   "campana": "CU España - Smeta - Search",
+   "fecha": "2026-11-13",
+   "coste": 3605.16,
+   "clics": 3,
+   "impresiones": 39,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321089",
+   "campana": "CU España - Textile - Search",
+   "fecha": "2026-11-13",
+   "coste": 1776.68,
+   "clics": 2,
+   "impresiones": 16,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321068",
+   "campana": "CU Portugal - Bioenergia - Search",
+   "fecha": "2026-11-13",
+   "coste": 3011.25,
+   "clics": 1,
+   "impresiones": 2,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321065",
+   "campana": "CU Portugal - Biomasa - Search",
+   "fecha": "2026-11-13",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 1,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321062",
+   "campana": "CU Portugal - Forestal - Search",
+   "fecha": "2026-11-13",
+   "coste": 3179.34,
+   "clics": 3,
+   "impresiones": 19,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24052475268",
+   "campana": "CU Portugal - GMP+ - SEARCH",
+   "fecha": "2026-11-13",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 1,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321095",
+   "campana": "CU Portugal - Plasticos - Search",
+   "fecha": "2026-11-13",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 2,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321077",
+   "campana": "CU Portugal - Smeta - Search",
+   "fecha": "2026-11-13",
+   "coste": 2121.56,
+   "clics": 1,
+   "impresiones": 41,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321080",
+   "campana": "CU Portugal - Textile - Search",
+   "fecha": "2026-11-13",
+   "coste": 2752.11,
+   "clics": 2,
+   "impresiones": 33,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24447492636",
+   "campana": "CU United States - Organic - Competidores USDA NOP - Search",
+   "fecha": "2026-11-13",
+   "coste": 11604.04,
+   "clics": 1,
+   "impresiones": 4,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24164537216",
+   "campana": "CU United States - Organic - USDA NOP - Search",
+   "fecha": "2026-11-13",
+   "coste": 8760.98,
+   "clics": 1,
+   "impresiones": 18,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24231149722",
+   "campana": "PCU - Argentina - ISO 27001 - Search",
+   "fecha": "2026-11-13",
+   "coste": 2394.56,
+   "clics": 1,
+   "impresiones": 55,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321071",
+   "campana": "PS Argentina - Bioenergia / Biocombustibles - Search",
+   "fecha": "2026-11-13",
+   "coste": 4414.95,
+   "clics": 4,
+   "impresiones": 38,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321050",
+   "campana": "PS Argentina - CeSu - Preparacion para certificaciones - Search",
+   "fecha": "2026-11-13",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 6,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321056",
+   "campana": "PS Argentina - SuSe - ESG / Reportes - Search",
+   "fecha": "2026-11-13",
+   "coste": 1934.8,
+   "clics": 1,
+   "impresiones": 33,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321044",
+   "campana": "PS Argentina - SuSe - Huella de carbono / GEI - Search",
+   "fecha": "2026-11-13",
+   "coste": 3127.51,
+   "clics": 2,
+   "impresiones": 15,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24052475403",
+   "campana": "PS Argentina - SuSo - Abastecimiento sostenible - Search",
+   "fecha": "2026-11-13",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 9,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321053",
+   "campana": "PS Argentina - SuSo - Agricultura regenerativa- Search",
+   "fecha": "2026-11-13",
+   "coste": 1527.64,
+   "clics": 3,
+   "impresiones": 112,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24052475406",
+   "campana": "PS Argentina - SuSo - Trazabilidad / EUDR - Search",
+   "fecha": "2026-11-13",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 4,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24251193083",
+   "campana": "CU Argentina - Agroexportación - Search",
+   "fecha": "2026-11-14",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 11,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24256799947",
+   "campana": "CU Argentina - Cadena de Custodia - Search",
+   "fecha": "2026-11-14",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 1,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24251193083",
+   "campana": "CU Argentina - Agroexportación - Search",
+   "fecha": "2026-11-15",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 1,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24256799947",
+   "campana": "CU Argentina - Cadena de Custodia - Search",
+   "fecha": "2026-11-15",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 1,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24256799941",
+   "campana": "CU Argentina - Agro sostentible - Search",
+   "fecha": "2026-11-16",
+   "coste": 6.39,
+   "clics": 1,
+   "impresiones": 3,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24251193083",
+   "campana": "CU Argentina - Agroexportación - Search",
+   "fecha": "2026-11-16",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 22,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24256799947",
+   "campana": "CU Argentina - Cadena de Custodia - Search",
+   "fecha": "2026-11-16",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 2,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321044",
+   "campana": "PS Argentina - SuSe - Huella de carbono / GEI - Search",
+   "fecha": "2026-11-16",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 2,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24256799941",
+   "campana": "CU Argentina - Agro sostentible - Search",
+   "fecha": "2026-11-17",
+   "coste": 435.0,
+   "clics": 1,
+   "impresiones": 34,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24251193083",
+   "campana": "CU Argentina - Agroexportación - Search",
+   "fecha": "2026-11-17",
+   "coste": 8499.54,
+   "clics": 24,
+   "impresiones": 614,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24256799938",
+   "campana": "CU Argentina - Biocombustible - Search",
+   "fecha": "2026-11-17",
+   "coste": 900.14,
+   "clics": 1,
+   "impresiones": 41,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24256799947",
+   "campana": "CU Argentina - Cadena de Custodia - Search",
+   "fecha": "2026-11-17",
+   "coste": 1027.46,
+   "clics": 2,
+   "impresiones": 88,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24256799950",
+   "campana": "CU Argentina - GHG - Search",
+   "fecha": "2026-11-17",
+   "coste": 2382.86,
+   "clics": 1,
+   "impresiones": 32,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24256799944",
+   "campana": "CU Argentina - Industria - Search",
+   "fecha": "2026-11-17",
+   "coste": 3796.26,
+   "clics": 6,
+   "impresiones": 247,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24409220059",
+   "campana": "CU Argentina - Smeta - Search",
+   "fecha": "2026-11-17",
+   "coste": 5879.7,
+   "clics": 3,
+   "impresiones": 19,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24052475400",
+   "campana": "CU Canada - Canada Gap - Search",
+   "fecha": "2026-11-17",
+   "coste": 4485.53,
+   "clics": 2,
+   "impresiones": 18,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24052475415",
+   "campana": "CU Canada - Forestry - Search",
+   "fecha": "2026-11-17",
+   "coste": 8704.0,
+   "clics": 3,
+   "impresiones": 35,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24052475409",
+   "campana": "CU Canada - GLOBALG.A.P. - Search",
+   "fecha": "2026-11-17",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 20,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24052475277",
+   "campana": "CU Canada - Smeta - Search",
+   "fecha": "2026-11-17",
+   "coste": 4491.17,
+   "clics": 2,
+   "impresiones": 10,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321047",
+   "campana": "CU Canada- Aqua / Fisheries - Search",
+   "fecha": "2026-11-17",
+   "coste": 3661.25,
+   "clics": 1,
+   "impresiones": 21,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321086",
+   "campana": "CU España - Bioenergia - Search",
+   "fecha": "2026-11-17",
+   "coste": 4514.26,
+   "clics": 3,
+   "impresiones": 12,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321059",
+   "campana": "CU España - Biomasa - Search",
+   "fecha": "2026-11-17",
+   "coste": 2664.4,
+   "clics": 1,
+   "impresiones": 4,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321098",
+   "campana": "CU España - CAEs - Search",
+   "fecha": "2026-11-17",
+   "coste": 5656.41,
+   "clics": 5,
+   "impresiones": 156,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321092",
+   "campana": "CU España - Forestal - Search",
+   "fecha": "2026-11-17",
+   "coste": 805.93,
+   "clics": 1,
+   "impresiones": 49,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24052475274",
+   "campana": "CU España - GMP+ - Search",
+   "fecha": "2026-11-17",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 2,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24052475271",
+   "campana": "CU España - IFS - SEARCH",
+   "fecha": "2026-11-17",
+   "coste": 4523.58,
+   "clics": 3,
+   "impresiones": 116,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321083",
+   "campana": "CU España - Plasticos - Search",
+   "fecha": "2026-11-17",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 24,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321074",
+   "campana": "CU España - Smeta - Search",
+   "fecha": "2026-11-17",
+   "coste": 3723.22,
+   "clics": 3,
+   "impresiones": 73,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321089",
+   "campana": "CU España - Textile - Search",
+   "fecha": "2026-11-17",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 52,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321068",
+   "campana": "CU Portugal - Bioenergia - Search",
+   "fecha": "2026-11-17",
+   "coste": 4446.47,
+   "clics": 2,
+   "impresiones": 10,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321062",
+   "campana": "CU Portugal - Forestal - Search",
+   "fecha": "2026-11-17",
+   "coste": 4038.41,
+   "clics": 3,
+   "impresiones": 28,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321095",
+   "campana": "CU Portugal - Plasticos - Search",
+   "fecha": "2026-11-17",
+   "coste": 3874.43,
+   "clics": 2,
+   "impresiones": 23,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321077",
+   "campana": "CU Portugal - Smeta - Search",
+   "fecha": "2026-11-17",
+   "coste": 426.64,
+   "clics": 1,
+   "impresiones": 119,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321080",
+   "campana": "CU Portugal - Textile - Search",
+   "fecha": "2026-11-17",
+   "coste": 4536.23,
+   "clics": 3,
+   "impresiones": 77,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24447492636",
+   "campana": "CU United States - Organic - Competidores USDA NOP - Search",
+   "fecha": "2026-11-17",
+   "coste": 27212.8,
+   "clics": 2,
+   "impresiones": 20,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24164537216",
+   "campana": "CU United States - Organic - USDA NOP - Search",
+   "fecha": "2026-11-17",
+   "coste": 29941.64,
+   "clics": 4,
+   "impresiones": 79,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24231149722",
+   "campana": "PCU - Argentina - ISO 27001 - Search",
+   "fecha": "2026-11-17",
+   "coste": 23363.22,
+   "clics": 9,
+   "impresiones": 232,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24231149728",
+   "campana": "PCU - España - ISO 27001 - Search",
+   "fecha": "2026-11-17",
+   "coste": 23251.17,
+   "clics": 7,
+   "impresiones": 147,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321071",
+   "campana": "PS Argentina - Bioenergia / Biocombustibles - Search",
+   "fecha": "2026-11-17",
+   "coste": 4519.43,
+   "clics": 3,
+   "impresiones": 60,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321050",
+   "campana": "PS Argentina - CeSu - Preparacion para certificaciones - Search",
+   "fecha": "2026-11-17",
+   "coste": 4491.23,
+   "clics": 1,
+   "impresiones": 17,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321056",
+   "campana": "PS Argentina - SuSe - ESG / Reportes - Search",
+   "fecha": "2026-11-17",
+   "coste": 4375.96,
+   "clics": 2,
+   "impresiones": 99,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321044",
+   "campana": "PS Argentina - SuSe - Huella de carbono / GEI - Search",
+   "fecha": "2026-11-17",
+   "coste": 4523.72,
+   "clics": 4,
+   "impresiones": 237,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24052475403",
+   "campana": "PS Argentina - SuSo - Abastecimiento sostenible - Search",
+   "fecha": "2026-11-17",
+   "coste": 4028.47,
+   "clics": 2,
+   "impresiones": 17,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321053",
+   "campana": "PS Argentina - SuSo - Agricultura regenerativa- Search",
+   "fecha": "2026-11-17",
+   "coste": 4517.59,
+   "clics": 9,
+   "impresiones": 466,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24052475406",
+   "campana": "PS Argentina - SuSo - Trazabilidad / EUDR - Search",
+   "fecha": "2026-11-17",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 4,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24256799941",
+   "campana": "CU Argentina - Agro sostentible - Search",
+   "fecha": "2026-11-18",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 79,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24251193083",
+   "campana": "CU Argentina - Agroexportación - Search",
+   "fecha": "2026-11-18",
+   "coste": 8499.8,
+   "clics": 29,
+   "impresiones": 506,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24256799938",
+   "campana": "CU Argentina - Biocombustible - Search",
+   "fecha": "2026-11-18",
+   "coste": 5037.76,
+   "clics": 3,
+   "impresiones": 35,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24256799947",
+   "campana": "CU Argentina - Cadena de Custodia - Search",
+   "fecha": "2026-11-18",
+   "coste": 5558.35,
+   "clics": 6,
+   "impresiones": 84,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24256799950",
+   "campana": "CU Argentina - GHG - Search",
+   "fecha": "2026-11-18",
+   "coste": 4845.71,
+   "clics": 2,
+   "impresiones": 27,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24256799944",
+   "campana": "CU Argentina - Industria - Search",
+   "fecha": "2026-11-18",
+   "coste": 3966.81,
+   "clics": 6,
+   "impresiones": 157,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24409220059",
+   "campana": "CU Argentina - Smeta - Search",
+   "fecha": "2026-11-18",
+   "coste": 6575.37,
+   "clics": 4,
+   "impresiones": 46,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24052475400",
+   "campana": "CU Canada - Canada Gap - Search",
+   "fecha": "2026-11-18",
+   "coste": 3753.3,
+   "clics": 1,
+   "impresiones": 22,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24052475415",
+   "campana": "CU Canada - Forestry - Search",
+   "fecha": "2026-11-18",
+   "coste": 8845.12,
+   "clics": 4,
+   "impresiones": 38,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24052475409",
+   "campana": "CU Canada - GLOBALG.A.P. - Search",
+   "fecha": "2026-11-18",
+   "coste": 4512.53,
+   "clics": 1,
+   "impresiones": 10,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24052475277",
+   "campana": "CU Canada - Smeta - Search",
+   "fecha": "2026-11-18",
+   "coste": 4536.22,
+   "clics": 2,
+   "impresiones": 17,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321047",
+   "campana": "CU Canada- Aqua / Fisheries - Search",
+   "fecha": "2026-11-18",
+   "coste": 4437.63,
+   "clics": 1,
+   "impresiones": 3,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321086",
+   "campana": "CU España - Bioenergia - Search",
+   "fecha": "2026-11-18",
+   "coste": 4499.28,
+   "clics": 2,
+   "impresiones": 22,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321059",
+   "campana": "CU España - Biomasa - Search",
+   "fecha": "2026-11-18",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 12,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321098",
+   "campana": "CU España - CAEs - Search",
+   "fecha": "2026-11-18",
+   "coste": 4532.52,
+   "clics": 5,
+   "impresiones": 236,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321092",
+   "campana": "CU España - Forestal - Search",
+   "fecha": "2026-11-18",
+   "coste": 5293.3,
+   "clics": 5,
+   "impresiones": 73,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24052475274",
+   "campana": "CU España - GMP+ - Search",
+   "fecha": "2026-11-18",
+   "coste": 6184.46,
+   "clics": 1,
+   "impresiones": 10,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24052475271",
+   "campana": "CU España - IFS - SEARCH",
+   "fecha": "2026-11-18",
+   "coste": 4519.85,
+   "clics": 4,
+   "impresiones": 48,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321083",
+   "campana": "CU España - Plasticos - Search",
+   "fecha": "2026-11-18",
+   "coste": 4106.0,
+   "clics": 2,
+   "impresiones": 10,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321074",
+   "campana": "CU España - Smeta - Search",
+   "fecha": "2026-11-18",
+   "coste": 5256.2,
+   "clics": 5,
+   "impresiones": 46,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321089",
+   "campana": "CU España - Textile - Search",
+   "fecha": "2026-11-18",
+   "coste": 4520.63,
+   "clics": 4,
+   "impresiones": 28,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321068",
+   "campana": "CU Portugal - Bioenergia - Search",
+   "fecha": "2026-11-18",
+   "coste": 8831.59,
+   "clics": 2,
+   "impresiones": 51,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321062",
+   "campana": "CU Portugal - Forestal - Search",
+   "fecha": "2026-11-18",
+   "coste": 3851.47,
+   "clics": 2,
+   "impresiones": 27,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24052475268",
+   "campana": "CU Portugal - GMP+ - SEARCH",
+   "fecha": "2026-11-18",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 2,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321095",
+   "campana": "CU Portugal - Plasticos - Search",
+   "fecha": "2026-11-18",
+   "coste": 816.71,
+   "clics": 1,
+   "impresiones": 20,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321077",
+   "campana": "CU Portugal - Smeta - Search",
+   "fecha": "2026-11-18",
+   "coste": 4514.75,
+   "clics": 3,
+   "impresiones": 32,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321080",
+   "campana": "CU Portugal - Textile - Search",
+   "fecha": "2026-11-18",
+   "coste": 4534.3,
+   "clics": 4,
+   "impresiones": 26,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24447492636",
+   "campana": "CU United States - Organic - Competidores USDA NOP - Search",
+   "fecha": "2026-11-18",
+   "coste": 29880.78,
+   "clics": 2,
+   "impresiones": 12,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24164537216",
+   "campana": "CU United States - Organic - USDA NOP - Search",
+   "fecha": "2026-11-18",
+   "coste": 21731.48,
+   "clics": 2,
+   "impresiones": 85,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24231149725",
+   "campana": "PCU - Argentina - Competidores ISO 27001 - Search",
+   "fecha": "2026-11-18",
+   "coste": 2707.39,
+   "clics": 2,
+   "impresiones": 7,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24231149722",
+   "campana": "PCU - Argentina - ISO 27001 - Search",
+   "fecha": "2026-11-18",
+   "coste": 25018.86,
+   "clics": 13,
+   "impresiones": 198,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24231149731",
+   "campana": "PCU - España - Competidores ISO 27001 - Search",
+   "fecha": "2026-11-18",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 1,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24231149728",
+   "campana": "PCU - España - ISO 27001 - Search",
+   "fecha": "2026-11-18",
+   "coste": 30525.93,
+   "clics": 9,
+   "impresiones": 211,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321071",
+   "campana": "PS Argentina - Bioenergia / Biocombustibles - Search",
+   "fecha": "2026-11-18",
+   "coste": 4529.37,
+   "clics": 3,
+   "impresiones": 215,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321050",
+   "campana": "PS Argentina - CeSu - Preparacion para certificaciones - Search",
+   "fecha": "2026-11-18",
+   "coste": 4395.81,
+   "clics": 1,
+   "impresiones": 62,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321056",
+   "campana": "PS Argentina - SuSe - ESG / Reportes - Search",
+   "fecha": "2026-11-18",
+   "coste": 4529.94,
+   "clics": 2,
+   "impresiones": 91,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321044",
+   "campana": "PS Argentina - SuSe - Huella de carbono / GEI - Search",
+   "fecha": "2026-11-18",
+   "coste": 4535.63,
+   "clics": 5,
+   "impresiones": 509,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24052475403",
+   "campana": "PS Argentina - SuSo - Abastecimiento sostenible - Search",
+   "fecha": "2026-11-18",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 51,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321053",
+   "campana": "PS Argentina - SuSo - Agricultura regenerativa- Search",
+   "fecha": "2026-11-18",
+   "coste": 4476.06,
+   "clics": 8,
+   "impresiones": 520,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24052475406",
+   "campana": "PS Argentina - SuSo - Trazabilidad / EUDR - Search",
+   "fecha": "2026-11-18",
+   "coste": 4521.35,
+   "clics": 1,
+   "impresiones": 10,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24256799941",
+   "campana": "CU Argentina - Agro sostentible - Search",
+   "fecha": "2026-11-19",
+   "coste": 254.14,
+   "clics": 2,
+   "impresiones": 71,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24251193083",
+   "campana": "CU Argentina - Agroexportación - Search",
+   "fecha": "2026-11-19",
+   "coste": 8497.96,
+   "clics": 32,
+   "impresiones": 427,
+   "conversiones": 1.0
+  },
+  {
+   "ads_id": "24256799938",
+   "campana": "CU Argentina - Biocombustible - Search",
+   "fecha": "2026-11-19",
+   "coste": 668.29,
+   "clics": 1,
+   "impresiones": 37,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24256799947",
+   "campana": "CU Argentina - Cadena de Custodia - Search",
+   "fecha": "2026-11-19",
+   "coste": 2985.19,
+   "clics": 3,
+   "impresiones": 55,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24256799950",
+   "campana": "CU Argentina - GHG - Search",
+   "fecha": "2026-11-19",
+   "coste": 668.52,
+   "clics": 1,
+   "impresiones": 43,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24256799944",
+   "campana": "CU Argentina - Industria - Search",
+   "fecha": "2026-11-19",
+   "coste": 3994.75,
+   "clics": 6,
+   "impresiones": 191,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24409220059",
+   "campana": "CU Argentina - Smeta - Search",
+   "fecha": "2026-11-19",
+   "coste": 6913.65,
+   "clics": 2,
+   "impresiones": 21,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24052475400",
+   "campana": "CU Canada - Canada Gap - Search",
+   "fecha": "2026-11-19",
+   "coste": 3349.34,
+   "clics": 1,
+   "impresiones": 12,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24052475415",
+   "campana": "CU Canada - Forestry - Search",
+   "fecha": "2026-11-19",
+   "coste": 8015.26,
+   "clics": 3,
+   "impresiones": 85,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24052475409",
+   "campana": "CU Canada - GLOBALG.A.P. - Search",
+   "fecha": "2026-11-19",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 6,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24052475277",
+   "campana": "CU Canada - Smeta - Search",
+   "fecha": "2026-11-19",
+   "coste": 4518.64,
+   "clics": 2,
+   "impresiones": 80,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321047",
+   "campana": "CU Canada- Aqua / Fisheries - Search",
+   "fecha": "2026-11-19",
+   "coste": 4394.73,
+   "clics": 1,
+   "impresiones": 9,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321086",
+   "campana": "CU España - Bioenergia - Search",
+   "fecha": "2026-11-19",
+   "coste": 4429.59,
+   "clics": 2,
+   "impresiones": 6,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321059",
+   "campana": "CU España - Biomasa - Search",
+   "fecha": "2026-11-19",
+   "coste": 2803.39,
+   "clics": 1,
+   "impresiones": 6,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321098",
+   "campana": "CU España - CAEs - Search",
+   "fecha": "2026-11-19",
+   "coste": 4505.02,
+   "clics": 6,
+   "impresiones": 142,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321092",
+   "campana": "CU España - Forestal - Search",
+   "fecha": "2026-11-19",
+   "coste": 3205.65,
+   "clics": 3,
+   "impresiones": 178,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24052475274",
+   "campana": "CU España - GMP+ - Search",
+   "fecha": "2026-11-19",
+   "coste": 5680.79,
+   "clics": 1,
+   "impresiones": 10,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24052475271",
+   "campana": "CU España - IFS - SEARCH",
+   "fecha": "2026-11-19",
+   "coste": 4266.68,
+   "clics": 3,
+   "impresiones": 71,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321083",
+   "campana": "CU España - Plasticos - Search",
+   "fecha": "2026-11-19",
+   "coste": 4433.1,
+   "clics": 3,
+   "impresiones": 18,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321074",
+   "campana": "CU España - Smeta - Search",
+   "fecha": "2026-11-19",
+   "coste": 4518.18,
+   "clics": 5,
+   "impresiones": 45,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321089",
+   "campana": "CU España - Textile - Search",
+   "fecha": "2026-11-19",
+   "coste": 4503.88,
+   "clics": 5,
+   "impresiones": 40,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321068",
+   "campana": "CU Portugal - Bioenergia - Search",
+   "fecha": "2026-11-19",
+   "coste": 3697.95,
+   "clics": 1,
+   "impresiones": 12,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321065",
+   "campana": "CU Portugal - Biomasa - Search",
+   "fecha": "2026-11-19",
+   "coste": 3174.07,
+   "clics": 1,
+   "impresiones": 2,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321062",
+   "campana": "CU Portugal - Forestal - Search",
+   "fecha": "2026-11-19",
+   "coste": 4519.26,
+   "clics": 3,
+   "impresiones": 36,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24052475268",
+   "campana": "CU Portugal - GMP+ - SEARCH",
+   "fecha": "2026-11-19",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 1,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321095",
+   "campana": "CU Portugal - Plasticos - Search",
+   "fecha": "2026-11-19",
+   "coste": 3703.95,
+   "clics": 1,
+   "impresiones": 11,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321077",
+   "campana": "CU Portugal - Smeta - Search",
+   "fecha": "2026-11-19",
+   "coste": 4534.87,
+   "clics": 3,
+   "impresiones": 42,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321080",
+   "campana": "CU Portugal - Textile - Search",
+   "fecha": "2026-11-19",
+   "coste": 4526.57,
+   "clics": 3,
+   "impresiones": 60,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24447492636",
+   "campana": "CU United States - Organic - Competidores USDA NOP - Search",
+   "fecha": "2026-11-19",
+   "coste": 21017.04,
+   "clics": 1,
+   "impresiones": 31,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24164537216",
+   "campana": "CU United States - Organic - USDA NOP - Search",
+   "fecha": "2026-11-19",
+   "coste": 29571.35,
+   "clics": 3,
+   "impresiones": 75,
+   "conversiones": 1.0
+  },
+  {
+   "ads_id": "24231149725",
+   "campana": "PCU - Argentina - Competidores ISO 27001 - Search",
+   "fecha": "2026-11-19",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 4,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24231149722",
+   "campana": "PCU - Argentina - ISO 27001 - Search",
+   "fecha": "2026-11-19",
+   "coste": 25326.67,
+   "clics": 10,
+   "impresiones": 126,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24231149731",
+   "campana": "PCU - España - Competidores ISO 27001 - Search",
+   "fecha": "2026-11-19",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 2,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24231149728",
+   "campana": "PCU - España - ISO 27001 - Search",
+   "fecha": "2026-11-19",
+   "coste": 29498.28,
+   "clics": 10,
+   "impresiones": 166,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321071",
+   "campana": "PS Argentina - Bioenergia / Biocombustibles - Search",
+   "fecha": "2026-11-19",
+   "coste": 4519.2,
+   "clics": 5,
+   "impresiones": 79,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321050",
+   "campana": "PS Argentina - CeSu - Preparacion para certificaciones - Search",
+   "fecha": "2026-11-19",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 30,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321056",
+   "campana": "PS Argentina - SuSe - ESG / Reportes - Search",
+   "fecha": "2026-11-19",
+   "coste": 4466.38,
+   "clics": 2,
+   "impresiones": 12,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321044",
+   "campana": "PS Argentina - SuSe - Huella de carbono / GEI - Search",
+   "fecha": "2026-11-19",
+   "coste": 4528.08,
+   "clics": 5,
+   "impresiones": 205,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24052475403",
+   "campana": "PS Argentina - SuSo - Abastecimiento sostenible - Search",
+   "fecha": "2026-11-19",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 27,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321053",
+   "campana": "PS Argentina - SuSo - Agricultura regenerativa- Search",
+   "fecha": "2026-11-19",
+   "coste": 3536.34,
+   "clics": 7,
+   "impresiones": 280,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24052475406",
+   "campana": "PS Argentina - SuSo - Trazabilidad / EUDR - Search",
+   "fecha": "2026-11-19",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 19,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24256799941",
+   "campana": "CU Argentina - Agro sostentible - Search",
+   "fecha": "2026-11-20",
+   "coste": 2990.6,
+   "clics": 1,
+   "impresiones": 10,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24251193083",
+   "campana": "CU Argentina - Agroexportación - Search",
+   "fecha": "2026-11-20",
+   "coste": 8367.16,
+   "clics": 28,
+   "impresiones": 364,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24256799938",
+   "campana": "CU Argentina - Biocombustible - Search",
+   "fecha": "2026-11-20",
+   "coste": 1479.6,
+   "clics": 2,
+   "impresiones": 39,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24256799947",
+   "campana": "CU Argentina - Cadena de Custodia - Search",
+   "fecha": "2026-11-20",
+   "coste": 2362.17,
+   "clics": 2,
+   "impresiones": 57,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24256799950",
+   "campana": "CU Argentina - GHG - Search",
+   "fecha": "2026-11-20",
+   "coste": 2702.83,
+   "clics": 1,
+   "impresiones": 16,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24256799944",
+   "campana": "CU Argentina - Industria - Search",
+   "fecha": "2026-11-20",
+   "coste": 1979.37,
+   "clics": 3,
+   "impresiones": 137,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24409220059",
+   "campana": "CU Argentina - Smeta - Search",
+   "fecha": "2026-11-20",
+   "coste": 1399.98,
+   "clics": 1,
+   "impresiones": 13,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24052475400",
+   "campana": "CU Canada - Canada Gap - Search",
+   "fecha": "2026-11-20",
+   "coste": 3659.91,
+   "clics": 1,
+   "impresiones": 23,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24052475415",
+   "campana": "CU Canada - Forestry - Search",
+   "fecha": "2026-11-20",
+   "coste": 5306.14,
+   "clics": 2,
+   "impresiones": 54,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24052475409",
+   "campana": "CU Canada - GLOBALG.A.P. - Search",
+   "fecha": "2026-11-20",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 3,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24052475277",
+   "campana": "CU Canada - Smeta - Search",
+   "fecha": "2026-11-20",
+   "coste": 1999.54,
+   "clics": 1,
+   "impresiones": 11,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321047",
+   "campana": "CU Canada- Aqua / Fisheries - Search",
+   "fecha": "2026-11-20",
+   "coste": 4397.27,
+   "clics": 1,
+   "impresiones": 19,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321086",
+   "campana": "CU España - Bioenergia - Search",
+   "fecha": "2026-11-20",
+   "coste": 4430.06,
+   "clics": 3,
+   "impresiones": 8,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321059",
+   "campana": "CU España - Biomasa - Search",
+   "fecha": "2026-11-20",
+   "coste": 4534.18,
+   "clics": 2,
+   "impresiones": 9,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321098",
+   "campana": "CU España - CAEs - Search",
+   "fecha": "2026-11-20",
+   "coste": 2490.08,
+   "clics": 3,
+   "impresiones": 253,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321092",
+   "campana": "CU España - Forestal - Search",
+   "fecha": "2026-11-20",
+   "coste": 4498.17,
+   "clics": 4,
+   "impresiones": 41,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24052475274",
+   "campana": "CU España - GMP+ - Search",
+   "fecha": "2026-11-20",
+   "coste": 5548.39,
+   "clics": 1,
+   "impresiones": 10,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24052475271",
+   "campana": "CU España - IFS - SEARCH",
+   "fecha": "2026-11-20",
+   "coste": 2471.36,
+   "clics": 2,
+   "impresiones": 95,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321083",
+   "campana": "CU España - Plasticos - Search",
+   "fecha": "2026-11-20",
+   "coste": 4244.03,
+   "clics": 3,
+   "impresiones": 17,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321074",
+   "campana": "CU España - Smeta - Search",
+   "fecha": "2026-11-20",
+   "coste": 3832.1,
+   "clics": 5,
+   "impresiones": 22,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321089",
+   "campana": "CU España - Textile - Search",
+   "fecha": "2026-11-20",
+   "coste": 3159.13,
+   "clics": 3,
+   "impresiones": 94,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321068",
+   "campana": "CU Portugal - Bioenergia - Search",
+   "fecha": "2026-11-20",
+   "coste": 2336.55,
+   "clics": 1,
+   "impresiones": 4,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321062",
+   "campana": "CU Portugal - Forestal - Search",
+   "fecha": "2026-11-20",
+   "coste": 4531.62,
+   "clics": 3,
+   "impresiones": 30,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321095",
+   "campana": "CU Portugal - Plasticos - Search",
+   "fecha": "2026-11-20",
+   "coste": 4530.68,
+   "clics": 3,
+   "impresiones": 4,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321077",
+   "campana": "CU Portugal - Smeta - Search",
+   "fecha": "2026-11-20",
+   "coste": 3297.66,
+   "clics": 2,
+   "impresiones": 50,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321080",
+   "campana": "CU Portugal - Textile - Search",
+   "fecha": "2026-11-20",
+   "coste": 4123.11,
+   "clics": 3,
+   "impresiones": 18,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24447492636",
+   "campana": "CU United States - Organic - Competidores USDA NOP - Search",
+   "fecha": "2026-11-20",
+   "coste": 16521.45,
+   "clics": 1,
+   "impresiones": 29,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24164537216",
+   "campana": "CU United States - Organic - USDA NOP - Search",
+   "fecha": "2026-11-20",
+   "coste": 6806.89,
+   "clics": 1,
+   "impresiones": 54,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24231149725",
+   "campana": "PCU - Argentina - Competidores ISO 27001 - Search",
+   "fecha": "2026-11-20",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 2,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24231149722",
+   "campana": "PCU - Argentina - ISO 27001 - Search",
+   "fecha": "2026-11-20",
+   "coste": 15911.04,
+   "clics": 6,
+   "impresiones": 94,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24231149728",
+   "campana": "PCU - España - ISO 27001 - Search",
+   "fecha": "2026-11-20",
+   "coste": 23125.23,
+   "clics": 8,
+   "impresiones": 136,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24528071024",
+   "campana": "PS Argentina - Evento TecnoManí - Search",
+   "fecha": "2026-11-20",
+   "coste": 1562.42,
+   "clics": 1,
+   "impresiones": 12,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24256799941",
+   "campana": "CU Argentina - Agro sostentible - Search",
+   "fecha": "2026-11-21",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 12,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24251193083",
+   "campana": "CU Argentina - Agroexportación - Search",
+   "fecha": "2026-11-21",
+   "coste": 2908.01,
+   "clics": 9,
+   "impresiones": 299,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24256799938",
+   "campana": "CU Argentina - Biocombustible - Search",
+   "fecha": "2026-11-21",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 21,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24256799947",
+   "campana": "CU Argentina - Cadena de Custodia - Search",
+   "fecha": "2026-11-21",
+   "coste": 638.09,
+   "clics": 1,
+   "impresiones": 31,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24256799950",
+   "campana": "CU Argentina - GHG - Search",
+   "fecha": "2026-11-21",
+   "coste": 4809.93,
+   "clics": 2,
+   "impresiones": 8,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24256799944",
+   "campana": "CU Argentina - Industria - Search",
+   "fecha": "2026-11-21",
+   "coste": 1441.46,
+   "clics": 2,
+   "impresiones": 49,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24052475400",
+   "campana": "CU Canada - Canada Gap - Search",
+   "fecha": "2026-11-21",
+   "coste": 2929.16,
+   "clics": 1,
+   "impresiones": 14,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24052475415",
+   "campana": "CU Canada - Forestry - Search",
+   "fecha": "2026-11-21",
+   "coste": 6695.24,
+   "clics": 3,
+   "impresiones": 89,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24052475277",
+   "campana": "CU Canada - Smeta - Search",
+   "fecha": "2026-11-21",
+   "coste": 2819.04,
+   "clics": 1,
+   "impresiones": 49,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321047",
+   "campana": "CU Canada- Aqua / Fisheries - Search",
+   "fecha": "2026-11-21",
+   "coste": 3898.21,
+   "clics": 1,
+   "impresiones": 7,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321086",
+   "campana": "CU España - Bioenergia - Search",
+   "fecha": "2026-11-21",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 11,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321098",
+   "campana": "CU España - CAEs - Search",
+   "fecha": "2026-11-21",
+   "coste": 2581.25,
+   "clics": 3,
+   "impresiones": 200,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321092",
+   "campana": "CU España - Forestal - Search",
+   "fecha": "2026-11-21",
+   "coste": 3845.88,
+   "clics": 4,
+   "impresiones": 33,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24052475274",
+   "campana": "CU España - GMP+ - Search",
+   "fecha": "2026-11-21",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 3,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24052475271",
+   "campana": "CU España - IFS - SEARCH",
+   "fecha": "2026-11-21",
+   "coste": 1178.02,
+   "clics": 1,
+   "impresiones": 30,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321083",
+   "campana": "CU España - Plasticos - Search",
+   "fecha": "2026-11-21",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 2,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321074",
+   "campana": "CU España - Smeta - Search",
+   "fecha": "2026-11-21",
+   "coste": 918.16,
+   "clics": 1,
+   "impresiones": 41,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321089",
+   "campana": "CU España - Textile - Search",
+   "fecha": "2026-11-21",
+   "coste": 4521.52,
+   "clics": 5,
+   "impresiones": 41,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321068",
+   "campana": "CU Portugal - Bioenergia - Search",
+   "fecha": "2026-11-21",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 17,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321062",
+   "campana": "CU Portugal - Forestal - Search",
+   "fecha": "2026-11-21",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 13,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321077",
+   "campana": "CU Portugal - Smeta - Search",
+   "fecha": "2026-11-21",
+   "coste": 3863.2,
+   "clics": 2,
+   "impresiones": 43,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321080",
+   "campana": "CU Portugal - Textile - Search",
+   "fecha": "2026-11-21",
+   "coste": 1916.15,
+   "clics": 3,
+   "impresiones": 6,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24447492636",
+   "campana": "CU United States - Organic - Competidores USDA NOP - Search",
+   "fecha": "2026-11-21",
+   "coste": 36296.64,
+   "clics": 2,
+   "impresiones": 28,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24164537216",
+   "campana": "CU United States - Organic - USDA NOP - Search",
+   "fecha": "2026-11-21",
+   "coste": 23123.71,
+   "clics": 2,
+   "impresiones": 70,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24231149725",
+   "campana": "PCU - Argentina - Competidores ISO 27001 - Search",
+   "fecha": "2026-11-21",
+   "coste": 2118.76,
+   "clics": 1,
+   "impresiones": 3,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24231149722",
+   "campana": "PCU - Argentina - ISO 27001 - Search",
+   "fecha": "2026-11-21",
+   "coste": 6595.59,
+   "clics": 3,
+   "impresiones": 74,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24231149728",
+   "campana": "PCU - España - ISO 27001 - Search",
+   "fecha": "2026-11-21",
+   "coste": 5560.92,
+   "clics": 2,
+   "impresiones": 70,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24528071024",
+   "campana": "PS Argentina - Evento TecnoManí - Search",
+   "fecha": "2026-11-21",
+   "coste": 3598.02,
+   "clics": 2,
+   "impresiones": 30,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24256799941",
+   "campana": "CU Argentina - Agro sostentible - Search",
+   "fecha": "2026-11-22",
+   "coste": 2983.62,
+   "clics": 1,
+   "impresiones": 11,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24251193083",
+   "campana": "CU Argentina - Agroexportación - Search",
+   "fecha": "2026-11-22",
+   "coste": 2598.31,
+   "clics": 8,
+   "impresiones": 230,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24256799938",
+   "campana": "CU Argentina - Biocombustible - Search",
+   "fecha": "2026-11-22",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 17,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24256799947",
+   "campana": "CU Argentina - Cadena de Custodia - Search",
+   "fecha": "2026-11-22",
+   "coste": 2094.94,
+   "clics": 1,
+   "impresiones": 31,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24256799950",
+   "campana": "CU Argentina - GHG - Search",
+   "fecha": "2026-11-22",
+   "coste": 4980.97,
+   "clics": 2,
+   "impresiones": 7,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24256799944",
+   "campana": "CU Argentina - Industria - Search",
+   "fecha": "2026-11-22",
+   "coste": 1213.99,
+   "clics": 1,
+   "impresiones": 56,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24409220059",
+   "campana": "CU Argentina - Smeta - Search",
+   "fecha": "2026-11-22",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 2,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24052475400",
+   "campana": "CU Canada - Canada Gap - Search",
+   "fecha": "2026-11-22",
+   "coste": 2587.79,
+   "clics": 1,
+   "impresiones": 16,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24052475415",
+   "campana": "CU Canada - Forestry - Search",
+   "fecha": "2026-11-22",
+   "coste": 9010.28,
+   "clics": 4,
+   "impresiones": 42,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24052475409",
+   "campana": "CU Canada - GLOBALG.A.P. - Search",
+   "fecha": "2026-11-22",
+   "coste": 4524.03,
+   "clics": 2,
+   "impresiones": 3,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24052475277",
+   "campana": "CU Canada - Smeta - Search",
+   "fecha": "2026-11-22",
+   "coste": 2337.65,
+   "clics": 1,
+   "impresiones": 12,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321047",
+   "campana": "CU Canada- Aqua / Fisheries - Search",
+   "fecha": "2026-11-22",
+   "coste": 3237.5,
+   "clics": 1,
+   "impresiones": 12,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321086",
+   "campana": "CU España - Bioenergia - Search",
+   "fecha": "2026-11-22",
+   "coste": 2858.42,
+   "clics": 2,
+   "impresiones": 3,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321098",
+   "campana": "CU España - CAEs - Search",
+   "fecha": "2026-11-22",
+   "coste": 2789.12,
+   "clics": 3,
+   "impresiones": 80,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321092",
+   "campana": "CU España - Forestal - Search",
+   "fecha": "2026-11-22",
+   "coste": 2061.53,
+   "clics": 2,
+   "impresiones": 55,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24052475271",
+   "campana": "CU España - IFS - SEARCH",
+   "fecha": "2026-11-22",
+   "coste": 1368.58,
+   "clics": 1,
+   "impresiones": 61,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321083",
+   "campana": "CU España - Plasticos - Search",
+   "fecha": "2026-11-22",
+   "coste": 1559.14,
+   "clics": 1,
+   "impresiones": 4,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321074",
+   "campana": "CU España - Smeta - Search",
+   "fecha": "2026-11-22",
+   "coste": 5075.86,
+   "clics": 4,
+   "impresiones": 17,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321089",
+   "campana": "CU España - Textile - Search",
+   "fecha": "2026-11-22",
+   "coste": 2737.16,
+   "clics": 3,
+   "impresiones": 101,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321068",
+   "campana": "CU Portugal - Bioenergia - Search",
+   "fecha": "2026-11-22",
+   "coste": 4504.17,
+   "clics": 1,
+   "impresiones": 14,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321065",
+   "campana": "CU Portugal - Biomasa - Search",
+   "fecha": "2026-11-22",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 1,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321062",
+   "campana": "CU Portugal - Forestal - Search",
+   "fecha": "2026-11-22",
+   "coste": 4123.05,
+   "clics": 2,
+   "impresiones": 22,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321077",
+   "campana": "CU Portugal - Smeta - Search",
+   "fecha": "2026-11-22",
+   "coste": 4469.53,
+   "clics": 3,
+   "impresiones": 53,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321080",
+   "campana": "CU Portugal - Textile - Search",
+   "fecha": "2026-11-22",
+   "coste": 1230.93,
+   "clics": 1,
+   "impresiones": 24,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24447492636",
+   "campana": "CU United States - Organic - Competidores USDA NOP - Search",
+   "fecha": "2026-11-22",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 29,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24164537216",
+   "campana": "CU United States - Organic - USDA NOP - Search",
+   "fecha": "2026-11-22",
+   "coste": 29915.51,
+   "clics": 2,
+   "impresiones": 52,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24231149725",
+   "campana": "PCU - Argentina - Competidores ISO 27001 - Search",
+   "fecha": "2026-11-22",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 3,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24231149722",
+   "campana": "PCU - Argentina - ISO 27001 - Search",
+   "fecha": "2026-11-22",
+   "coste": 14748.62,
+   "clics": 7,
+   "impresiones": 90,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24231149728",
+   "campana": "PCU - España - ISO 27001 - Search",
+   "fecha": "2026-11-22",
+   "coste": 14396.02,
+   "clics": 4,
+   "impresiones": 105,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24528071024",
+   "campana": "PS Argentina - Evento TecnoManí - Search",
+   "fecha": "2026-11-22",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 4,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321053",
+   "campana": "PS Argentina - SuSo - Agricultura regenerativa- Search",
+   "fecha": "2026-11-22",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 2,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24256799941",
+   "campana": "CU Argentina - Agro sostentible - Search",
+   "fecha": "2026-11-23",
+   "coste": 2747.38,
+   "clics": 1,
+   "impresiones": 12,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24251193083",
+   "campana": "CU Argentina - Agroexportación - Search",
+   "fecha": "2026-11-23",
+   "coste": 4514.48,
+   "clics": 15,
+   "impresiones": 174,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24256799938",
+   "campana": "CU Argentina - Biocombustible - Search",
+   "fecha": "2026-11-23",
+   "coste": 2874.67,
+   "clics": 1,
+   "impresiones": 14,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24256799947",
+   "campana": "CU Argentina - Cadena de Custodia - Search",
+   "fecha": "2026-11-23",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 65,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24256799950",
+   "campana": "CU Argentina - GHG - Search",
+   "fecha": "2026-11-23",
+   "coste": 6605.72,
+   "clics": 2,
+   "impresiones": 11,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24256799944",
+   "campana": "CU Argentina - Industria - Search",
+   "fecha": "2026-11-23",
+   "coste": 3955.33,
+   "clics": 3,
+   "impresiones": 100,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24409220059",
+   "campana": "CU Argentina - Smeta - Search",
+   "fecha": "2026-11-23",
+   "coste": 4434.0,
+   "clics": 1,
+   "impresiones": 17,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24052475400",
+   "campana": "CU Canada - Canada Gap - Search",
+   "fecha": "2026-11-23",
+   "coste": 2528.15,
+   "clics": 1,
+   "impresiones": 9,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24052475415",
+   "campana": "CU Canada - Forestry - Search",
+   "fecha": "2026-11-23",
+   "coste": 8035.32,
+   "clics": 3,
+   "impresiones": 61,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24052475409",
+   "campana": "CU Canada - GLOBALG.A.P. - Search",
+   "fecha": "2026-11-23",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 13,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24052475277",
+   "campana": "CU Canada - Smeta - Search",
+   "fecha": "2026-11-23",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 41,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321047",
+   "campana": "CU Canada- Aqua / Fisheries - Search",
+   "fecha": "2026-11-23",
+   "coste": 4481.11,
+   "clics": 2,
+   "impresiones": 5,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321086",
+   "campana": "CU España - Bioenergia - Search",
+   "fecha": "2026-11-23",
+   "coste": 1818.39,
+   "clics": 1,
+   "impresiones": 13,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321059",
+   "campana": "CU España - Biomasa - Search",
+   "fecha": "2026-11-23",
+   "coste": 4514.37,
+   "clics": 2,
+   "impresiones": 11,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321098",
+   "campana": "CU España - CAEs - Search",
+   "fecha": "2026-11-23",
+   "coste": 2439.3,
+   "clics": 3,
+   "impresiones": 202,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321092",
+   "campana": "CU España - Forestal - Search",
+   "fecha": "2026-11-23",
+   "coste": 2065.25,
+   "clics": 2,
+   "impresiones": 31,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24052475274",
+   "campana": "CU España - GMP+ - Search",
+   "fecha": "2026-11-23",
+   "coste": 3126.67,
+   "clics": 1,
+   "impresiones": 8,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24052475271",
+   "campana": "CU España - IFS - SEARCH",
+   "fecha": "2026-11-23",
+   "coste": 2567.9,
+   "clics": 2,
+   "impresiones": 33,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321083",
+   "campana": "CU España - Plasticos - Search",
+   "fecha": "2026-11-23",
+   "coste": 4521.53,
+   "clics": 3,
+   "impresiones": 43,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321074",
+   "campana": "CU España - Smeta - Search",
+   "fecha": "2026-11-23",
+   "coste": 2185.68,
+   "clics": 2,
+   "impresiones": 3,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321089",
+   "campana": "CU España - Textile - Search",
+   "fecha": "2026-11-23",
+   "coste": 4149.79,
+   "clics": 4,
+   "impresiones": 80,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321068",
+   "campana": "CU Portugal - Bioenergia - Search",
+   "fecha": "2026-11-23",
+   "coste": 1943.99,
+   "clics": 1,
+   "impresiones": 7,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321065",
+   "campana": "CU Portugal - Biomasa - Search",
+   "fecha": "2026-11-23",
+   "coste": 1423.28,
+   "clics": 1,
+   "impresiones": 4,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321062",
+   "campana": "CU Portugal - Forestal - Search",
+   "fecha": "2026-11-23",
+   "coste": 1407.01,
+   "clics": 1,
+   "impresiones": 22,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24052475268",
+   "campana": "CU Portugal - GMP+ - SEARCH",
+   "fecha": "2026-11-23",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 2,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321095",
+   "campana": "CU Portugal - Plasticos - Search",
+   "fecha": "2026-11-23",
+   "coste": 4500.21,
+   "clics": 2,
+   "impresiones": 7,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321077",
+   "campana": "CU Portugal - Smeta - Search",
+   "fecha": "2026-11-23",
+   "coste": 4522.61,
+   "clics": 2,
+   "impresiones": 130,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321080",
+   "campana": "CU Portugal - Textile - Search",
+   "fecha": "2026-11-23",
+   "coste": 2752.0,
+   "clics": 3,
+   "impresiones": 31,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24447492636",
+   "campana": "CU United States - Organic - Competidores USDA NOP - Search",
+   "fecha": "2026-11-23",
+   "coste": 29820.74,
+   "clics": 1,
+   "impresiones": 26,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24164537216",
+   "campana": "CU United States - Organic - USDA NOP - Search",
+   "fecha": "2026-11-23",
+   "coste": 29773.36,
+   "clics": 2,
+   "impresiones": 109,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24231149722",
+   "campana": "PCU - Argentina - ISO 27001 - Search",
+   "fecha": "2026-11-23",
+   "coste": 18835.06,
+   "clics": 5,
+   "impresiones": 141,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24231149731",
+   "campana": "PCU - España - Competidores ISO 27001 - Search",
+   "fecha": "2026-11-23",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 1,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24231149728",
+   "campana": "PCU - España - ISO 27001 - Search",
+   "fecha": "2026-11-23",
+   "coste": 31973.74,
+   "clics": 10,
+   "impresiones": 182,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321050",
+   "campana": "PS Argentina - CeSu - Preparacion para certificaciones - Search",
+   "fecha": "2026-11-23",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 2,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24528071024",
+   "campana": "PS Argentina - Evento TecnoManí - Search",
+   "fecha": "2026-11-23",
+   "coste": 2300.79,
+   "clics": 2,
+   "impresiones": 26,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24052475406",
+   "campana": "PS Argentina - SuSo - Trazabilidad / EUDR - Search",
+   "fecha": "2026-11-23",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 2,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24256799941",
+   "campana": "CU Argentina - Agro sostentible - Search",
+   "fecha": "2026-11-24",
+   "coste": 985.61,
+   "clics": 1,
+   "impresiones": 23,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24251193083",
+   "campana": "CU Argentina - Agroexportación - Search",
+   "fecha": "2026-11-24",
+   "coste": 2813.64,
+   "clics": 12,
+   "impresiones": 490,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24256799938",
+   "campana": "CU Argentina - Biocombustible - Search",
+   "fecha": "2026-11-24",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 23,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24256799947",
+   "campana": "CU Argentina - Cadena de Custodia - Search",
+   "fecha": "2026-11-24",
+   "coste": 2973.25,
+   "clics": 4,
+   "impresiones": 33,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24256799950",
+   "campana": "CU Argentina - GHG - Search",
+   "fecha": "2026-11-24",
+   "coste": 4094.3,
+   "clics": 1,
+   "impresiones": 17,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24256799944",
+   "campana": "CU Argentina - Industria - Search",
+   "fecha": "2026-11-24",
+   "coste": 3350.17,
+   "clics": 2,
+   "impresiones": 78,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24409220059",
+   "campana": "CU Argentina - Smeta - Search",
+   "fecha": "2026-11-24",
+   "coste": 6986.19,
+   "clics": 3,
+   "impresiones": 9,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24052475415",
+   "campana": "CU Canada - Forestry - Search",
+   "fecha": "2026-11-24",
+   "coste": 5503.51,
+   "clics": 2,
+   "impresiones": 25,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24052475409",
+   "campana": "CU Canada - GLOBALG.A.P. - Search",
+   "fecha": "2026-11-24",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 4,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24052475277",
+   "campana": "CU Canada - Smeta - Search",
+   "fecha": "2026-11-24",
+   "coste": 3578.22,
+   "clics": 2,
+   "impresiones": 8,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321047",
+   "campana": "CU Canada- Aqua / Fisheries - Search",
+   "fecha": "2026-11-24",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 9,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321086",
+   "campana": "CU España - Bioenergia - Search",
+   "fecha": "2026-11-24",
+   "coste": 2448.8,
+   "clics": 3,
+   "impresiones": 11,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321059",
+   "campana": "CU España - Biomasa - Search",
+   "fecha": "2026-11-24",
+   "coste": 2082.92,
+   "clics": 1,
+   "impresiones": 11,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321098",
+   "campana": "CU España - CAEs - Search",
+   "fecha": "2026-11-24",
+   "coste": 740.74,
+   "clics": 1,
+   "impresiones": 86,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321092",
+   "campana": "CU España - Forestal - Search",
+   "fecha": "2026-11-24",
+   "coste": 998.43,
+   "clics": 1,
+   "impresiones": 21,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24052475274",
+   "campana": "CU España - GMP+ - Search",
+   "fecha": "2026-11-24",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 9,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24052475271",
+   "campana": "CU España - IFS - SEARCH",
+   "fecha": "2026-11-24",
+   "coste": 1279.08,
+   "clics": 1,
+   "impresiones": 87,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321083",
+   "campana": "CU España - Plasticos - Search",
+   "fecha": "2026-11-24",
+   "coste": 4486.97,
+   "clics": 3,
+   "impresiones": 29,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321074",
+   "campana": "CU España - Smeta - Search",
+   "fecha": "2026-11-24",
+   "coste": 2395.0,
+   "clics": 3,
+   "impresiones": 42,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321089",
+   "campana": "CU España - Textile - Search",
+   "fecha": "2026-11-24",
+   "coste": 947.2,
+   "clics": 2,
+   "impresiones": 9,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321068",
+   "campana": "CU Portugal - Bioenergia - Search",
+   "fecha": "2026-11-24",
+   "coste": 1824.71,
+   "clics": 1,
+   "impresiones": 8,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321065",
+   "campana": "CU Portugal - Biomasa - Search",
+   "fecha": "2026-11-24",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 1,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321062",
+   "campana": "CU Portugal - Forestal - Search",
+   "fecha": "2026-11-24",
+   "coste": 2451.18,
+   "clics": 2,
+   "impresiones": 11,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24052475268",
+   "campana": "CU Portugal - GMP+ - SEARCH",
+   "fecha": "2026-11-24",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 2,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321095",
+   "campana": "CU Portugal - Plasticos - Search",
+   "fecha": "2026-11-24",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 6,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321077",
+   "campana": "CU Portugal - Smeta - Search",
+   "fecha": "2026-11-24",
+   "coste": 4455.99,
+   "clics": 3,
+   "impresiones": 64,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321080",
+   "campana": "CU Portugal - Textile - Search",
+   "fecha": "2026-11-24",
+   "coste": 1106.61,
+   "clics": 1,
+   "impresiones": 31,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24447492636",
+   "campana": "CU United States - Organic - Competidores USDA NOP - Search",
+   "fecha": "2026-11-24",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 8,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24164537216",
+   "campana": "CU United States - Organic - USDA NOP - Search",
+   "fecha": "2026-11-24",
+   "coste": 5757.06,
+   "clics": 2,
+   "impresiones": 15,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24231149725",
+   "campana": "PCU - Argentina - Competidores ISO 27001 - Search",
+   "fecha": "2026-11-24",
+   "coste": 812.89,
+   "clics": 1,
+   "impresiones": 4,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24231149722",
+   "campana": "PCU - Argentina - ISO 27001 - Search",
+   "fecha": "2026-11-24",
+   "coste": 15553.88,
+   "clics": 5,
+   "impresiones": 69,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24231149731",
+   "campana": "PCU - España - Competidores ISO 27001 - Search",
+   "fecha": "2026-11-24",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 3,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24231149728",
+   "campana": "PCU - España - ISO 27001 - Search",
+   "fecha": "2026-11-24",
+   "coste": 16491.88,
+   "clics": 5,
+   "impresiones": 180,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321071",
+   "campana": "PS Argentina - Bioenergia / Biocombustibles - Search",
+   "fecha": "2026-11-24",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 12,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321050",
+   "campana": "PS Argentina - CeSu - Preparacion para certificaciones - Search",
+   "fecha": "2026-11-24",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 14,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24528071024",
+   "campana": "PS Argentina - Evento TecnoManí - Search",
+   "fecha": "2026-11-24",
+   "coste": 17086.74,
+   "clics": 11,
+   "impresiones": 184,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321044",
+   "campana": "PS Argentina - SuSe - Huella de carbono / GEI - Search",
+   "fecha": "2026-11-24",
+   "coste": 55.29,
+   "clics": 1,
+   "impresiones": 7,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24052475403",
+   "campana": "PS Argentina - SuSo - Abastecimiento sostenible - Search",
+   "fecha": "2026-11-24",
+   "coste": 0.15,
+   "clics": 1,
+   "impresiones": 5,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321053",
+   "campana": "PS Argentina - SuSo - Agricultura regenerativa- Search",
+   "fecha": "2026-11-24",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 17,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24052475406",
+   "campana": "PS Argentina - SuSo - Trazabilidad / EUDR - Search",
+   "fecha": "2026-11-24",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 8,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24256799941",
+   "campana": "CU Argentina - Agro sostentible - Search",
+   "fecha": "2026-11-25",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 25,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24251193083",
+   "campana": "CU Argentina - Agroexportación - Search",
+   "fecha": "2026-11-25",
+   "coste": 338.96,
+   "clics": 6,
+   "impresiones": 88,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24256799938",
+   "campana": "CU Argentina - Biocombustible - Search",
+   "fecha": "2026-11-25",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 3,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24256799947",
+   "campana": "CU Argentina - Cadena de Custodia - Search",
+   "fecha": "2026-11-25",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 1,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24409220059",
+   "campana": "CU Argentina - Smeta - Search",
+   "fecha": "2026-11-25",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 3,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321065",
+   "campana": "CU Portugal - Biomasa - Search",
+   "fecha": "2026-11-25",
+   "coste": 2439.3,
+   "clics": 1,
+   "impresiones": 5,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321080",
+   "campana": "CU Portugal - Textile - Search",
+   "fecha": "2026-11-25",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 2,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24231149725",
+   "campana": "PCU - Argentina - Competidores ISO 27001 - Search",
+   "fecha": "2026-11-25",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 8,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321071",
+   "campana": "PS Argentina - Bioenergia / Biocombustibles - Search",
+   "fecha": "2026-11-25",
+   "coste": 4517.91,
+   "clics": 2,
+   "impresiones": 30,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321050",
+   "campana": "PS Argentina - CeSu - Preparacion para certificaciones - Search",
+   "fecha": "2026-11-25",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 5,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24528071024",
+   "campana": "PS Argentina - Evento TecnoManí - Search",
+   "fecha": "2026-11-25",
+   "coste": 29999.56,
+   "clics": 25,
+   "impresiones": 204,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321056",
+   "campana": "PS Argentina - SuSe - ESG / Reportes - Search",
+   "fecha": "2026-11-25",
+   "coste": 416.93,
+   "clics": 1,
+   "impresiones": 12,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321044",
+   "campana": "PS Argentina - SuSe - Huella de carbono / GEI - Search",
+   "fecha": "2026-11-25",
+   "coste": 823.8,
+   "clics": 2,
+   "impresiones": 13,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24052475403",
+   "campana": "PS Argentina - SuSo - Abastecimiento sostenible - Search",
+   "fecha": "2026-11-25",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 3,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321053",
+   "campana": "PS Argentina - SuSo - Agricultura regenerativa- Search",
+   "fecha": "2026-11-25",
+   "coste": 2100.17,
+   "clics": 2,
+   "impresiones": 92,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24052475406",
+   "campana": "PS Argentina - SuSo - Trazabilidad / EUDR - Search",
+   "fecha": "2026-11-25",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 7,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24256799941",
+   "campana": "CU Argentina - Agro sostentible - Search",
+   "fecha": "2026-11-26",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 54,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24251193083",
+   "campana": "CU Argentina - Agroexportación - Search",
+   "fecha": "2026-11-26",
+   "coste": 424.83,
+   "clics": 3,
+   "impresiones": 90,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24256799938",
+   "campana": "CU Argentina - Biocombustible - Search",
+   "fecha": "2026-11-26",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 2,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24256799947",
+   "campana": "CU Argentina - Cadena de Custodia - Search",
+   "fecha": "2026-11-26",
+   "coste": 308.6,
+   "clics": 3,
+   "impresiones": 8,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24256799950",
+   "campana": "CU Argentina - GHG - Search",
+   "fecha": "2026-11-26",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 1,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24409220059",
+   "campana": "CU Argentina - Smeta - Search",
+   "fecha": "2026-11-26",
+   "coste": 5373.52,
+   "clics": 3,
+   "impresiones": 11,
+   "conversiones": 1.0
+  },
+  {
+   "ads_id": "24052475277",
+   "campana": "CU Canada - Smeta - Search",
+   "fecha": "2026-11-26",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 1,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321083",
+   "campana": "CU España - Plasticos - Search",
+   "fecha": "2026-11-26",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 1,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321074",
+   "campana": "CU España - Smeta - Search",
+   "fecha": "2026-11-26",
+   "coste": 12.36,
+   "clics": 1,
+   "impresiones": 2,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321065",
+   "campana": "CU Portugal - Biomasa - Search",
+   "fecha": "2026-11-26",
+   "coste": 2903.79,
+   "clics": 1,
+   "impresiones": 2,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321095",
+   "campana": "CU Portugal - Plasticos - Search",
+   "fecha": "2026-11-26",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 2,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321077",
+   "campana": "CU Portugal - Smeta - Search",
+   "fecha": "2026-11-26",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 1,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321080",
+   "campana": "CU Portugal - Textile - Search",
+   "fecha": "2026-11-26",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 3,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24231149725",
+   "campana": "PCU - Argentina - Competidores ISO 27001 - Search",
+   "fecha": "2026-11-26",
+   "coste": 2261.67,
+   "clics": 1,
+   "impresiones": 5,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24231149731",
+   "campana": "PCU - España - Competidores ISO 27001 - Search",
+   "fecha": "2026-11-26",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 2,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321071",
+   "campana": "PS Argentina - Bioenergia / Biocombustibles - Search",
+   "fecha": "2026-11-26",
+   "coste": 6130.73,
+   "clics": 2,
+   "impresiones": 6,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321050",
+   "campana": "PS Argentina - CeSu - Preparacion para certificaciones - Search",
+   "fecha": "2026-11-26",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 3,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24528071024",
+   "campana": "PS Argentina - Evento TecnoManí - Search",
+   "fecha": "2026-11-26",
+   "coste": 29614.71,
+   "clics": 44,
+   "impresiones": 394,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321056",
+   "campana": "PS Argentina - SuSe - ESG / Reportes - Search",
+   "fecha": "2026-11-26",
+   "coste": 430.13,
+   "clics": 1,
+   "impresiones": 11,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321044",
+   "campana": "PS Argentina - SuSe - Huella de carbono / GEI - Search",
+   "fecha": "2026-11-26",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 21,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24052475403",
+   "campana": "PS Argentina - SuSo - Abastecimiento sostenible - Search",
+   "fecha": "2026-11-26",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 3,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321053",
+   "campana": "PS Argentina - SuSo - Agricultura regenerativa- Search",
+   "fecha": "2026-11-26",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 76,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24256799941",
+   "campana": "CU Argentina - Agro sostentible - Search",
+   "fecha": "2026-11-27",
+   "coste": 2995.62,
+   "clics": 2,
+   "impresiones": 23,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24251193083",
+   "campana": "CU Argentina - Agroexportación - Search",
+   "fecha": "2026-11-27",
+   "coste": 1759.2,
+   "clics": 8,
+   "impresiones": 174,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24256799938",
+   "campana": "CU Argentina - Biocombustible - Search",
+   "fecha": "2026-11-27",
+   "coste": 45.02,
+   "clics": 1,
+   "impresiones": 14,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24256799947",
+   "campana": "CU Argentina - Cadena de Custodia - Search",
+   "fecha": "2026-11-27",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 4,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24256799944",
+   "campana": "CU Argentina - Industria - Search",
+   "fecha": "2026-11-27",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 6,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24409220059",
+   "campana": "CU Argentina - Smeta - Search",
+   "fecha": "2026-11-27",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 5,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24052475415",
+   "campana": "CU Canada - Forestry - Search",
+   "fecha": "2026-11-27",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 2,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321098",
+   "campana": "CU España - CAEs - Search",
+   "fecha": "2026-11-27",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 1,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321074",
+   "campana": "CU España - Smeta - Search",
+   "fecha": "2026-11-27",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 1,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321068",
+   "campana": "CU Portugal - Bioenergia - Search",
+   "fecha": "2026-11-27",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 1,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321065",
+   "campana": "CU Portugal - Biomasa - Search",
+   "fecha": "2026-11-27",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 2,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321080",
+   "campana": "CU Portugal - Textile - Search",
+   "fecha": "2026-11-27",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 5,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24164537216",
+   "campana": "CU United States - Organic - USDA NOP - Search",
+   "fecha": "2026-11-27",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 1,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24231149725",
+   "campana": "PCU - Argentina - Competidores ISO 27001 - Search",
+   "fecha": "2026-11-27",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 5,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24231149722",
+   "campana": "PCU - Argentina - ISO 27001 - Search",
+   "fecha": "2026-11-27",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 8,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321071",
+   "campana": "PS Argentina - Bioenergia / Biocombustibles - Search",
+   "fecha": "2026-11-27",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 21,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321050",
+   "campana": "PS Argentina - CeSu - Preparacion para certificaciones - Search",
+   "fecha": "2026-11-27",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 3,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24528071024",
+   "campana": "PS Argentina - Evento TecnoManí - Search",
+   "fecha": "2026-11-27",
+   "coste": 5497.83,
+   "clics": 7,
+   "impresiones": 81,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321056",
+   "campana": "PS Argentina - SuSe - ESG / Reportes - Search",
+   "fecha": "2026-11-27",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 2,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321044",
+   "campana": "PS Argentina - SuSe - Huella de carbono / GEI - Search",
+   "fecha": "2026-11-27",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 6,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321053",
+   "campana": "PS Argentina - SuSo - Agricultura regenerativa- Search",
+   "fecha": "2026-11-27",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 25,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24052475406",
+   "campana": "PS Argentina - SuSo - Trazabilidad / EUDR - Search",
+   "fecha": "2026-11-27",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 1,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24256799941",
+   "campana": "CU Argentina - Agro sostentible - Search",
+   "fecha": "2026-11-28",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 11,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24251193083",
+   "campana": "CU Argentina - Agroexportación - Search",
+   "fecha": "2026-11-28",
+   "coste": 271.29,
+   "clics": 3,
+   "impresiones": 131,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24256799938",
+   "campana": "CU Argentina - Biocombustible - Search",
+   "fecha": "2026-11-28",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 3,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24256799947",
+   "campana": "CU Argentina - Cadena de Custodia - Search",
+   "fecha": "2026-11-28",
+   "coste": 253.24,
+   "clics": 1,
+   "impresiones": 9,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24256799944",
+   "campana": "CU Argentina - Industria - Search",
+   "fecha": "2026-11-28",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 2,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321059",
+   "campana": "CU España - Biomasa - Search",
+   "fecha": "2026-11-28",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 1,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321098",
+   "campana": "CU España - CAEs - Search",
+   "fecha": "2026-11-28",
+   "coste": 4231.52,
+   "clics": 1,
+   "impresiones": 3,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321092",
+   "campana": "CU España - Forestal - Search",
+   "fecha": "2026-11-28",
+   "coste": 228.26,
+   "clics": 1,
+   "impresiones": 1,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24052475271",
+   "campana": "CU España - IFS - SEARCH",
+   "fecha": "2026-11-28",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 1,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321074",
+   "campana": "CU España - Smeta - Search",
+   "fecha": "2026-11-28",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 1,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321062",
+   "campana": "CU Portugal - Forestal - Search",
+   "fecha": "2026-11-28",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 2,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321080",
+   "campana": "CU Portugal - Textile - Search",
+   "fecha": "2026-11-28",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 1,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24164537216",
+   "campana": "CU United States - Organic - USDA NOP - Search",
+   "fecha": "2026-11-28",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 1,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24231149725",
+   "campana": "PCU - Argentina - Competidores ISO 27001 - Search",
+   "fecha": "2026-11-28",
+   "coste": 2356.24,
+   "clics": 1,
+   "impresiones": 7,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24231149722",
+   "campana": "PCU - Argentina - ISO 27001 - Search",
+   "fecha": "2026-11-28",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 11,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321071",
+   "campana": "PS Argentina - Bioenergia / Biocombustibles - Search",
+   "fecha": "2026-11-28",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 8,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321050",
+   "campana": "PS Argentina - CeSu - Preparacion para certificaciones - Search",
+   "fecha": "2026-11-28",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 7,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321044",
+   "campana": "PS Argentina - SuSe - Huella de carbono / GEI - Search",
+   "fecha": "2026-11-28",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 5,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321053",
+   "campana": "PS Argentina - SuSo - Agricultura regenerativa- Search",
+   "fecha": "2026-11-28",
+   "coste": 444.28,
+   "clics": 1,
+   "impresiones": 14,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24052475406",
+   "campana": "PS Argentina - SuSo - Trazabilidad / EUDR - Search",
+   "fecha": "2026-11-28",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 1,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24256799941",
+   "campana": "CU Argentina - Agro sostentible - Search",
+   "fecha": "2026-11-29",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 2,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24251193083",
+   "campana": "CU Argentina - Agroexportación - Search",
+   "fecha": "2026-11-29",
+   "coste": 1959.96,
+   "clics": 7,
+   "impresiones": 220,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24256799938",
+   "campana": "CU Argentina - Biocombustible - Search",
+   "fecha": "2026-11-29",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 5,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24256799947",
+   "campana": "CU Argentina - Cadena de Custodia - Search",
+   "fecha": "2026-11-29",
+   "coste": 30.02,
+   "clics": 1,
+   "impresiones": 3,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24256799950",
+   "campana": "CU Argentina - GHG - Search",
+   "fecha": "2026-11-29",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 3,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24256799944",
+   "campana": "CU Argentina - Industria - Search",
+   "fecha": "2026-11-29",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 9,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24409220059",
+   "campana": "CU Argentina - Smeta - Search",
+   "fecha": "2026-11-29",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 1,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24052475400",
+   "campana": "CU Canada - Canada Gap - Search",
+   "fecha": "2026-11-29",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 1,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24052475415",
+   "campana": "CU Canada - Forestry - Search",
+   "fecha": "2026-11-29",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 1,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24052475409",
+   "campana": "CU Canada - GLOBALG.A.P. - Search",
+   "fecha": "2026-11-29",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 1,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24052475277",
+   "campana": "CU Canada - Smeta - Search",
+   "fecha": "2026-11-29",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 2,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321098",
+   "campana": "CU España - CAEs - Search",
+   "fecha": "2026-11-29",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 8,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24052475271",
+   "campana": "CU España - IFS - SEARCH",
+   "fecha": "2026-11-29",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 2,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321083",
+   "campana": "CU España - Plasticos - Search",
+   "fecha": "2026-11-29",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 1,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321089",
+   "campana": "CU España - Textile - Search",
+   "fecha": "2026-11-29",
+   "coste": 1011.87,
+   "clics": 1,
+   "impresiones": 3,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321077",
+   "campana": "CU Portugal - Smeta - Search",
+   "fecha": "2026-11-29",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 1,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321080",
+   "campana": "CU Portugal - Textile - Search",
+   "fecha": "2026-11-29",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 1,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24164537216",
+   "campana": "CU United States - Organic - USDA NOP - Search",
+   "fecha": "2026-11-29",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 2,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24231149722",
+   "campana": "PCU - Argentina - ISO 27001 - Search",
+   "fecha": "2026-11-29",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 4,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321071",
+   "campana": "PS Argentina - Bioenergia / Biocombustibles - Search",
+   "fecha": "2026-11-29",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 4,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321050",
+   "campana": "PS Argentina - CeSu - Preparacion para certificaciones - Search",
+   "fecha": "2026-11-29",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 3,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321044",
+   "campana": "PS Argentina - SuSe - Huella de carbono / GEI - Search",
+   "fecha": "2026-11-29",
+   "coste": 1.36,
+   "clics": 1,
+   "impresiones": 9,
+   "conversiones": 0.0
+  },
+  {
+   "ads_id": "24057321053",
+   "campana": "PS Argentina - SuSo - Agricultura regenerativa- Search",
+   "fecha": "2026-11-29",
+   "coste": 0.0,
+   "clics": 0,
+   "impresiones": 20,
    "conversiones": 0.0
   }
  ]
