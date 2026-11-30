@@ -28,6 +28,15 @@ red. `entrega_paid.py --mes 2026-10 --forzar --sin-meta` regeneró octubre en un
 frena y avisa. El `ignoreCommand` de Vercel quedó comprobado en el PR #1: el commit que tocaba la web desplegó y los
 que solo tocaban `analisis/` quedaron «Canceled by Ignored Build Step».
 
+**Segunda corrida (30 nov 2026, semanal manual):** con el repo y el conector de Supabase anduvo de punta a punta.
+Dos lecciones: (1) en la imagen `pip` es de Python 3.13 y `python3` es 3.11, así que el hook instalaba en el Python
+equivocado y `chequear_accesos.py` daba FALLA por módulos faltantes; además el PyYAML de Debian no se deja desinstalar.
+`nube/sesion.sh` ahora usa `python3 -m pip ... --ignore-installed PyYAML`. (2) Una campaña nueva (PS Argentina - Evento
+TecnoManí, 24528071024) no estaba en `seo_sem.campanas`, y el `join` de `metricas_dia`/`cambios_ads` descarta sus filas
+sin avisar: siempre verificar filas por día contra el JSON; si faltan, cargar esa campaña desde
+`publicar.py --solo campanas` (solo su fila) y reenviar. Para ahorrar, antes de mandar todo conviene comparar en la base
+(sumas por día de `metricas_dia`, md5 por evento de `cambios_ads`) y mandar solo lo que falta o cambió.
+
 **Lo que hace una persona, no Claude:**
 - Agregar AnnaPCU/Marcomms-Seo-Sem a los repositorios del entorno «SEO-SEM» (obligatorio) y el conector de Supabase
   a las tareas semanal, cierre y recomendaciones (desde una sesión no se pueden guardar conectores en esta org).

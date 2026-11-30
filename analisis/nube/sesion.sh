@@ -8,8 +8,10 @@ cd "$CLAUDE_PROJECT_DIR/analisis" || exit 0
 export TZ=America/Argentina/Buenos_Aires
 if [ -n "$CLAUDE_ENV_FILE" ]; then echo "export TZ=America/Argentina/Buenos_Aires" >> "$CLAUDE_ENV_FILE"; fi
 if ! python3 -c "import pandas, google.ads.googleads, googleapiclient, yaml" 2>/dev/null; then
-  pip install -q --break-system-packages -r requirements.txt >/tmp/pip_seosem.log 2>&1 \
-    || pip install -q -r requirements.txt >>/tmp/pip_seosem.log 2>&1 \
+  # «python3 -m pip» y no «pip»: en la imagen de la nube pip es de otro Python (3.13) y python3 es 3.11 (30 nov 2026).
+  # --ignore-installed porque el PyYAML de Debian no se puede desinstalar y frenaba toda la instalación.
+  python3 -m pip install -q --break-system-packages --ignore-installed PyYAML -r requirements.txt >/tmp/pip_seosem.log 2>&1 \
+    || python3 -m pip install -q -r requirements.txt >>/tmp/pip_seosem.log 2>&1 \
     || echo "pip falló: ver /tmp/pip_seosem.log"
 fi
 python3 scripts/datos_gz.py descomprimir
