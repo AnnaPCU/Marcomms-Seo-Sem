@@ -23,7 +23,14 @@ red. `entrega_paid.py --mes 2026-10 --forzar --sin-meta` regeneró octubre en un
 - Meta se puede renovar sin la compu con la variable `META_ACCESS_TOKEN` (texto); Google no: la reautorización
   necesita un navegador y una compu cualquiera con el repo (ver «Renovar un acceso» en `nube/LEEME.md`).
 
+**Primera corrida (30 nov 2026):** la tarea semanal arrancó sin el repo (el entorno no tenía repositorios) y sin
+`add_repo`; lo clonó anónimo, vio que el PR #1 no estaba mergeado y frenó bien. Desde entonces, sin el repo la tarea
+frena y avisa. El `ignoreCommand` de Vercel quedó comprobado en el PR #1: el commit que tocaba la web desplegó y los
+que solo tocaban `analisis/` quedaron «Canceled by Ignored Build Step».
+
 **Lo que hace una persona, no Claude:**
+- Agregar AnnaPCU/Marcomms-Seo-Sem a los repositorios del entorno «SEO-SEM» (obligatorio) y el conector de Supabase
+  a las tareas semanal, cierre y recomendaciones (desde una sesión no se pueden guardar conectores en esta org).
 - Aprobar los PR de las tareas.
 - Las reglas de permiso de `.claude/settings.json` (el clasificador no deja que Claude se las agregue): bloque listo en
   `nube/TAREAS.md`, «Permisos».
