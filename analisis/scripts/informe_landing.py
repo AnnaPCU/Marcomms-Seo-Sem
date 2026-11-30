@@ -57,7 +57,9 @@ def grafico_barras(g, t):
     meses, series = g["meses"], g["series"]
     W, H, pad_l, pad_b, pad_t = 640, 230, 44, 34, 18
     mx = max(max(s["valores"]) for s in series)
-    paso = next(p for p in (1, 2, 5, 10, 20, 25, 50, 100, 200, 250, 500, 1000, 2000, 2500, 5000, 10000, 10**9) if p * 4 >= mx)
+    paso = next(p for p in (1, 2, 5, 10, 20, 25, 50, 100, 200, 250, 500, 1000, 2000, 2500, 5000, 10000, 20000, 25000, 50000, 100000, 200000, 250000, 500000, 10**6, 10**9) if p * 4 >= mx)
+    # el margen izquierdo crece con el ancho de la etiqueta más larga del eje (p. ej. «100.000»)
+    pad_l = max(pad_l, 8 + 7 * len(f"{paso * 4:,}"))
     top = paso * 4 * 1.08
     bw = (W - pad_l - 20) / len(meses)
     y = lambda v: pad_t + (H - pad_t - pad_b) * (1 - v / top)

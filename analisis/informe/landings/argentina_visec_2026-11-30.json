@@ -1,0 +1,360 @@
+{
+  "marca": "cu",
+  "slug": "ar-visec-20261130",
+  "nombre": "VISEC – Plataforma de trazabilidad para soja y carne sin deforestación",
+  "url": "https://argentina.controlunion.com/programa-de-certificacion/visec-plataforma-de-trazabilidad-para-soja-y-carne-sin-deforestacion/",
+  "kpis": [
+    {
+      "valor": "40.631",
+      "etiqueta": "Impresiones en noviembre",
+      "nota": "1 al 28 nov · 10 veces las de septiembre"
+    },
+    {
+      "valor": "0,37%",
+      "etiqueta": "CTR de noviembre",
+      "nota": "152 clics · «visec carne»: 0,11%"
+    },
+    {
+      "valor": "483",
+      "etiqueta": "Sesiones orgánicas GA4",
+      "nota": "página en español · dic 2025–nov 2026"
+    },
+    {
+      "valor": "0",
+      "etiqueta": "Contactos desde la página",
+      "nota": "2 desde la versión en inglés (jun y oct)"
+    }
+  ],
+  "diag_sub": "La demanda de VISEC se multiplicó, pero la página no responde lo que se busca",
+  "grafico_mes": {
+    "titulo": "Impresiones orgánicas por mes",
+    "cap": "Search Console. Página en español y versión en inglés. Noviembre hasta el día 28.",
+    "meses": [
+      "mar",
+      "abr",
+      "may",
+      "jun",
+      "jul",
+      "ago",
+      "sep",
+      "oct",
+      "nov"
+    ],
+    "ultimo_parcial": true,
+    "series": [
+      {
+        "nombre": "Página en español",
+        "valores": [
+          649,
+          651,
+          6190,
+          3783,
+          909,
+          1532,
+          3849,
+          16582,
+          40631
+        ]
+      },
+      {
+        "nombre": "Versión en inglés",
+        "valores": [
+          572,
+          618,
+          680,
+          702,
+          642,
+          692,
+          775,
+          1070,
+          960
+        ]
+      }
+    ]
+  },
+  "ranking": {
+    "titulo": "Qué buscan quienes llegan a la página",
+    "cap": "Búsquedas visibles de la página en español, agrupadas por intención (agosto 2025 a noviembre 2026). La página no tiene sección propia de carne ni una respuesta directa a «qué es VISEC».",
+    "unidad": "impresiones orgánicas · Search Console",
+    "filas": [
+      {
+        "etiqueta": "VISEC (marca y variantes)",
+        "nota": "posición 4,9 · CTR 0,60%",
+        "valor": 31782
+      },
+      {
+        "etiqueta": "VISEC Carne",
+        "nota": "posición 7,5 · CTR 0,26%",
+        "valor": 20970,
+        "destacar": true
+      },
+      {
+        "etiqueta": "Qué es VISEC",
+        "nota": "posición 5,3 · CTR 0,58%",
+        "valor": 6706,
+        "destacar": true
+      },
+      {
+        "etiqueta": "VISEC Soja",
+        "nota": "posición 3,1 · CTR 1,14%",
+        "valor": 2635
+      },
+      {
+        "etiqueta": "Ingreso o inscripción",
+        "nota": "posición 7,6 · CTR 0,45%",
+        "valor": 1774
+      }
+    ]
+  },
+  "pasos": [
+    {
+      "titulo": "Title y meta description",
+      "donde": "WordPress › página VISEC › SEO",
+      "tipo": "SEO",
+      "cambios": [
+        {
+          "campo": "Title",
+          "hoy": "VISEC: soja y carne sin deforestación | Control Union",
+          "cargar": "Qué es VISEC: verificación de soja y carne | Control Union",
+          "max": 60
+        },
+        {
+          "campo": "Meta description",
+          "hoy": "Control Union es organismo de verificación de VISEC: verificamos plantas, puertos y embarques de soja y carne para exportar a la UE según la EUDR.",
+          "cargar": "VISEC es la plataforma argentina de trazabilidad de soja y carne para la EUDR. Control Union, organismo autorizado, verifica plantas, puertos y embarques.",
+          "max": 155
+        }
+      ],
+      "por_que": [
+        "La consulta «visec que es» pasó de 122 impresiones en septiembre a 2.165 en noviembre, y su posición media empeoró de una banda de 2 a 3 (mayo a septiembre) a 6,3.",
+        "El snippet actual habla del servicio, pero no dice qué es VISEC. El nuevo responde primero la pregunta y después explica el rol de Control Union."
+      ]
+    },
+    {
+      "titulo": "Párrafo de entrada que responde primero",
+      "donde": "Landing › primer párrafo bajo el H1 y sección «Acerca del Protocolo Visec»",
+      "tipo": "AEO",
+      "nota": "El párrafo actual enumera las organizaciones que desarrollaron VISEC y una de ellas es otra marca del grupo: en una página de Control Union no se nombra. El texto nuevo no incluye la lista.",
+      "cambios": [
+        {
+          "campo": "Párrafo bajo el H1",
+          "hoy": "VISEC es una plataforma nacional desarrollada por organizaciones argentinas clave (…). Su objetivo es garantizar la trazabilidad ambiental y de cumplimiento legal de las partidas de soja y carne vacuna, orientadas al mercado europeo, para cumplir con el Reglamento UE 2023/1115 sobre deforestación.",
+          "cargar": "VISEC es la plataforma nacional de trazabilidad que permite demostrar que la soja y la carne vacuna argentinas destinadas a la Unión Europea están libres de deforestación posterior al 31/12/2020 y tienen origen legal, como exige el Reglamento UE 2023/1115 (EUDR). Control Union es organismo de verificación autorizado de VISEC: verifica plantas, fábricas, puertos y embarques que operan en la plataforma."
+        },
+        {
+          "campo": "Enlace en el párrafo",
+          "accion": "Enlazar «Reglamento UE 2023/1115 (EUDR)» → /eudr-eu-deforestation-regulation/",
+          "cargar": "Reglamento UE 2023/1115 (EUDR)"
+        },
+        {
+          "campo": "H2",
+          "hoy": "Acerca del Protocolo Visec",
+          "cargar": "¿Qué es VISEC y cómo funciona?"
+        },
+        {
+          "campo": "Beneficio «Evidencia confiable de trazabilidad»",
+          "hoy": "Garantiza que tus productos (soja o carne) cumplen con los criterios de deforestación cero y origen legal establecidos por la normativa europea, con respaldo técnico verificable.",
+          "cargar": "Aporta evidencia verificable de que sus productos de soja o carne cumplen los criterios de deforestación cero y origen legal de la normativa europea."
+        }
+      ],
+      "por_que": [
+        "Los motores de respuesta toman la primera frase que define el término. Hoy la página dedica esa frase a quién creó la plataforma y no a qué es.",
+        "La página en español no enlaza a ninguna otra página del sitio. La página de EUDR sí enlaza a VISEC, pero el enlace no es recíproco.",
+        "Un organismo de verificación aporta evidencia; no garantiza el resultado del cliente. El registro formal del manual pide además tratar al lector de usted."
+      ]
+    },
+    {
+      "titulo": "Secciones nuevas: VISEC Carne y VISEC Soja",
+      "donde": "Landing › después de «¿Cuál es el rol de Control Union?»",
+      "tipo": "SEO",
+      "nota": "Confirmar con la unidad qué eslabones de cada cadena verifica Control Union antes de publicar. El texto usa solo lo que la página ya afirma.",
+      "cambios": [
+        {
+          "campo": "H2",
+          "cargar": "VISEC Carne: verificación de la cadena de carne vacuna"
+        },
+        {
+          "campo": "Párrafo",
+          "cargar": "VISEC Carne registra la trazabilidad de la carne vacuna argentina con destino a la Unión Europea, desde el establecimiento ganadero hasta el embarque. Control Union verifica, según el protocolo VISEC, las plantas, los puertos y los embarques de los operadores registrados, y emite el informe técnico y el certificado habilitante dentro de la plataforma."
+        },
+        {
+          "campo": "H2",
+          "cargar": "VISEC Soja: verificación de la cadena de soja"
+        },
+        {
+          "campo": "Párrafo",
+          "cargar": "VISEC Soja registra la trazabilidad de la soja argentina con destino a la Unión Europea, desde el campo georreferenciado hasta el puerto de embarque. Control Union verifica, según el protocolo VISEC, las fábricas, los puertos y los embarques de los operadores registrados."
+        }
+      ],
+      "por_que": [
+        "«visec carne» es la segunda búsqueda de la página: 20.970 impresiones en el período, 13.116 solo en noviembre, en posición 7,3 y con un CTR de 0,11%. La palabra «carne» solo aparece en el H1 y en dos frases sueltas.",
+        "En Google Ads, entre el 27 de octubre y el 25 de noviembre, el término de búsqueda «visec carne» sumó 1.482 impresiones y 66 clics: la demanda de carne es real y activa.",
+        "«visec soja» rinde mejor (posición 3,1, CTR 1,14%) y una sección propia la consolida."
+      ]
+    },
+    {
+      "titulo": "Aclaración para quien busca ingresar a la plataforma",
+      "donde": "Landing › debajo del párrafo de entrada",
+      "tipo": "SEO",
+      "cambios": [
+        {
+          "campo": "Recuadro",
+          "cargar": "¿Necesita ingresar a la plataforma VISEC o inscribirse como operador? La inscripción se realiza en el sitio oficial de VISEC. En esta página se describe el servicio de verificación de Control Union para operadores registrados."
+        },
+        {
+          "campo": "Enlace en el recuadro",
+          "accion": "Enlazar «sitio oficial de VISEC» → https://www.visec.com.ar/somos-visec/",
+          "cargar": "sitio oficial de VISEC"
+        }
+      ],
+      "por_que": [
+        "1.774 impresiones vienen de búsquedas para entrar o inscribirse («visec ingresar», «visec carne inscripcion», «carne.visec.com.ar»), con posición 7,6.",
+        "Quien busca la plataforma y llega acá sale sin saber dónde ir. El recuadro lo deriva en un clic y deja claro el rol de Control Union frente a quien sí es operador."
+      ]
+    },
+    {
+      "titulo": "Proceso como lista numerada y llamado a la acción",
+      "donde": "Landing › sección «Proceso de Aplicación»",
+      "tipo": "AEO",
+      "cambios": [
+        {
+          "campo": "H2",
+          "hoy": "Proceso de Aplicación",
+          "cargar": "Cómo solicitar la verificación VISEC"
+        },
+        {
+          "campo": "Lista numerada (reemplaza los seis bloques H3)",
+          "cargar": "1. Registrarse como operador o exportador en VISEC Soja o VISEC Carne.\n2. Solicitar a Control Union su participación como organismo de verificación.\n3. Completar el formulario oficial de solicitud de verificación.\n4. Recibir y firmar la propuesta económica, adaptada al producto, el destino y la operación.\n5. Coordinar la auditoría según el protocolo VISEC.\n6. Recibir el informe técnico y el certificado habilitante, emitidos dentro de la plataforma VISEC."
+        },
+        {
+          "campo": "Botón al pie de la lista",
+          "accion": "Botón → /contacto/",
+          "cargar": "Solicitar verificación VISEC"
+        }
+      ],
+      "por_que": [
+        "Los pasos están hoy en seis títulos H3 sin numerar. Una lista ordenada es el formato que los motores de respuesta citan para «cómo se hace».",
+        "El paso «Contactanos» no tiene enlace ni botón. Desde diciembre de 2025, la página en español registró 0 contactos y la versión en inglés, 2."
+      ]
+    },
+    {
+      "titulo": "Sección de preguntas frecuentes",
+      "donde": "Landing › antes del pie",
+      "tipo": "AEO",
+      "cambios": [
+        {
+          "campo": "H2",
+          "cargar": "Preguntas frecuentes sobre VISEC"
+        },
+        {
+          "campo": "Pregunta 1",
+          "cargar": "¿Qué es VISEC?"
+        },
+        {
+          "campo": "Respuesta 1 · 39 palabras",
+          "cargar": "VISEC es la plataforma nacional argentina de trazabilidad para soja y carne vacuna destinadas a la Unión Europea. Funciona como un sistema de monitoreo, reporte y verificación (MRV) que demuestra ausencia de deforestación y origen legal según la EUDR."
+        },
+        {
+          "campo": "Pregunta 2",
+          "cargar": "¿Qué hace Control Union como organismo de verificación de VISEC?"
+        },
+        {
+          "campo": "Respuesta 2 · 38 palabras",
+          "cargar": "Control Union está autorizado como organismo de verificación externo de la plataforma. Audita plantas, fábricas, puertos y embarques de los operadores registrados según el protocolo VISEC y emite el informe técnico y el certificado habilitante en la plataforma."
+        },
+        {
+          "campo": "Pregunta 3",
+          "cargar": "¿Qué requisitos hay que cumplir para la verificación VISEC?"
+        },
+        {
+          "campo": "Respuesta 3 · 37 palabras",
+          "cargar": "La producción debe estar georreferenciada y cargada en VISEC, sin deforestación posterior al 31/12/2020 según el control satelital. Además, el operador debe estar registrado en la plataforma y presentar la documentación de trazabilidad y las declaraciones legales."
+        },
+        {
+          "campo": "Pregunta 4",
+          "cargar": "¿Cómo se inscribe un operador en VISEC?"
+        },
+        {
+          "campo": "Respuesta 4 · 38 palabras",
+          "cargar": "La inscripción se realiza en el sitio oficial de VISEC, en VISEC Soja o VISEC Carne, como operador o exportador. Una vez registrado, el operador solicita a Control Union la verificación de sus plantas, fábricas, puertos o embarques."
+        }
+      ],
+      "por_que": [
+        "Cada respuesta tiene entre 30 y 40 palabras y responde en la primera frase, el largo que suelen citar los motores de respuesta.",
+        "Las preguntas salen de búsquedas reales de la página: «visec que es» y «que es el visec» (6.706 impresiones en el grupo), «visec inscripcion» y «visec ingresar»."
+      ]
+    },
+    {
+      "titulo": "Datos estructurados: servicio y preguntas frecuentes",
+      "donde": "Landing › bloque HTML personalizado o campo de schema",
+      "tipo": "Técnico",
+      "nota": "Pegar cada bloque dentro de <script type=\"application/ld+json\">…</script>. El texto de las preguntas tiene que coincidir con el visible en la página. El resultado enriquecido de preguntas frecuentes solo se muestra en sitios de gobierno y de salud; el marcado sirve igual para que buscadores y asistentes entiendan la página.",
+      "cambios": [
+        {
+          "campo": "JSON-LD · Service",
+          "cargar": "{\"@context\":\"https://schema.org\",\"@type\":\"Service\",\"name\":\"Verificación VISEC de soja y carne sin deforestación\",\"serviceType\":\"Verificación de trazabilidad VISEC\",\"url\":\"https://argentina.controlunion.com/programa-de-certificacion/visec-plataforma-de-trazabilidad-para-soja-y-carne-sin-deforestacion/\",\"description\":\"Verificación de plantas, fábricas, puertos y embarques de soja y carne vacuna registrados en la plataforma VISEC, para exportar a la Unión Europea según el Reglamento UE 2023/1115 (EUDR).\",\"provider\":{\"@type\":\"Organization\",\"name\":\"Control Union Argentina\",\"url\":\"https://argentina.controlunion.com/\"},\"areaServed\":{\"@type\":\"Country\",\"name\":\"Argentina\"}}"
+        },
+        {
+          "campo": "JSON-LD · FAQPage",
+          "cargar": "{\"@context\":\"https://schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"¿Qué es VISEC?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"VISEC es la plataforma nacional argentina de trazabilidad para soja y carne vacuna destinadas a la Unión Europea. Funciona como un sistema de monitoreo, reporte y verificación (MRV) que demuestra ausencia de deforestación y origen legal según la EUDR.\"}},{\"@type\":\"Question\",\"name\":\"¿Qué hace Control Union como organismo de verificación de VISEC?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Control Union está autorizado como organismo de verificación externo de la plataforma. Audita plantas, fábricas, puertos y embarques de los operadores registrados según el protocolo VISEC y emite el informe técnico y el certificado habilitante en la plataforma.\"}},{\"@type\":\"Question\",\"name\":\"¿Qué requisitos hay que cumplir para la verificación VISEC?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"La producción debe estar georreferenciada y cargada en VISEC, sin deforestación posterior al 31/12/2020 según el control satelital. Además, el operador debe estar registrado en la plataforma y presentar la documentación de trazabilidad y las declaraciones legales.\"}},{\"@type\":\"Question\",\"name\":\"¿Cómo se inscribe un operador en VISEC?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"La inscripción se realiza en el sitio oficial de VISEC, en VISEC Soja o VISEC Carne, como operador o exportador. Una vez registrado, el operador solicita a Control Union la verificación de sus plantas, fábricas, puertos o embarques.\"}}]}"
+        }
+      ],
+      "por_que": [
+        "Hoy la página solo tiene el schema genérico del sitio (Organization, WebSite y Person): nada describe el servicio de verificación.",
+        "Los dos bloques se validaron como JSON y con la prueba de resultados enriquecidos debería verse un Service y un FAQPage sin errores."
+      ]
+    },
+    {
+      "titulo": "Enlaces internos y versión en inglés",
+      "donde": "Páginas de industria y configuración de idiomas",
+      "tipo": "Técnico",
+      "cambios": [
+        {
+          "campo": "Ganadería y productos animales",
+          "accion": "Agregar enlace a esta landing",
+          "cargar": "verificación VISEC Carne"
+        },
+        {
+          "campo": "Oleaginosas, grasas y aceites",
+          "accion": "Agregar enlace a esta landing",
+          "cargar": "verificación VISEC Soja"
+        },
+        {
+          "campo": "hreflang de la versión en inglés",
+          "hoy": "hreflang=\"en-AR\"",
+          "cargar": "hreflang=\"en\""
+        }
+      ],
+      "por_que": [
+        "Las dos páginas de industria responden bien pero no enlazan a VISEC (verificado hoy).",
+        "La versión en inglés recibe búsquedas de afuera de Argentina, sobre todo de Estados Unidos, Brasil e Italia, y con en-AR queda declarada solo para Argentina. Es la versión que generó los dos contactos del año."
+      ]
+    }
+  ],
+  "medir_sub": "Contando desde el día en que se publiquen los cambios",
+  "medir": [
+    {
+      "cuando": "A las 4 semanas · Search Console",
+      "items": [
+        "CTR de la página: base 0,37% en noviembre.",
+        "«visec carne»: base posición 7,3 y CTR 0,11% en noviembre.",
+        "«visec que es»: base posición 6,3 en noviembre. El objetivo es volver a la banda de 2 a 3 que tuvo hasta septiembre.",
+        "Posición media como banda, no como cifra exacta."
+      ]
+    },
+    {
+      "cuando": "A las 4 semanas · GA4",
+      "items": [
+        "Clics en «Solicitar verificación VISEC» y vistas de /gracias-por-contactarnos/ con la página VISEC como origen: base 0.",
+        "Sesiones con interacción de la página: base 138 en noviembre, entre las dos versiones."
+      ]
+    },
+    {
+      "cuando": "Al publicar",
+      "items": [
+        "Prueba de resultados enriquecidos de Google sobre la URL: Service y FAQPage sin errores.",
+        "Que el recuadro de ingreso y el botón de contacto funcionen en el celular."
+      ]
+    }
+  ]
+}
