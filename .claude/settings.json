@@ -1,4 +1,36 @@
 {
+  "permissions": {
+    "allow": [
+      "Bash(python3 *)",
+      "Bash(python *)",
+      "Bash(cd *)",
+      "Bash(ls *)",
+      "Bash(git status*)",
+      "Bash(git diff*)",
+      "Bash(git log*)",
+      "Bash(git fetch *)",
+      "Bash(git merge *)",
+      "Bash(git add analisis/*)",
+      "Bash(git commit *)",
+      "Bash(git push -u origin claude/*)",
+      "Bash(git clone *)",
+      "Bash(GIT_LFS_SKIP_SMUDGE=1 git clone *)",
+      "mcp__Supabase__execute_sql",
+      "mcp__Supabase__list_tables",
+      "mcp__claude-code-remote__add_repo"
+    ],
+    "deny": [
+      "Bash(git push --force*)",
+      "Bash(git push -f*)",
+      "Bash(git push * --force*)",
+      "Bash(git push * main*)",
+      "Read(analisis/client_secret*.json)",
+      "Read(analisis/token*.json)",
+      "Read(analisis/google-ads.yaml)",
+      "Read(analisis/meta-ads.json)",
+      "Read(analisis/supabase-service.json)"
+    ]
+  },
   "hooks": {
     "SessionStart": [
       {
