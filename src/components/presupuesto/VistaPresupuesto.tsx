@@ -233,7 +233,9 @@ export default function VistaPresupuesto() {
 
   const error = camp.error || met.error || metG.error || metD.error;
   if (error) return <ErrorBox mensaje={error} />;
-  if (camp.cargando || met.cargando) return <EsqueletoPresupuesto />;
+  // también espera el gasto diario: con él se arma el mes más reciente (sin cierre todavía); si se dibuja antes, el
+  // selector arranca en el último mes con cierre y salta al más reciente cuando llega el diario
+  if (camp.cargando || met.cargando || metD.cargando) return <EsqueletoPresupuesto />;
   if (!delMes.length) return <Vacio>Todavía no hay gasto cargado. Corré scripts/publicar.py después de una extracción de Ads.</Vacio>;
 
   return (
