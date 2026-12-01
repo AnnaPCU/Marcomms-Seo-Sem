@@ -36,7 +36,8 @@ análisis el mes siguiente. Origen de cada tipo:
   no entran). Los euros se pasan a pesos con el promedio mensual del tipo de cambio oficial del BCRA; `metricas_mes`
   guarda `moneda_original`, `coste_original` y `tipo_cambio`. `campanas.cuenta` = 'actual' | 'anterior' (las dos cuentas
   repiten nombres: el nombre es único por cuenta). Se carga con `publicar.py --solo historico` (cruza por `ads_id`).
-  En el tablero: el período por defecto es el último mes cerrado y se pueden elegir los anteriores; la vista
+  En el tablero: el período por defecto es, en Presupuesto, el mes más reciente con datos (desde el 1 dic 2026, aunque
+  esté incompleto: lo marca el aviso) y en Sitios el último mes completo; se pueden elegir los anteriores; la vista
   «Histórico» muestra la evolución mes a mes (Presupuesto y Sitios). GA4 tiene datos desde dic 2025.
 - `ga4_sitio_mes`: Google Analytics 4 por sitio y mes (pestaña «Sitios · GA4»): sesiones, visitas con interacción,
   canales, contactos reales y páginas de entrada pagas y orgánicas. Sale de `proyecto/scripts/ga4_export.py`

@@ -13,7 +13,7 @@ import { useCampanas, useGrupos, useMetricas, useMetricasDia, useMetricasGrupo }
 import { Alternador, ErrorBox, SeccionTitulo, Select, Tarjeta, Vacio } from '@/components/shared/Ui';
 import { EsqueletoPresupuesto } from '@/components/shared/Loader';
 import { ars, campanaCorta, entero, fecha, mesActual, mesCorto } from '@/utils/formato';
-import { mesIncompleto, mesPorDefecto } from '@/utils/historico';
+import { mesIncompleto, mesMasReciente } from '@/utils/historico';
 import type { MetricaMes } from '@/services/metricas';
 import {
   armarArbol, consumoMes, decenasDelMes, diasDelMes, gastoPorDecena, mesDesdeDiario, resumir, ritmo, semaforo, ultimoDiaConDatos,
@@ -130,8 +130,8 @@ export default function VistaPresupuesto() {
     for (const m of metMes) if (m.hasta && (!h.get(m.mes) || m.hasta > h.get(m.mes)!)) h.set(m.mes, m.hasta);
     return h;
   }, [metMes]);
-  // por defecto, el mes actual; si todavía no tiene datos, el último cerrado completo
-  const porDefecto = meses.includes(enCurso) ? enCurso : mesPorDefecto(meses, enCurso, hastaPorMes);
+  // por defecto, el mes más reciente con datos (aunque esté incompleto: el aviso lo dice)
+  const porDefecto = mesMasReciente(meses);
   const mes = mesElegido && meses.includes(mesElegido) ? mesElegido : porDefecto;
   const delMes = useMemo(() => metMes.filter((m) => m.mes === mes), [metMes, mes]);
   const etiquetaMes = (m: string) =>
