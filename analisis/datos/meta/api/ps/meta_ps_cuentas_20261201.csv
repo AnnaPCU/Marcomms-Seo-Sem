@@ -1,0 +1,2 @@
+﻿id,account_id,name,currency,timezone_name,account_status,disable_reason,amount_spent,spend_cap,balance,min_daily_budget,business,created_time,marca
+act_1691926654833918,1691926654833918,Peterson - Argentina,USD,America/Argentina/Buenos_Aires,1,0,25158,0,74,100,"{""id"": ""1430482418020059"", ""name"": ""Marcomms - Cuentas de META""}",2025-09-22T16:05:27-0300,ps

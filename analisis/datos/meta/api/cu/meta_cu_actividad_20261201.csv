@@ -1,0 +1,2 @@
+﻿cuenta_id,cuenta_nombre,moneda,event_time,event_type,translated_event_type,object_id,object_name,object_type,actor_name,extra_data,date_time_in_timezone,marca
+act_1045510044627021,Control union,ARS,2026-11-03T07:00:26+0000,ad_account_billing_charge,Account billed,1045510044627021,Control union,ACCOUNT,Meta,"{""currency"":""ARS"",""new_value"":2101396,""transaction_id"":""29712173371805487-29712173488472142"",""action"":67,""type"":""payment_amount""}",11/3/2026 at 4:00 AM,cu

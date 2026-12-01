@@ -1,0 +1,805 @@
+[
+ {
+  "cuenta_id": "act_1691926654833918",
+  "cuenta_nombre": "Peterson - Argentina",
+  "moneda": "USD",
+  "campaign_id": "120254343474570577",
+  "campaign_name": "PS - ARG - Tecnomani - Campaña GEO",
+  "spend": "5.22",
+  "impressions": "1245",
+  "reach": "367",
+  "clicks": "26",
+  "inline_link_clicks": "26",
+  "ctr": "2.088353",
+  "cpc": "0.200769",
+  "cpm": "4.192771",
+  "actions": [
+   {
+    "action_type": "link_click",
+    "value": "26"
+   },
+   {
+    "action_type": "onsite_conversion.total_messaging_connection",
+    "value": "6"
+   },
+   {
+    "action_type": "post_engagement",
+    "value": "26"
+   },
+   {
+    "action_type": "page_engagement",
+    "value": "26"
+   },
+   {
+    "action_type": "onsite_conversion.messaging_user_depth_2_message_send",
+    "value": "2"
+   },
+   {
+    "action_type": "onsite_conversion.messaging_first_reply",
+    "value": "6"
+   },
+   {
+    "action_type": "onsite_conversion.messaging_conversation_started_7d",
+    "value": "6"
+   }
+  ],
+  "cost_per_action_type": [
+   {
+    "action_type": "onsite_conversion.messaging_conversation_started_7d",
+    "value": "0.87"
+   },
+   {
+    "action_type": "onsite_conversion.messaging_user_depth_2_message_send",
+    "value": "2.61"
+   },
+   {
+    "action_type": "post_engagement",
+    "value": "0.200769"
+   },
+   {
+    "action_type": "onsite_conversion.total_messaging_connection",
+    "value": "0.87"
+   },
+   {
+    "action_type": "link_click",
+    "value": "0.200769"
+   },
+   {
+    "action_type": "page_engagement",
+    "value": "0.200769"
+   },
+   {
+    "action_type": "onsite_conversion.messaging_first_reply",
+    "value": "0.87"
+   }
+  ],
+  "date_start": "2026-11-01",
+  "date_stop": "2026-11-30",
+  "publisher_platform": "audience_network",
+  "platform_position": "an_classic"
+ },
+ {
+  "cuenta_id": "act_1691926654833918",
+  "cuenta_nombre": "Peterson - Argentina",
+  "moneda": "USD",
+  "campaign_id": "120254343474570577",
+  "campaign_name": "PS - ARG - Tecnomani - Campaña GEO",
+  "spend": "1.88",
+  "impressions": "216",
+  "reach": "89",
+  "clicks": "3",
+  "inline_link_clicks": "3",
+  "ctr": "1.388889",
+  "cpc": "0.626667",
+  "cpm": "8.703704",
+  "actions": [
+   {
+    "action_type": "link_click",
+    "value": "3"
+   },
+   {
+    "action_type": "onsite_conversion.total_messaging_connection",
+    "value": "1"
+   },
+   {
+    "action_type": "post_engagement",
+    "value": "3"
+   },
+   {
+    "action_type": "page_engagement",
+    "value": "3"
+   },
+   {
+    "action_type": "onsite_conversion.messaging_first_reply",
+    "value": "1"
+   },
+   {
+    "action_type": "onsite_conversion.messaging_conversation_started_7d",
+    "value": "1"
+   }
+  ],
+  "cost_per_action_type": [
+   {
+    "action_type": "onsite_conversion.messaging_conversation_started_7d",
+    "value": "1.88"
+   },
+   {
+    "action_type": "post_engagement",
+    "value": "0.626667"
+   },
+   {
+    "action_type": "onsite_conversion.total_messaging_connection",
+    "value": "1.88"
+   },
+   {
+    "action_type": "link_click",
+    "value": "0.626667"
+   },
+   {
+    "action_type": "page_engagement",
+    "value": "0.626667"
+   },
+   {
+    "action_type": "onsite_conversion.messaging_first_reply",
+    "value": "1.88"
+   }
+  ],
+  "date_start": "2026-11-01",
+  "date_stop": "2026-11-30",
+  "publisher_platform": "audience_network",
+  "platform_position": "rewarded_video"
+ },
+ {
+  "cuenta_id": "act_1691926654833918",
+  "cuenta_nombre": "Peterson - Argentina",
+  "moneda": "USD",
+  "campaign_id": "120254343474570577",
+  "campaign_name": "PS - ARG - Tecnomani - Campaña GEO",
+  "spend": "0",
+  "impressions": "2",
+  "reach": "2",
+  "clicks": "0",
+  "inline_link_clicks": "0",
+  "ctr": "0",
+  "cpm": "0",
+  "date_start": "2026-11-01",
+  "date_stop": "2026-11-30",
+  "publisher_platform": "facebook",
+  "platform_position": "facebook_notification"
+ },
+ {
+  "cuenta_id": "act_1691926654833918",
+  "cuenta_nombre": "Peterson - Argentina",
+  "moneda": "USD",
+  "campaign_id": "120254343474570577",
+  "campaign_name": "PS - ARG - Tecnomani - Campaña GEO",
+  "spend": "0.27",
+  "impressions": "12",
+  "reach": "11",
+  "clicks": "0",
+  "inline_link_clicks": "0",
+  "ctr": "0",
+  "cpm": "22.5",
+  "date_start": "2026-11-01",
+  "date_stop": "2026-11-30",
+  "publisher_platform": "facebook",
+  "platform_position": "facebook_profile_feed"
+ },
+ {
+  "cuenta_id": "act_1691926654833918",
+  "cuenta_nombre": "Peterson - Argentina",
+  "moneda": "USD",
+  "campaign_id": "120254343474570577",
+  "campaign_name": "PS - ARG - Tecnomani - Campaña GEO",
+  "spend": "4.82",
+  "impressions": "799",
+  "reach": "400",
+  "clicks": "9",
+  "inline_link_clicks": "4",
+  "ctr": "1.126408",
+  "cpc": "0.535556",
+  "cpm": "6.032541",
+  "actions": [
+   {
+    "action_type": "link_click",
+    "value": "4"
+   },
+   {
+    "action_type": "post_reaction",
+    "value": "4"
+   },
+   {
+    "action_type": "onsite_conversion.total_messaging_connection",
+    "value": "2"
+   },
+   {
+    "action_type": "onsite_conversion.post_unlike",
+    "value": "1"
+   },
+   {
+    "action_type": "post_engagement",
+    "value": "49"
+   },
+   {
+    "action_type": "post_interaction_gross",
+    "value": "5"
+   },
+   {
+    "action_type": "comment",
+    "value": "1"
+   },
+   {
+    "action_type": "page_engagement",
+    "value": "49"
+   },
+   {
+    "action_type": "post_interaction_net",
+    "value": "4"
+   },
+   {
+    "action_type": "onsite_conversion.messaging_first_reply",
+    "value": "2"
+   },
+   {
+    "action_type": "onsite_conversion.post_net_comment",
+    "value": "1"
+   },
+   {
+    "action_type": "onsite_conversion.post_net_like",
+    "value": "3"
+   },
+   {
+    "action_type": "onsite_conversion.messaging_conversation_started_7d",
+    "value": "2"
+   },
+   {
+    "action_type": "video_view",
+    "value": "40"
+   }
+  ],
+  "cost_per_action_type": [
+   {
+    "action_type": "video_view",
+    "value": "0.1205"
+   },
+   {
+    "action_type": "onsite_conversion.messaging_conversation_started_7d",
+    "value": "2.41"
+   },
+   {
+    "action_type": "post_engagement",
+    "value": "0.098367"
+   },
+   {
+    "action_type": "onsite_conversion.total_messaging_connection",
+    "value": "2.41"
+   },
+   {
+    "action_type": "post_interaction_gross",
+    "value": "0.964"
+   },
+   {
+    "action_type": "link_click",
+    "value": "1.205"
+   },
+   {
+    "action_type": "page_engagement",
+    "value": "0.098367"
+   },
+   {
+    "action_type": "onsite_conversion.messaging_first_reply",
+    "value": "2.41"
+   }
+  ],
+  "date_start": "2026-11-01",
+  "date_stop": "2026-11-30",
+  "publisher_platform": "facebook",
+  "platform_position": "facebook_reels"
+ },
+ {
+  "cuenta_id": "act_1691926654833918",
+  "cuenta_nombre": "Peterson - Argentina",
+  "moneda": "USD",
+  "campaign_id": "120254343474570577",
+  "campaign_name": "PS - ARG - Tecnomani - Campaña GEO",
+  "spend": "0.18",
+  "impressions": "26",
+  "reach": "18",
+  "clicks": "0",
+  "inline_link_clicks": "0",
+  "ctr": "0",
+  "cpm": "6.923077",
+  "date_start": "2026-11-01",
+  "date_stop": "2026-11-30",
+  "publisher_platform": "facebook",
+  "platform_position": "facebook_stories"
+ },
+ {
+  "cuenta_id": "act_1691926654833918",
+  "cuenta_nombre": "Peterson - Argentina",
+  "moneda": "USD",
+  "campaign_id": "120254343474570577",
+  "campaign_name": "PS - ARG - Tecnomani - Campaña GEO",
+  "spend": "9.73",
+  "impressions": "1669",
+  "reach": "1010",
+  "clicks": "16",
+  "inline_link_clicks": "9",
+  "ctr": "0.958658",
+  "cpc": "0.608125",
+  "cpm": "5.829838",
+  "actions": [
+   {
+    "action_type": "link_click",
+    "value": "9"
+   },
+   {
+    "action_type": "post_reaction",
+    "value": "3"
+   },
+   {
+    "action_type": "post_engagement",
+    "value": "52"
+   },
+   {
+    "action_type": "post_interaction_gross",
+    "value": "3"
+   },
+   {
+    "action_type": "page_engagement",
+    "value": "52"
+   },
+   {
+    "action_type": "post_interaction_net",
+    "value": "3"
+   },
+   {
+    "action_type": "onsite_conversion.post_net_like",
+    "value": "3"
+   },
+   {
+    "action_type": "video_view",
+    "value": "40"
+   }
+  ],
+  "cost_per_action_type": [
+   {
+    "action_type": "video_view",
+    "value": "0.24325"
+   },
+   {
+    "action_type": "post_engagement",
+    "value": "0.187115"
+   },
+   {
+    "action_type": "post_interaction_gross",
+    "value": "3.243333"
+   },
+   {
+    "action_type": "link_click",
+    "value": "1.081111"
+   },
+   {
+    "action_type": "page_engagement",
+    "value": "0.187115"
+   }
+  ],
+  "date_start": "2026-11-01",
+  "date_stop": "2026-11-30",
+  "publisher_platform": "facebook",
+  "platform_position": "feed"
+ },
+ {
+  "cuenta_id": "act_1691926654833918",
+  "cuenta_nombre": "Peterson - Argentina",
+  "moneda": "USD",
+  "campaign_id": "120254343474570577",
+  "campaign_name": "PS - ARG - Tecnomani - Campaña GEO",
+  "spend": "0.31",
+  "impressions": "99",
+  "reach": "90",
+  "clicks": "0",
+  "inline_link_clicks": "0",
+  "ctr": "0",
+  "cpm": "3.131313",
+  "actions": [
+   {
+    "action_type": "post_engagement",
+    "value": "39"
+   },
+   {
+    "action_type": "page_engagement",
+    "value": "39"
+   },
+   {
+    "action_type": "video_view",
+    "value": "39"
+   }
+  ],
+  "cost_per_action_type": [
+   {
+    "action_type": "video_view",
+    "value": "0.007949"
+   },
+   {
+    "action_type": "post_engagement",
+    "value": "0.007949"
+   },
+   {
+    "action_type": "page_engagement",
+    "value": "0.007949"
+   }
+  ],
+  "date_start": "2026-11-01",
+  "date_stop": "2026-11-30",
+  "publisher_platform": "facebook",
+  "platform_position": "instream_video"
+ },
+ {
+  "cuenta_id": "act_1691926654833918",
+  "cuenta_nombre": "Peterson - Argentina",
+  "moneda": "USD",
+  "campaign_id": "120254343474570577",
+  "campaign_name": "PS - ARG - Tecnomani - Campaña GEO",
+  "spend": "0.16",
+  "impressions": "100",
+  "reach": "59",
+  "clicks": "0",
+  "inline_link_clicks": "0",
+  "ctr": "0",
+  "cpm": "1.6",
+  "actions": [
+   {
+    "action_type": "post_engagement",
+    "value": "3"
+   },
+   {
+    "action_type": "page_engagement",
+    "value": "3"
+   },
+   {
+    "action_type": "video_view",
+    "value": "3"
+   }
+  ],
+  "cost_per_action_type": [
+   {
+    "action_type": "video_view",
+    "value": "0.053333"
+   },
+   {
+    "action_type": "post_engagement",
+    "value": "0.053333"
+   },
+   {
+    "action_type": "page_engagement",
+    "value": "0.053333"
+   }
+  ],
+  "date_start": "2026-11-01",
+  "date_stop": "2026-11-30",
+  "publisher_platform": "facebook",
+  "platform_position": "marketplace"
+ },
+ {
+  "cuenta_id": "act_1691926654833918",
+  "cuenta_nombre": "Peterson - Argentina",
+  "moneda": "USD",
+  "campaign_id": "120254343474570577",
+  "campaign_name": "PS - ARG - Tecnomani - Campaña GEO",
+  "spend": "0",
+  "impressions": "4",
+  "reach": "4",
+  "clicks": "0",
+  "inline_link_clicks": "0",
+  "ctr": "0",
+  "cpm": "0",
+  "date_start": "2026-11-01",
+  "date_stop": "2026-11-30",
+  "publisher_platform": "facebook",
+  "platform_position": "search"
+ },
+ {
+  "cuenta_id": "act_1691926654833918",
+  "cuenta_nombre": "Peterson - Argentina",
+  "moneda": "USD",
+  "campaign_id": "120254343474570577",
+  "campaign_name": "PS - ARG - Tecnomani - Campaña GEO",
+  "spend": "15.51",
+  "impressions": "3877",
+  "reach": "2054",
+  "clicks": "13",
+  "inline_link_clicks": "6",
+  "ctr": "0.335311",
+  "cpc": "1.193077",
+  "cpm": "4.000516",
+  "actions": [
+   {
+    "action_type": "link_click",
+    "value": "6"
+   },
+   {
+    "action_type": "post_reaction",
+    "value": "11"
+   },
+   {
+    "action_type": "onsite_conversion.total_messaging_connection",
+    "value": "2"
+   },
+   {
+    "action_type": "onsite_conversion.post_unlike",
+    "value": "1"
+   },
+   {
+    "action_type": "post_engagement",
+    "value": "608"
+   },
+   {
+    "action_type": "post_interaction_gross",
+    "value": "15"
+   },
+   {
+    "action_type": "page_engagement",
+    "value": "608"
+   },
+   {
+    "action_type": "post_interaction_net",
+    "value": "14"
+   },
+   {
+    "action_type": "onsite_conversion.messaging_user_depth_2_message_send",
+    "value": "1"
+   },
+   {
+    "action_type": "onsite_conversion.messaging_first_reply",
+    "value": "2"
+   },
+   {
+    "action_type": "post",
+    "value": "4"
+   },
+   {
+    "action_type": "onsite_conversion.messaging_user_depth_3_message_send",
+    "value": "1"
+   },
+   {
+    "action_type": "onsite_conversion.post_net_like",
+    "value": "10"
+   },
+   {
+    "action_type": "onsite_conversion.messaging_conversation_started_7d",
+    "value": "2"
+   },
+   {
+    "action_type": "video_view",
+    "value": "587"
+   }
+  ],
+  "cost_per_action_type": [
+   {
+    "action_type": "video_view",
+    "value": "0.026422"
+   },
+   {
+    "action_type": "onsite_conversion.messaging_conversation_started_7d",
+    "value": "7.755"
+   },
+   {
+    "action_type": "onsite_conversion.messaging_user_depth_2_message_send",
+    "value": "15.51"
+   },
+   {
+    "action_type": "post_engagement",
+    "value": "0.02551"
+   },
+   {
+    "action_type": "onsite_conversion.total_messaging_connection",
+    "value": "7.755"
+   },
+   {
+    "action_type": "onsite_conversion.messaging_user_depth_3_message_send",
+    "value": "15.51"
+   },
+   {
+    "action_type": "post_interaction_gross",
+    "value": "1.034"
+   },
+   {
+    "action_type": "link_click",
+    "value": "2.585"
+   },
+   {
+    "action_type": "page_engagement",
+    "value": "0.02551"
+   },
+   {
+    "action_type": "onsite_conversion.messaging_first_reply",
+    "value": "7.755"
+   }
+  ],
+  "date_start": "2026-11-01",
+  "date_stop": "2026-11-30",
+  "publisher_platform": "instagram",
+  "platform_position": "feed"
+ },
+ {
+  "cuenta_id": "act_1691926654833918",
+  "cuenta_nombre": "Peterson - Argentina",
+  "moneda": "USD",
+  "campaign_id": "120254343474570577",
+  "campaign_name": "PS - ARG - Tecnomani - Campaña GEO",
+  "spend": "0.03",
+  "impressions": "62",
+  "reach": "54",
+  "clicks": "0",
+  "inline_link_clicks": "0",
+  "ctr": "0",
+  "cpm": "0.483871",
+  "actions": [
+   {
+    "action_type": "post_engagement",
+    "value": "22"
+   },
+   {
+    "action_type": "page_engagement",
+    "value": "22"
+   },
+   {
+    "action_type": "video_view",
+    "value": "22"
+   }
+  ],
+  "cost_per_action_type": [
+   {
+    "action_type": "video_view",
+    "value": "0.001364"
+   },
+   {
+    "action_type": "post_engagement",
+    "value": "0.001364"
+   },
+   {
+    "action_type": "page_engagement",
+    "value": "0.001364"
+   }
+  ],
+  "date_start": "2026-11-01",
+  "date_stop": "2026-11-30",
+  "publisher_platform": "instagram",
+  "platform_position": "instagram_explore_grid_home"
+ },
+ {
+  "cuenta_id": "act_1691926654833918",
+  "cuenta_nombre": "Peterson - Argentina",
+  "moneda": "USD",
+  "campaign_id": "120254343474570577",
+  "campaign_name": "PS - ARG - Tecnomani - Campaña GEO",
+  "spend": "5.38",
+  "impressions": "1097",
+  "reach": "672",
+  "clicks": "17",
+  "inline_link_clicks": "15",
+  "ctr": "1.549681",
+  "cpc": "0.316471",
+  "cpm": "4.904284",
+  "actions": [
+   {
+    "action_type": "link_click",
+    "value": "15"
+   },
+   {
+    "action_type": "post_engagement",
+    "value": "43"
+   },
+   {
+    "action_type": "page_engagement",
+    "value": "43"
+   },
+   {
+    "action_type": "video_view",
+    "value": "28"
+   }
+  ],
+  "cost_per_action_type": [
+   {
+    "action_type": "video_view",
+    "value": "0.192143"
+   },
+   {
+    "action_type": "post_engagement",
+    "value": "0.125116"
+   },
+   {
+    "action_type": "link_click",
+    "value": "0.358667"
+   },
+   {
+    "action_type": "page_engagement",
+    "value": "0.125116"
+   }
+  ],
+  "date_start": "2026-11-01",
+  "date_stop": "2026-11-30",
+  "publisher_platform": "instagram",
+  "platform_position": "instagram_reels"
+ },
+ {
+  "cuenta_id": "act_1691926654833918",
+  "cuenta_nombre": "Peterson - Argentina",
+  "moneda": "USD",
+  "campaign_id": "120254343474570577",
+  "campaign_name": "PS - ARG - Tecnomani - Campaña GEO",
+  "spend": "7.25",
+  "impressions": "1696",
+  "reach": "939",
+  "clicks": "6",
+  "inline_link_clicks": "4",
+  "ctr": "0.353774",
+  "cpc": "1.208333",
+  "cpm": "4.274764",
+  "actions": [
+   {
+    "action_type": "link_click",
+    "value": "4"
+   },
+   {
+    "action_type": "onsite_conversion.total_messaging_connection",
+    "value": "1"
+   },
+   {
+    "action_type": "post_engagement",
+    "value": "46"
+   },
+   {
+    "action_type": "page_engagement",
+    "value": "46"
+   },
+   {
+    "action_type": "onsite_conversion.messaging_first_reply",
+    "value": "1"
+   },
+   {
+    "action_type": "onsite_conversion.messaging_conversation_started_7d",
+    "value": "1"
+   },
+   {
+    "action_type": "video_view",
+    "value": "42"
+   }
+  ],
+  "cost_per_action_type": [
+   {
+    "action_type": "video_view",
+    "value": "0.172619"
+   },
+   {
+    "action_type": "onsite_conversion.messaging_conversation_started_7d",
+    "value": "7.25"
+   },
+   {
+    "action_type": "post_engagement",
+    "value": "0.157609"
+   },
+   {
+    "action_type": "onsite_conversion.total_messaging_connection",
+    "value": "7.25"
+   },
+   {
+    "action_type": "link_click",
+    "value": "1.8125"
+   },
+   {
+    "action_type": "page_engagement",
+    "value": "0.157609"
+   },
+   {
+    "action_type": "onsite_conversion.messaging_first_reply",
+    "value": "7.25"
+   }
+  ],
+  "date_start": "2026-11-01",
+  "date_stop": "2026-11-30",
+  "publisher_platform": "instagram",
+  "platform_position": "instagram_stories"
+ }
+]

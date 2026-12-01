@@ -1,0 +1,259 @@
+[
+ {
+  "cuenta_id": "act_1691926654833918",
+  "cuenta_nombre": "Peterson - Argentina",
+  "moneda": "USD",
+  "campaign_id": "120254343474570577",
+  "campaign_name": "PS - ARG - Tecnomani - Campaña GEO",
+  "spend": "42.91",
+  "impressions": "8651",
+  "reach": "3554",
+  "clicks": "76",
+  "inline_link_clicks": "58",
+  "ctr": "0.878511",
+  "cpc": "0.564605",
+  "cpm": "4.96012",
+  "actions": [
+   {
+    "action_type": "link_click",
+    "value": "58"
+   },
+   {
+    "action_type": "post_reaction",
+    "value": "12"
+   },
+   {
+    "action_type": "onsite_conversion.total_messaging_connection",
+    "value": "10"
+   },
+   {
+    "action_type": "onsite_conversion.post_unlike",
+    "value": "2"
+   },
+   {
+    "action_type": "post_engagement",
+    "value": "691"
+   },
+   {
+    "action_type": "post_interaction_gross",
+    "value": "15"
+   },
+   {
+    "action_type": "comment",
+    "value": "1"
+   },
+   {
+    "action_type": "page_engagement",
+    "value": "691"
+   },
+   {
+    "action_type": "post_interaction_net",
+    "value": "13"
+   },
+   {
+    "action_type": "onsite_conversion.messaging_user_depth_2_message_send",
+    "value": "2"
+   },
+   {
+    "action_type": "onsite_conversion.messaging_first_reply",
+    "value": "10"
+   },
+   {
+    "action_type": "post",
+    "value": "2"
+   },
+   {
+    "action_type": "onsite_conversion.post_net_comment",
+    "value": "1"
+   },
+   {
+    "action_type": "onsite_conversion.post_net_like",
+    "value": "10"
+   },
+   {
+    "action_type": "onsite_conversion.messaging_conversation_started_7d",
+    "value": "10"
+   },
+   {
+    "action_type": "video_view",
+    "value": "618"
+   }
+  ],
+  "cost_per_action_type": [
+   {
+    "action_type": "video_view",
+    "value": "0.069434"
+   },
+   {
+    "action_type": "onsite_conversion.messaging_conversation_started_7d",
+    "value": "4.291"
+   },
+   {
+    "action_type": "onsite_conversion.messaging_user_depth_2_message_send",
+    "value": "21.455"
+   },
+   {
+    "action_type": "post_engagement",
+    "value": "0.062098"
+   },
+   {
+    "action_type": "onsite_conversion.total_messaging_connection",
+    "value": "4.291"
+   },
+   {
+    "action_type": "post_interaction_gross",
+    "value": "2.860667"
+   },
+   {
+    "action_type": "link_click",
+    "value": "0.739828"
+   },
+   {
+    "action_type": "page_engagement",
+    "value": "0.062098"
+   },
+   {
+    "action_type": "onsite_conversion.messaging_first_reply",
+    "value": "4.291"
+   }
+  ],
+  "date_start": "2026-11-01",
+  "date_stop": "2026-11-30",
+  "impression_device": "android_smartphone"
+ },
+ {
+  "cuenta_id": "act_1691926654833918",
+  "cuenta_nombre": "Peterson - Argentina",
+  "moneda": "USD",
+  "campaign_id": "120254343474570577",
+  "campaign_name": "PS - ARG - Tecnomani - Campaña GEO",
+  "spend": "0",
+  "impressions": "7",
+  "reach": "5",
+  "clicks": "0",
+  "inline_link_clicks": "0",
+  "ctr": "0",
+  "cpm": "0",
+  "date_start": "2026-11-01",
+  "date_stop": "2026-11-30",
+  "impression_device": "android_tablet"
+ },
+ {
+  "cuenta_id": "act_1691926654833918",
+  "cuenta_nombre": "Peterson - Argentina",
+  "moneda": "USD",
+  "campaign_id": "120254343474570577",
+  "campaign_name": "PS - ARG - Tecnomani - Campaña GEO",
+  "spend": "7.83",
+  "impressions": "2246",
+  "reach": "980",
+  "clicks": "14",
+  "inline_link_clicks": "9",
+  "ctr": "0.62333",
+  "cpc": "0.559286",
+  "cpm": "3.486198",
+  "actions": [
+   {
+    "action_type": "link_click",
+    "value": "9"
+   },
+   {
+    "action_type": "post_reaction",
+    "value": "6"
+   },
+   {
+    "action_type": "onsite_conversion.total_messaging_connection",
+    "value": "2"
+   },
+   {
+    "action_type": "post_engagement",
+    "value": "200"
+   },
+   {
+    "action_type": "post_interaction_gross",
+    "value": "8"
+   },
+   {
+    "action_type": "page_engagement",
+    "value": "200"
+   },
+   {
+    "action_type": "post_interaction_net",
+    "value": "8"
+   },
+   {
+    "action_type": "onsite_conversion.messaging_user_depth_2_message_send",
+    "value": "1"
+   },
+   {
+    "action_type": "onsite_conversion.messaging_first_reply",
+    "value": "2"
+   },
+   {
+    "action_type": "post",
+    "value": "2"
+   },
+   {
+    "action_type": "onsite_conversion.messaging_user_depth_3_message_send",
+    "value": "1"
+   },
+   {
+    "action_type": "onsite_conversion.post_net_like",
+    "value": "6"
+   },
+   {
+    "action_type": "onsite_conversion.messaging_conversation_started_7d",
+    "value": "2"
+   },
+   {
+    "action_type": "video_view",
+    "value": "183"
+   }
+  ],
+  "cost_per_action_type": [
+   {
+    "action_type": "video_view",
+    "value": "0.042787"
+   },
+   {
+    "action_type": "onsite_conversion.messaging_conversation_started_7d",
+    "value": "3.915"
+   },
+   {
+    "action_type": "onsite_conversion.messaging_user_depth_2_message_send",
+    "value": "7.83"
+   },
+   {
+    "action_type": "post_engagement",
+    "value": "0.03915"
+   },
+   {
+    "action_type": "onsite_conversion.total_messaging_connection",
+    "value": "3.915"
+   },
+   {
+    "action_type": "onsite_conversion.messaging_user_depth_3_message_send",
+    "value": "7.83"
+   },
+   {
+    "action_type": "post_interaction_gross",
+    "value": "0.97875"
+   },
+   {
+    "action_type": "link_click",
+    "value": "0.87"
+   },
+   {
+    "action_type": "page_engagement",
+    "value": "0.03915"
+   },
+   {
+    "action_type": "onsite_conversion.messaging_first_reply",
+    "value": "3.915"
+   }
+  ],
+  "date_start": "2026-11-01",
+  "date_stop": "2026-11-30",
+  "impression_device": "iphone"
+ }
+]

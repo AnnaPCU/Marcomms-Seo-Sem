@@ -1,0 +1,1750 @@
+[
+ {
+  "cuenta_id": "act_1691926654833918",
+  "cuenta_nombre": "Peterson - Argentina",
+  "moneda": "USD",
+  "account_currency": "USD",
+  "campaign_id": "120254343474570577",
+  "campaign_name": "PS - ARG - Tecnomani - Campaña GEO",
+  "adset_id": "120254343474580577",
+  "adset_name": "Boton de whatsapp",
+  "ad_id": "120254343474590577",
+  "ad_name": "Anuncio 1 - imagen - tecnomani",
+  "objective": "OUTCOME_LEADS",
+  "optimization_goal": "REPLIES",
+  "date_start": "2026-11-24",
+  "date_stop": "2026-11-24",
+  "spend": "0.4",
+  "impressions": "177",
+  "reach": "136",
+  "frequency": "1.301471",
+  "clicks": "0",
+  "unique_clicks": "0",
+  "inline_link_clicks": "0",
+  "ctr": "0",
+  "cpm": "2.259887",
+  "cpp": "2.941176",
+  "actions": [
+   {
+    "action_type": "post_reaction",
+    "value": "1"
+   },
+   {
+    "action_type": "post_engagement",
+    "value": "8"
+   },
+   {
+    "action_type": "post_interaction_gross",
+    "value": "1"
+   },
+   {
+    "action_type": "page_engagement",
+    "value": "8"
+   },
+   {
+    "action_type": "post_interaction_net",
+    "value": "1"
+   },
+   {
+    "action_type": "onsite_conversion.post_net_like",
+    "value": "1"
+   },
+   {
+    "action_type": "video_view",
+    "value": "7"
+   }
+  ],
+  "cost_per_action_type": [
+   {
+    "action_type": "video_view",
+    "value": "0.057143"
+   },
+   {
+    "action_type": "post_engagement",
+    "value": "0.05"
+   },
+   {
+    "action_type": "post_interaction_gross",
+    "value": "0.4"
+   },
+   {
+    "action_type": "page_engagement",
+    "value": "0.05"
+   }
+  ],
+  "video_p25_watched_actions": [
+   {
+    "action_type": "video_view",
+    "value": "18"
+   }
+  ],
+  "video_p50_watched_actions": [
+   {
+    "action_type": "video_view",
+    "value": "11"
+   }
+  ],
+  "video_p100_watched_actions": [
+   {
+    "action_type": "video_view",
+    "value": "7"
+   }
+  ],
+  "video_thruplay_watched_actions": [
+   {
+    "action_type": "video_view",
+    "value": "7"
+   }
+  ],
+  "quality_ranking": "UNKNOWN",
+  "engagement_rate_ranking": "UNKNOWN",
+  "conversion_rate_ranking": "UNKNOWN",
+  "account_id": "1691926654833918"
+ },
+ {
+  "cuenta_id": "act_1691926654833918",
+  "cuenta_nombre": "Peterson - Argentina",
+  "moneda": "USD",
+  "account_currency": "USD",
+  "campaign_id": "120254343474570577",
+  "campaign_name": "PS - ARG - Tecnomani - Campaña GEO",
+  "adset_id": "120254343474580577",
+  "adset_name": "Boton de whatsapp",
+  "ad_id": "120254397522190577",
+  "ad_name": "Anuncio 2 - imagen - tecnomani",
+  "objective": "OUTCOME_LEADS",
+  "optimization_goal": "REPLIES",
+  "date_start": "2026-11-24",
+  "date_stop": "2026-11-24",
+  "spend": "0.37",
+  "impressions": "124",
+  "reach": "107",
+  "frequency": "1.158879",
+  "clicks": "3",
+  "unique_clicks": "3",
+  "inline_link_clicks": "2",
+  "outbound_clicks": [
+   {
+    "action_type": "outbound_click",
+    "value": "1"
+   }
+  ],
+  "ctr": "2.419355",
+  "inline_link_click_ctr": "1.612903",
+  "cpc": "0.123333",
+  "cpm": "2.983871",
+  "cpp": "3.457944",
+  "actions": [
+   {
+    "action_type": "link_click",
+    "value": "2"
+   },
+   {
+    "action_type": "post_engagement",
+    "value": "7"
+   },
+   {
+    "action_type": "post_interaction_gross",
+    "value": "2"
+   },
+   {
+    "action_type": "page_engagement",
+    "value": "7"
+   },
+   {
+    "action_type": "post_interaction_net",
+    "value": "2"
+   },
+   {
+    "action_type": "post",
+    "value": "2"
+   },
+   {
+    "action_type": "video_view",
+    "value": "3"
+   }
+  ],
+  "cost_per_action_type": [
+   {
+    "action_type": "video_view",
+    "value": "0.123333"
+   },
+   {
+    "action_type": "post_engagement",
+    "value": "0.052857"
+   },
+   {
+    "action_type": "post_interaction_gross",
+    "value": "0.185"
+   },
+   {
+    "action_type": "link_click",
+    "value": "0.185"
+   },
+   {
+    "action_type": "page_engagement",
+    "value": "0.052857"
+   }
+  ],
+  "video_p25_watched_actions": [
+   {
+    "action_type": "video_view",
+    "value": "4"
+   }
+  ],
+  "video_p50_watched_actions": [
+   {
+    "action_type": "video_view",
+    "value": "2"
+   }
+  ],
+  "video_p100_watched_actions": [
+   {
+    "action_type": "video_view",
+    "value": "2"
+   }
+  ],
+  "video_thruplay_watched_actions": [
+   {
+    "action_type": "video_view",
+    "value": "2"
+   }
+  ],
+  "quality_ranking": "UNKNOWN",
+  "engagement_rate_ranking": "UNKNOWN",
+  "conversion_rate_ranking": "UNKNOWN",
+  "account_id": "1691926654833918"
+ },
+ {
+  "cuenta_id": "act_1691926654833918",
+  "cuenta_nombre": "Peterson - Argentina",
+  "moneda": "USD",
+  "account_currency": "USD",
+  "campaign_id": "120254343474570577",
+  "campaign_name": "PS - ARG - Tecnomani - Campaña GEO",
+  "adset_id": "120254343474580577",
+  "adset_name": "Boton de whatsapp",
+  "ad_id": "120254398153790577",
+  "ad_name": "Anuncio 3 - Video - tecnomani",
+  "objective": "OUTCOME_LEADS",
+  "optimization_goal": "REPLIES",
+  "date_start": "2026-11-24",
+  "date_stop": "2026-11-24",
+  "spend": "0.24",
+  "impressions": "90",
+  "reach": "68",
+  "frequency": "1.323529",
+  "clicks": "0",
+  "unique_clicks": "0",
+  "inline_link_clicks": "0",
+  "ctr": "0",
+  "cpm": "2.666667",
+  "cpp": "3.529412",
+  "actions": [
+   {
+    "action_type": "post_engagement",
+    "value": "19"
+   },
+   {
+    "action_type": "page_engagement",
+    "value": "19"
+   },
+   {
+    "action_type": "video_view",
+    "value": "19"
+   }
+  ],
+  "cost_per_action_type": [
+   {
+    "action_type": "video_view",
+    "value": "0.012632"
+   },
+   {
+    "action_type": "post_engagement",
+    "value": "0.012632"
+   },
+   {
+    "action_type": "page_engagement",
+    "value": "0.012632"
+   }
+  ],
+  "video_p25_watched_actions": [
+   {
+    "action_type": "video_view",
+    "value": "14"
+   }
+  ],
+  "video_p50_watched_actions": [
+   {
+    "action_type": "video_view",
+    "value": "6"
+   }
+  ],
+  "video_p100_watched_actions": [
+   {
+    "action_type": "video_view",
+    "value": "1"
+   }
+  ],
+  "video_thruplay_watched_actions": [
+   {
+    "action_type": "video_view",
+    "value": "1"
+   }
+  ],
+  "quality_ranking": "UNKNOWN",
+  "engagement_rate_ranking": "UNKNOWN",
+  "conversion_rate_ranking": "UNKNOWN",
+  "account_id": "1691926654833918"
+ },
+ {
+  "cuenta_id": "act_1691926654833918",
+  "cuenta_nombre": "Peterson - Argentina",
+  "moneda": "USD",
+  "account_currency": "USD",
+  "campaign_id": "120254343474570577",
+  "campaign_name": "PS - ARG - Tecnomani - Campaña GEO",
+  "adset_id": "120254343474580577",
+  "adset_name": "Boton de whatsapp",
+  "ad_id": "120254398174570577",
+  "ad_name": "Anuncio 4 - Video - tecnomani",
+  "objective": "OUTCOME_LEADS",
+  "optimization_goal": "REPLIES",
+  "date_start": "2026-11-24",
+  "date_stop": "2026-11-24",
+  "spend": "0.07",
+  "impressions": "65",
+  "reach": "55",
+  "frequency": "1.181818",
+  "clicks": "0",
+  "unique_clicks": "0",
+  "inline_link_clicks": "0",
+  "ctr": "0",
+  "cpm": "1.076923",
+  "cpp": "1.272727",
+  "actions": [
+   {
+    "action_type": "post_engagement",
+    "value": "17"
+   },
+   {
+    "action_type": "page_engagement",
+    "value": "17"
+   },
+   {
+    "action_type": "video_view",
+    "value": "17"
+   }
+  ],
+  "cost_per_action_type": [
+   {
+    "action_type": "video_view",
+    "value": "0.004118"
+   },
+   {
+    "action_type": "post_engagement",
+    "value": "0.004118"
+   },
+   {
+    "action_type": "page_engagement",
+    "value": "0.004118"
+   }
+  ],
+  "video_p25_watched_actions": [
+   {
+    "action_type": "video_view",
+    "value": "16"
+   }
+  ],
+  "video_p50_watched_actions": [
+   {
+    "action_type": "video_view",
+    "value": "7"
+   }
+  ],
+  "video_p100_watched_actions": [
+   {
+    "action_type": "video_view",
+    "value": "2"
+   }
+  ],
+  "video_thruplay_watched_actions": [
+   {
+    "action_type": "video_view",
+    "value": "2"
+   }
+  ],
+  "quality_ranking": "UNKNOWN",
+  "engagement_rate_ranking": "UNKNOWN",
+  "conversion_rate_ranking": "UNKNOWN",
+  "account_id": "1691926654833918"
+ },
+ {
+  "cuenta_id": "act_1691926654833918",
+  "cuenta_nombre": "Peterson - Argentina",
+  "moneda": "USD",
+  "account_currency": "USD",
+  "campaign_id": "120254343474570577",
+  "campaign_name": "PS - ARG - Tecnomani - Campaña GEO",
+  "adset_id": "120254343474580577",
+  "adset_name": "Boton de whatsapp",
+  "ad_id": "120254343474590577",
+  "ad_name": "Anuncio 1 - imagen - tecnomani",
+  "objective": "OUTCOME_LEADS",
+  "optimization_goal": "REPLIES",
+  "date_start": "2026-11-25",
+  "date_stop": "2026-11-25",
+  "spend": "0.29",
+  "impressions": "92",
+  "reach": "60",
+  "frequency": "1.533333",
+  "clicks": "1",
+  "unique_clicks": "1",
+  "inline_link_clicks": "1",
+  "outbound_clicks": [
+   {
+    "action_type": "outbound_click",
+    "value": "1"
+   }
+  ],
+  "ctr": "1.086957",
+  "inline_link_click_ctr": "1.086957",
+  "cpc": "0.29",
+  "cpm": "3.152174",
+  "cpp": "4.833333",
+  "actions": [
+   {
+    "action_type": "link_click",
+    "value": "1"
+   },
+   {
+    "action_type": "post_engagement",
+    "value": "2"
+   },
+   {
+    "action_type": "page_engagement",
+    "value": "2"
+   },
+   {
+    "action_type": "video_view",
+    "value": "1"
+   }
+  ],
+  "cost_per_action_type": [
+   {
+    "action_type": "video_view",
+    "value": "0.29"
+   },
+   {
+    "action_type": "post_engagement",
+    "value": "0.145"
+   },
+   {
+    "action_type": "link_click",
+    "value": "0.29"
+   },
+   {
+    "action_type": "page_engagement",
+    "value": "0.145"
+   }
+  ],
+  "video_p25_watched_actions": [
+   {
+    "action_type": "video_view",
+    "value": "2"
+   }
+  ],
+  "video_p50_watched_actions": [
+   {
+    "action_type": "video_view",
+    "value": "2"
+   }
+  ],
+  "video_p100_watched_actions": [
+   {
+    "action_type": "video_view",
+    "value": "1"
+   }
+  ],
+  "video_thruplay_watched_actions": [
+   {
+    "action_type": "video_view",
+    "value": "1"
+   }
+  ],
+  "quality_ranking": "UNKNOWN",
+  "engagement_rate_ranking": "UNKNOWN",
+  "conversion_rate_ranking": "UNKNOWN",
+  "account_id": "1691926654833918"
+ },
+ {
+  "cuenta_id": "act_1691926654833918",
+  "cuenta_nombre": "Peterson - Argentina",
+  "moneda": "USD",
+  "account_currency": "USD",
+  "campaign_id": "120254343474570577",
+  "campaign_name": "PS - ARG - Tecnomani - Campaña GEO",
+  "adset_id": "120254343474580577",
+  "adset_name": "Boton de whatsapp",
+  "ad_id": "120254397522190577",
+  "ad_name": "Anuncio 2 - imagen - tecnomani",
+  "objective": "OUTCOME_LEADS",
+  "optimization_goal": "REPLIES",
+  "date_start": "2026-11-25",
+  "date_stop": "2026-11-25",
+  "spend": "6.69",
+  "impressions": "1384",
+  "reach": "781",
+  "frequency": "1.772087",
+  "clicks": "21",
+  "unique_clicks": "20",
+  "inline_link_clicks": "18",
+  "outbound_clicks": [
+   {
+    "action_type": "outbound_click",
+    "value": "17"
+   }
+  ],
+  "ctr": "1.517341",
+  "inline_link_click_ctr": "1.300578",
+  "cpc": "0.318571",
+  "cpm": "4.833815",
+  "cpp": "8.565941",
+  "actions": [
+   {
+    "action_type": "link_click",
+    "value": "18"
+   },
+   {
+    "action_type": "post_reaction",
+    "value": "2"
+   },
+   {
+    "action_type": "onsite_conversion.total_messaging_connection",
+    "value": "4"
+   },
+   {
+    "action_type": "post_engagement",
+    "value": "46"
+   },
+   {
+    "action_type": "post_interaction_gross",
+    "value": "2"
+   },
+   {
+    "action_type": "page_engagement",
+    "value": "46"
+   },
+   {
+    "action_type": "post_interaction_net",
+    "value": "2"
+   },
+   {
+    "action_type": "onsite_conversion.messaging_user_depth_2_message_send",
+    "value": "3"
+   },
+   {
+    "action_type": "onsite_conversion.messaging_first_reply",
+    "value": "4"
+   },
+   {
+    "action_type": "onsite_conversion.messaging_user_depth_3_message_send",
+    "value": "1"
+   },
+   {
+    "action_type": "onsite_conversion.post_net_like",
+    "value": "2"
+   },
+   {
+    "action_type": "onsite_conversion.messaging_conversation_started_7d",
+    "value": "4"
+   },
+   {
+    "action_type": "video_view",
+    "value": "26"
+   }
+  ],
+  "cost_per_action_type": [
+   {
+    "action_type": "video_view",
+    "value": "0.257308"
+   },
+   {
+    "action_type": "onsite_conversion.messaging_conversation_started_7d",
+    "value": "1.6725"
+   },
+   {
+    "action_type": "onsite_conversion.messaging_user_depth_2_message_send",
+    "value": "2.23"
+   },
+   {
+    "action_type": "post_engagement",
+    "value": "0.145435"
+   },
+   {
+    "action_type": "onsite_conversion.total_messaging_connection",
+    "value": "1.6725"
+   },
+   {
+    "action_type": "onsite_conversion.messaging_user_depth_3_message_send",
+    "value": "6.69"
+   },
+   {
+    "action_type": "post_interaction_gross",
+    "value": "3.345"
+   },
+   {
+    "action_type": "link_click",
+    "value": "0.371667"
+   },
+   {
+    "action_type": "page_engagement",
+    "value": "0.145435"
+   },
+   {
+    "action_type": "onsite_conversion.messaging_first_reply",
+    "value": "1.6725"
+   }
+  ],
+  "video_p25_watched_actions": [
+   {
+    "action_type": "video_view",
+    "value": "91"
+   }
+  ],
+  "video_p50_watched_actions": [
+   {
+    "action_type": "video_view",
+    "value": "60"
+   }
+  ],
+  "video_p100_watched_actions": [
+   {
+    "action_type": "video_view",
+    "value": "21"
+   }
+  ],
+  "video_thruplay_watched_actions": [
+   {
+    "action_type": "video_view",
+    "value": "23"
+   }
+  ],
+  "quality_ranking": "ABOVE_AVERAGE",
+  "engagement_rate_ranking": "BELOW_AVERAGE_10",
+  "conversion_rate_ranking": "BELOW_AVERAGE_20",
+  "account_id": "1691926654833918"
+ },
+ {
+  "cuenta_id": "act_1691926654833918",
+  "cuenta_nombre": "Peterson - Argentina",
+  "moneda": "USD",
+  "account_currency": "USD",
+  "campaign_id": "120254343474570577",
+  "campaign_name": "PS - ARG - Tecnomani - Campaña GEO",
+  "adset_id": "120254343474580577",
+  "adset_name": "Boton de whatsapp",
+  "ad_id": "120254398153790577",
+  "ad_name": "Anuncio 3 - Video - tecnomani",
+  "objective": "OUTCOME_LEADS",
+  "optimization_goal": "REPLIES",
+  "date_start": "2026-11-25",
+  "date_stop": "2026-11-25",
+  "spend": "0.24",
+  "impressions": "85",
+  "reach": "60",
+  "frequency": "1.416667",
+  "clicks": "1",
+  "unique_clicks": "1",
+  "inline_link_clicks": "0",
+  "ctr": "1.176471",
+  "cpc": "0.24",
+  "cpm": "2.823529",
+  "cpp": "4",
+  "actions": [
+   {
+    "action_type": "post_reaction",
+    "value": "1"
+   },
+   {
+    "action_type": "post_engagement",
+    "value": "23"
+   },
+   {
+    "action_type": "post_interaction_gross",
+    "value": "1"
+   },
+   {
+    "action_type": "page_engagement",
+    "value": "23"
+   },
+   {
+    "action_type": "post_interaction_net",
+    "value": "1"
+   },
+   {
+    "action_type": "onsite_conversion.post_net_like",
+    "value": "1"
+   },
+   {
+    "action_type": "video_view",
+    "value": "22"
+   }
+  ],
+  "cost_per_action_type": [
+   {
+    "action_type": "video_view",
+    "value": "0.010909"
+   },
+   {
+    "action_type": "post_engagement",
+    "value": "0.010435"
+   },
+   {
+    "action_type": "post_interaction_gross",
+    "value": "0.24"
+   },
+   {
+    "action_type": "page_engagement",
+    "value": "0.010435"
+   }
+  ],
+  "video_p25_watched_actions": [
+   {
+    "action_type": "video_view",
+    "value": "19"
+   }
+  ],
+  "video_p50_watched_actions": [
+   {
+    "action_type": "video_view",
+    "value": "5"
+   }
+  ],
+  "video_p100_watched_actions": [
+   {
+    "action_type": "video_view",
+    "value": "1"
+   }
+  ],
+  "video_thruplay_watched_actions": [
+   {
+    "action_type": "video_view",
+    "value": "1"
+   }
+  ],
+  "quality_ranking": "UNKNOWN",
+  "engagement_rate_ranking": "UNKNOWN",
+  "conversion_rate_ranking": "UNKNOWN",
+  "account_id": "1691926654833918"
+ },
+ {
+  "cuenta_id": "act_1691926654833918",
+  "cuenta_nombre": "Peterson - Argentina",
+  "moneda": "USD",
+  "account_currency": "USD",
+  "campaign_id": "120254343474570577",
+  "campaign_name": "PS - ARG - Tecnomani - Campaña GEO",
+  "adset_id": "120254343474580577",
+  "adset_name": "Boton de whatsapp",
+  "ad_id": "120254398174570577",
+  "ad_name": "Anuncio 4 - Video - tecnomani",
+  "objective": "OUTCOME_LEADS",
+  "optimization_goal": "REPLIES",
+  "date_start": "2026-11-25",
+  "date_stop": "2026-11-25",
+  "spend": "1.04",
+  "impressions": "217",
+  "reach": "170",
+  "frequency": "1.276471",
+  "clicks": "1",
+  "unique_clicks": "1",
+  "inline_link_clicks": "0",
+  "ctr": "0.460829",
+  "cpc": "1.04",
+  "cpm": "4.792627",
+  "cpp": "6.117647",
+  "actions": [
+   {
+    "action_type": "post_engagement",
+    "value": "60"
+   },
+   {
+    "action_type": "page_engagement",
+    "value": "60"
+   },
+   {
+    "action_type": "video_view",
+    "value": "60"
+   }
+  ],
+  "cost_per_action_type": [
+   {
+    "action_type": "video_view",
+    "value": "0.017333"
+   },
+   {
+    "action_type": "post_engagement",
+    "value": "0.017333"
+   },
+   {
+    "action_type": "page_engagement",
+    "value": "0.017333"
+   }
+  ],
+  "video_p25_watched_actions": [
+   {
+    "action_type": "video_view",
+    "value": "53"
+   }
+  ],
+  "video_p50_watched_actions": [
+   {
+    "action_type": "video_view",
+    "value": "24"
+   }
+  ],
+  "video_p100_watched_actions": [
+   {
+    "action_type": "video_view",
+    "value": "6"
+   }
+  ],
+  "video_thruplay_watched_actions": [
+   {
+    "action_type": "video_view",
+    "value": "6"
+   }
+  ],
+  "quality_ranking": "UNKNOWN",
+  "engagement_rate_ranking": "UNKNOWN",
+  "conversion_rate_ranking": "UNKNOWN",
+  "account_id": "1691926654833918"
+ },
+ {
+  "cuenta_id": "act_1691926654833918",
+  "cuenta_nombre": "Peterson - Argentina",
+  "moneda": "USD",
+  "account_currency": "USD",
+  "campaign_id": "120254343474570577",
+  "campaign_name": "PS - ARG - Tecnomani - Campaña GEO",
+  "adset_id": "120254343474580577",
+  "adset_name": "Boton de whatsapp",
+  "ad_id": "120254343474590577",
+  "ad_name": "Anuncio 1 - imagen - tecnomani",
+  "objective": "OUTCOME_LEADS",
+  "optimization_goal": "REPLIES",
+  "date_start": "2026-11-26",
+  "date_stop": "2026-11-26",
+  "spend": "5.28",
+  "impressions": "1215",
+  "reach": "654",
+  "frequency": "1.857798",
+  "clicks": "14",
+  "unique_clicks": "13",
+  "inline_link_clicks": "13",
+  "outbound_clicks": [
+   {
+    "action_type": "outbound_click",
+    "value": "11"
+   }
+  ],
+  "ctr": "1.152263",
+  "inline_link_click_ctr": "1.069959",
+  "cpc": "0.377143",
+  "cpm": "4.345679",
+  "cpp": "8.073395",
+  "actions": [
+   {
+    "action_type": "link_click",
+    "value": "13"
+   },
+   {
+    "action_type": "post_reaction",
+    "value": "2"
+   },
+   {
+    "action_type": "onsite_conversion.total_messaging_connection",
+    "value": "1"
+   },
+   {
+    "action_type": "post_engagement",
+    "value": "28"
+   },
+   {
+    "action_type": "post_interaction_gross",
+    "value": "2"
+   },
+   {
+    "action_type": "page_engagement",
+    "value": "28"
+   },
+   {
+    "action_type": "post_interaction_net",
+    "value": "2"
+   },
+   {
+    "action_type": "onsite_conversion.messaging_first_reply",
+    "value": "1"
+   },
+   {
+    "action_type": "onsite_conversion.post_net_like",
+    "value": "2"
+   },
+   {
+    "action_type": "onsite_conversion.messaging_conversation_started_7d",
+    "value": "1"
+   },
+   {
+    "action_type": "video_view",
+    "value": "13"
+   }
+  ],
+  "cost_per_action_type": [
+   {
+    "action_type": "video_view",
+    "value": "0.406154"
+   },
+   {
+    "action_type": "onsite_conversion.messaging_conversation_started_7d",
+    "value": "5.28"
+   },
+   {
+    "action_type": "post_engagement",
+    "value": "0.188571"
+   },
+   {
+    "action_type": "onsite_conversion.total_messaging_connection",
+    "value": "5.28"
+   },
+   {
+    "action_type": "post_interaction_gross",
+    "value": "2.64"
+   },
+   {
+    "action_type": "link_click",
+    "value": "0.406154"
+   },
+   {
+    "action_type": "page_engagement",
+    "value": "0.188571"
+   },
+   {
+    "action_type": "onsite_conversion.messaging_first_reply",
+    "value": "5.28"
+   }
+  ],
+  "video_p25_watched_actions": [
+   {
+    "action_type": "video_view",
+    "value": "51"
+   }
+  ],
+  "video_p50_watched_actions": [
+   {
+    "action_type": "video_view",
+    "value": "31"
+   }
+  ],
+  "video_p100_watched_actions": [
+   {
+    "action_type": "video_view",
+    "value": "10"
+   }
+  ],
+  "video_thruplay_watched_actions": [
+   {
+    "action_type": "video_view",
+    "value": "10"
+   }
+  ],
+  "quality_ranking": "ABOVE_AVERAGE",
+  "engagement_rate_ranking": "BELOW_AVERAGE_10",
+  "conversion_rate_ranking": "BELOW_AVERAGE_10",
+  "account_id": "1691926654833918"
+ },
+ {
+  "cuenta_id": "act_1691926654833918",
+  "cuenta_nombre": "Peterson - Argentina",
+  "moneda": "USD",
+  "account_currency": "USD",
+  "campaign_id": "120254343474570577",
+  "campaign_name": "PS - ARG - Tecnomani - Campaña GEO",
+  "adset_id": "120254343474580577",
+  "adset_name": "Boton de whatsapp",
+  "ad_id": "120254397522190577",
+  "ad_name": "Anuncio 2 - imagen - tecnomani",
+  "objective": "OUTCOME_LEADS",
+  "optimization_goal": "REPLIES",
+  "date_start": "2026-11-26",
+  "date_stop": "2026-11-26",
+  "spend": "22.49",
+  "impressions": "4028",
+  "reach": "2282",
+  "frequency": "1.765118",
+  "clicks": "33",
+  "unique_clicks": "32",
+  "inline_link_clicks": "26",
+  "outbound_clicks": [
+   {
+    "action_type": "outbound_click",
+    "value": "20"
+   }
+  ],
+  "ctr": "0.819265",
+  "inline_link_click_ctr": "0.645482",
+  "cpc": "0.681515",
+  "cpm": "5.583416",
+  "cpp": "9.85539",
+  "actions": [
+   {
+    "action_type": "link_click",
+    "value": "26"
+   },
+   {
+    "action_type": "post_reaction",
+    "value": "4"
+   },
+   {
+    "action_type": "onsite_conversion.total_messaging_connection",
+    "value": "5"
+   },
+   {
+    "action_type": "onsite_conversion.post_unlike",
+    "value": "1"
+   },
+   {
+    "action_type": "post_engagement",
+    "value": "105"
+   },
+   {
+    "action_type": "post_interaction_gross",
+    "value": "5"
+   },
+   {
+    "action_type": "comment",
+    "value": "1"
+   },
+   {
+    "action_type": "page_engagement",
+    "value": "105"
+   },
+   {
+    "action_type": "post_interaction_net",
+    "value": "4"
+   },
+   {
+    "action_type": "onsite_conversion.messaging_first_reply",
+    "value": "5"
+   },
+   {
+    "action_type": "onsite_conversion.post_net_comment",
+    "value": "1"
+   },
+   {
+    "action_type": "onsite_conversion.post_net_like",
+    "value": "3"
+   },
+   {
+    "action_type": "onsite_conversion.messaging_conversation_started_7d",
+    "value": "5"
+   },
+   {
+    "action_type": "video_view",
+    "value": "74"
+   }
+  ],
+  "cost_per_action_type": [
+   {
+    "action_type": "video_view",
+    "value": "0.303919"
+   },
+   {
+    "action_type": "onsite_conversion.messaging_conversation_started_7d",
+    "value": "4.498"
+   },
+   {
+    "action_type": "post_engagement",
+    "value": "0.21419"
+   },
+   {
+    "action_type": "onsite_conversion.total_messaging_connection",
+    "value": "4.498"
+   },
+   {
+    "action_type": "post_interaction_gross",
+    "value": "4.498"
+   },
+   {
+    "action_type": "link_click",
+    "value": "0.865"
+   },
+   {
+    "action_type": "page_engagement",
+    "value": "0.21419"
+   },
+   {
+    "action_type": "onsite_conversion.messaging_first_reply",
+    "value": "4.498"
+   }
+  ],
+  "video_p25_watched_actions": [
+   {
+    "action_type": "video_view",
+    "value": "299"
+   }
+  ],
+  "video_p50_watched_actions": [
+   {
+    "action_type": "video_view",
+    "value": "162"
+   }
+  ],
+  "video_p100_watched_actions": [
+   {
+    "action_type": "video_view",
+    "value": "69"
+   }
+  ],
+  "video_thruplay_watched_actions": [
+   {
+    "action_type": "video_view",
+    "value": "70"
+   }
+  ],
+  "quality_ranking": "ABOVE_AVERAGE",
+  "engagement_rate_ranking": "BELOW_AVERAGE_10",
+  "conversion_rate_ranking": "BELOW_AVERAGE_10",
+  "account_id": "1691926654833918"
+ },
+ {
+  "cuenta_id": "act_1691926654833918",
+  "cuenta_nombre": "Peterson - Argentina",
+  "moneda": "USD",
+  "account_currency": "USD",
+  "campaign_id": "120254343474570577",
+  "campaign_name": "PS - ARG - Tecnomani - Campaña GEO",
+  "adset_id": "120254343474580577",
+  "adset_name": "Boton de whatsapp",
+  "ad_id": "120254398153790577",
+  "ad_name": "Anuncio 3 - Video - tecnomani",
+  "objective": "OUTCOME_LEADS",
+  "optimization_goal": "REPLIES",
+  "date_start": "2026-11-26",
+  "date_stop": "2026-11-26",
+  "spend": "2.86",
+  "impressions": "902",
+  "reach": "647",
+  "frequency": "1.394127",
+  "clicks": "2",
+  "unique_clicks": "2",
+  "inline_link_clicks": "0",
+  "ctr": "0.221729",
+  "cpc": "1.43",
+  "cpm": "3.170732",
+  "cpp": "4.420402",
+  "actions": [
+   {
+    "action_type": "post_reaction",
+    "value": "4"
+   },
+   {
+    "action_type": "post_engagement",
+    "value": "161"
+   },
+   {
+    "action_type": "post_interaction_gross",
+    "value": "4"
+   },
+   {
+    "action_type": "page_engagement",
+    "value": "161"
+   },
+   {
+    "action_type": "post_interaction_net",
+    "value": "4"
+   },
+   {
+    "action_type": "onsite_conversion.post_net_like",
+    "value": "4"
+   },
+   {
+    "action_type": "video_view",
+    "value": "157"
+   }
+  ],
+  "cost_per_action_type": [
+   {
+    "action_type": "video_view",
+    "value": "0.018217"
+   },
+   {
+    "action_type": "post_engagement",
+    "value": "0.017764"
+   },
+   {
+    "action_type": "post_interaction_gross",
+    "value": "0.715"
+   },
+   {
+    "action_type": "page_engagement",
+    "value": "0.017764"
+   }
+  ],
+  "video_p25_watched_actions": [
+   {
+    "action_type": "video_view",
+    "value": "142"
+   }
+  ],
+  "video_p50_watched_actions": [
+   {
+    "action_type": "video_view",
+    "value": "48"
+   }
+  ],
+  "video_p100_watched_actions": [
+   {
+    "action_type": "video_view",
+    "value": "10"
+   }
+  ],
+  "video_thruplay_watched_actions": [
+   {
+    "action_type": "video_view",
+    "value": "10"
+   }
+  ],
+  "quality_ranking": "UNKNOWN",
+  "engagement_rate_ranking": "UNKNOWN",
+  "conversion_rate_ranking": "UNKNOWN",
+  "account_id": "1691926654833918"
+ },
+ {
+  "cuenta_id": "act_1691926654833918",
+  "cuenta_nombre": "Peterson - Argentina",
+  "moneda": "USD",
+  "account_currency": "USD",
+  "campaign_id": "120254343474570577",
+  "campaign_name": "PS - ARG - Tecnomani - Campaña GEO",
+  "adset_id": "120254343474580577",
+  "adset_name": "Boton de whatsapp",
+  "ad_id": "120254398174570577",
+  "ad_name": "Anuncio 4 - Video - tecnomani",
+  "objective": "OUTCOME_LEADS",
+  "optimization_goal": "REPLIES",
+  "date_start": "2026-11-26",
+  "date_stop": "2026-11-26",
+  "spend": "6.93",
+  "impressions": "1865",
+  "reach": "1273",
+  "frequency": "1.465043",
+  "clicks": "3",
+  "unique_clicks": "2",
+  "inline_link_clicks": "1",
+  "outbound_clicks": [
+   {
+    "action_type": "outbound_click",
+    "value": "1"
+   }
+  ],
+  "ctr": "0.160858",
+  "inline_link_click_ctr": "0.053619",
+  "cpc": "2.31",
+  "cpm": "3.715818",
+  "cpp": "5.443833",
+  "actions": [
+   {
+    "action_type": "link_click",
+    "value": "1"
+   },
+   {
+    "action_type": "post_reaction",
+    "value": "2"
+   },
+   {
+    "action_type": "onsite_conversion.total_messaging_connection",
+    "value": "1"
+   },
+   {
+    "action_type": "onsite_conversion.post_unlike",
+    "value": "1"
+   },
+   {
+    "action_type": "post_engagement",
+    "value": "363"
+   },
+   {
+    "action_type": "post_interaction_gross",
+    "value": "3"
+   },
+   {
+    "action_type": "page_engagement",
+    "value": "363"
+   },
+   {
+    "action_type": "post_interaction_net",
+    "value": "2"
+   },
+   {
+    "action_type": "onsite_conversion.messaging_first_reply",
+    "value": "1"
+   },
+   {
+    "action_type": "post",
+    "value": "1"
+   },
+   {
+    "action_type": "onsite_conversion.post_net_like",
+    "value": "1"
+   },
+   {
+    "action_type": "onsite_conversion.messaging_conversation_started_7d",
+    "value": "1"
+   },
+   {
+    "action_type": "video_view",
+    "value": "359"
+   }
+  ],
+  "cost_per_action_type": [
+   {
+    "action_type": "video_view",
+    "value": "0.019304"
+   },
+   {
+    "action_type": "onsite_conversion.messaging_conversation_started_7d",
+    "value": "6.93"
+   },
+   {
+    "action_type": "post_engagement",
+    "value": "0.019091"
+   },
+   {
+    "action_type": "onsite_conversion.total_messaging_connection",
+    "value": "6.93"
+   },
+   {
+    "action_type": "post_interaction_gross",
+    "value": "2.31"
+   },
+   {
+    "action_type": "link_click",
+    "value": "6.93"
+   },
+   {
+    "action_type": "page_engagement",
+    "value": "0.019091"
+   },
+   {
+    "action_type": "onsite_conversion.messaging_first_reply",
+    "value": "6.93"
+   }
+  ],
+  "video_p25_watched_actions": [
+   {
+    "action_type": "video_view",
+    "value": "308"
+   }
+  ],
+  "video_p50_watched_actions": [
+   {
+    "action_type": "video_view",
+    "value": "107"
+   }
+  ],
+  "video_p100_watched_actions": [
+   {
+    "action_type": "video_view",
+    "value": "40"
+   }
+  ],
+  "video_thruplay_watched_actions": [
+   {
+    "action_type": "video_view",
+    "value": "42"
+   }
+  ],
+  "quality_ranking": "ABOVE_AVERAGE",
+  "engagement_rate_ranking": "BELOW_AVERAGE_20",
+  "conversion_rate_ranking": "BELOW_AVERAGE_10",
+  "account_id": "1691926654833918"
+ },
+ {
+  "cuenta_id": "act_1691926654833918",
+  "cuenta_nombre": "Peterson - Argentina",
+  "moneda": "USD",
+  "account_currency": "USD",
+  "campaign_id": "120254343474570577",
+  "campaign_name": "PS - ARG - Tecnomani - Campaña GEO",
+  "adset_id": "120254343474580577",
+  "adset_name": "Boton de whatsapp",
+  "ad_id": "120254343474590577",
+  "ad_name": "Anuncio 1 - imagen - tecnomani",
+  "objective": "OUTCOME_LEADS",
+  "optimization_goal": "REPLIES",
+  "date_start": "2026-11-27",
+  "date_stop": "2026-11-27",
+  "spend": "0.4",
+  "impressions": "69",
+  "reach": "47",
+  "frequency": "1.468085",
+  "clicks": "2",
+  "unique_clicks": "2",
+  "inline_link_clicks": "2",
+  "outbound_clicks": [
+   {
+    "action_type": "outbound_click",
+    "value": "1"
+   }
+  ],
+  "ctr": "2.898551",
+  "inline_link_click_ctr": "2.898551",
+  "cpc": "0.2",
+  "cpm": "5.797101",
+  "cpp": "8.510638",
+  "actions": [
+   {
+    "action_type": "link_click",
+    "value": "2"
+   },
+   {
+    "action_type": "post_engagement",
+    "value": "2"
+   },
+   {
+    "action_type": "page_engagement",
+    "value": "2"
+   }
+  ],
+  "cost_per_action_type": [
+   {
+    "action_type": "post_engagement",
+    "value": "0.2"
+   },
+   {
+    "action_type": "link_click",
+    "value": "0.2"
+   },
+   {
+    "action_type": "page_engagement",
+    "value": "0.2"
+   }
+  ],
+  "quality_ranking": "UNKNOWN",
+  "engagement_rate_ranking": "UNKNOWN",
+  "conversion_rate_ranking": "UNKNOWN",
+  "account_id": "1691926654833918"
+ },
+ {
+  "cuenta_id": "act_1691926654833918",
+  "cuenta_nombre": "Peterson - Argentina",
+  "moneda": "USD",
+  "account_currency": "USD",
+  "campaign_id": "120254343474570577",
+  "campaign_name": "PS - ARG - Tecnomani - Campaña GEO",
+  "adset_id": "120254343474580577",
+  "adset_name": "Boton de whatsapp",
+  "ad_id": "120254397522190577",
+  "ad_name": "Anuncio 2 - imagen - tecnomani",
+  "objective": "OUTCOME_LEADS",
+  "optimization_goal": "REPLIES",
+  "date_start": "2026-11-27",
+  "date_stop": "2026-11-27",
+  "spend": "2.89",
+  "impressions": "432",
+  "reach": "348",
+  "frequency": "1.241379",
+  "clicks": "7",
+  "unique_clicks": "7",
+  "inline_link_clicks": "4",
+  "outbound_clicks": [
+   {
+    "action_type": "outbound_click",
+    "value": "2"
+   }
+  ],
+  "ctr": "1.62037",
+  "inline_link_click_ctr": "0.925926",
+  "cpc": "0.412857",
+  "cpm": "6.689815",
+  "cpp": "8.304598",
+  "actions": [
+   {
+    "action_type": "link_click",
+    "value": "4"
+   },
+   {
+    "action_type": "onsite_conversion.total_messaging_connection",
+    "value": "1"
+   },
+   {
+    "action_type": "post_engagement",
+    "value": "9"
+   },
+   {
+    "action_type": "page_engagement",
+    "value": "9"
+   },
+   {
+    "action_type": "onsite_conversion.messaging_first_reply",
+    "value": "1"
+   },
+   {
+    "action_type": "onsite_conversion.messaging_conversation_started_7d",
+    "value": "1"
+   },
+   {
+    "action_type": "video_view",
+    "value": "5"
+   }
+  ],
+  "cost_per_action_type": [
+   {
+    "action_type": "video_view",
+    "value": "0.578"
+   },
+   {
+    "action_type": "onsite_conversion.messaging_conversation_started_7d",
+    "value": "2.89"
+   },
+   {
+    "action_type": "post_engagement",
+    "value": "0.321111"
+   },
+   {
+    "action_type": "onsite_conversion.total_messaging_connection",
+    "value": "2.89"
+   },
+   {
+    "action_type": "link_click",
+    "value": "0.7225"
+   },
+   {
+    "action_type": "page_engagement",
+    "value": "0.321111"
+   },
+   {
+    "action_type": "onsite_conversion.messaging_first_reply",
+    "value": "2.89"
+   }
+  ],
+  "video_p25_watched_actions": [
+   {
+    "action_type": "video_view",
+    "value": "37"
+   }
+  ],
+  "video_p50_watched_actions": [
+   {
+    "action_type": "video_view",
+    "value": "24"
+   }
+  ],
+  "video_p100_watched_actions": [
+   {
+    "action_type": "video_view",
+    "value": "4"
+   }
+  ],
+  "video_thruplay_watched_actions": [
+   {
+    "action_type": "video_view",
+    "value": "4"
+   }
+  ],
+  "quality_ranking": "UNKNOWN",
+  "engagement_rate_ranking": "UNKNOWN",
+  "conversion_rate_ranking": "UNKNOWN",
+  "account_id": "1691926654833918"
+ },
+ {
+  "cuenta_id": "act_1691926654833918",
+  "cuenta_nombre": "Peterson - Argentina",
+  "moneda": "USD",
+  "account_currency": "USD",
+  "campaign_id": "120254343474570577",
+  "campaign_name": "PS - ARG - Tecnomani - Campaña GEO",
+  "adset_id": "120254343474580577",
+  "adset_name": "Boton de whatsapp",
+  "ad_id": "120254398153790577",
+  "ad_name": "Anuncio 3 - Video - tecnomani",
+  "objective": "OUTCOME_LEADS",
+  "optimization_goal": "REPLIES",
+  "date_start": "2026-11-27",
+  "date_stop": "2026-11-27",
+  "spend": "0.16",
+  "impressions": "31",
+  "reach": "27",
+  "frequency": "1.148148",
+  "clicks": "0",
+  "unique_clicks": "0",
+  "inline_link_clicks": "0",
+  "ctr": "0",
+  "cpm": "5.16129",
+  "cpp": "5.925926",
+  "actions": [
+   {
+    "action_type": "post_engagement",
+    "value": "10"
+   },
+   {
+    "action_type": "page_engagement",
+    "value": "10"
+   },
+   {
+    "action_type": "video_view",
+    "value": "10"
+   }
+  ],
+  "cost_per_action_type": [
+   {
+    "action_type": "video_view",
+    "value": "0.016"
+   },
+   {
+    "action_type": "post_engagement",
+    "value": "0.016"
+   },
+   {
+    "action_type": "page_engagement",
+    "value": "0.016"
+   }
+  ],
+  "video_p25_watched_actions": [
+   {
+    "action_type": "video_view",
+    "value": "9"
+   }
+  ],
+  "video_p50_watched_actions": [
+   {
+    "action_type": "video_view",
+    "value": "4"
+   }
+  ],
+  "video_p100_watched_actions": [
+   {
+    "action_type": "video_view",
+    "value": "2"
+   }
+  ],
+  "video_thruplay_watched_actions": [
+   {
+    "action_type": "video_view",
+    "value": "2"
+   }
+  ],
+  "quality_ranking": "UNKNOWN",
+  "engagement_rate_ranking": "UNKNOWN",
+  "conversion_rate_ranking": "UNKNOWN",
+  "account_id": "1691926654833918"
+ },
+ {
+  "cuenta_id": "act_1691926654833918",
+  "cuenta_nombre": "Peterson - Argentina",
+  "moneda": "USD",
+  "account_currency": "USD",
+  "campaign_id": "120254343474570577",
+  "campaign_name": "PS - ARG - Tecnomani - Campaña GEO",
+  "adset_id": "120254343474580577",
+  "adset_name": "Boton de whatsapp",
+  "ad_id": "120254398174570577",
+  "ad_name": "Anuncio 4 - Video - tecnomani",
+  "objective": "OUTCOME_LEADS",
+  "optimization_goal": "REPLIES",
+  "date_start": "2026-11-27",
+  "date_stop": "2026-11-27",
+  "spend": "0.39",
+  "impressions": "128",
+  "reach": "113",
+  "frequency": "1.132743",
+  "clicks": "2",
+  "unique_clicks": "2",
+  "inline_link_clicks": "0",
+  "ctr": "1.5625",
+  "cpc": "0.195",
+  "cpm": "3.046875",
+  "cpp": "3.451327",
+  "actions": [
+   {
+    "action_type": "post_reaction",
+    "value": "2"
+   },
+   {
+    "action_type": "post_engagement",
+    "value": "31"
+   },
+   {
+    "action_type": "post_interaction_gross",
+    "value": "3"
+   },
+   {
+    "action_type": "page_engagement",
+    "value": "31"
+   },
+   {
+    "action_type": "post_interaction_net",
+    "value": "3"
+   },
+   {
+    "action_type": "post",
+    "value": "1"
+   },
+   {
+    "action_type": "onsite_conversion.post_net_like",
+    "value": "2"
+   },
+   {
+    "action_type": "video_view",
+    "value": "28"
+   }
+  ],
+  "cost_per_action_type": [
+   {
+    "action_type": "video_view",
+    "value": "0.013929"
+   },
+   {
+    "action_type": "post_engagement",
+    "value": "0.012581"
+   },
+   {
+    "action_type": "post_interaction_gross",
+    "value": "0.13"
+   },
+   {
+    "action_type": "page_engagement",
+    "value": "0.012581"
+   }
+  ],
+  "video_p25_watched_actions": [
+   {
+    "action_type": "video_view",
+    "value": "25"
+   }
+  ],
+  "video_p50_watched_actions": [
+   {
+    "action_type": "video_view",
+    "value": "9"
+   }
+  ],
+  "video_p100_watched_actions": [
+   {
+    "action_type": "video_view",
+    "value": "3"
+   }
+  ],
+  "video_thruplay_watched_actions": [
+   {
+    "action_type": "video_view",
+    "value": "3"
+   }
+  ],
+  "quality_ranking": "UNKNOWN",
+  "engagement_rate_ranking": "UNKNOWN",
+  "conversion_rate_ranking": "UNKNOWN",
+  "account_id": "1691926654833918"
+ }
+]
