@@ -55,7 +55,7 @@ cualquier dispositivo; la sesión siguiente ya arranca con el valor nuevo.
 ## Trabajo en la nube
 
 - Lo que se genera en una sesión en la nube (datos nuevos, informes) queda en su rama `claude/…`. Para que llegue a la
-  compu y al resto de las sesiones, hay que integrarlo a `main`: las tareas abren un PR y una persona lo aprueba
+  compu y al resto de las sesiones, hay que integrarlo a `main`: las tareas abren un PR y la conversación «padre» del proyecto lo revisa y lo mergea (ver `TAREAS.md`, «Al terminar»)
   (`nube/TAREAS.md`, «Al terminar»). Los commits que solo tocan `analisis/` no despliegan en Vercel.
 - Antes de commitear datos, corré `python scripts/datos_gz.py comprimir`.
 - Las sesiones hijas y los subagentes heredan este entorno: arrancan con el mismo hook y los mismos accesos.

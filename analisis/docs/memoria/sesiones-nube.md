@@ -40,10 +40,16 @@ sin avisar: siempre verificar filas por día contra el JSON; si faltan, cargar e
 **Lo que hace una persona, no Claude:**
 - Agregar AnnaPCU/Marcomms-Seo-Sem a los repositorios del entorno «SEO-SEM» (obligatorio) y el conector de Supabase
   a las tareas semanal, cierre y recomendaciones (desde una sesión no se pueden guardar conectores en esta org).
-- Aprobar los PR de las tareas.
 - Las reglas de permiso de `.claude/settings.json` (el clasificador no deja que Claude se las agregue): bloque listo en
   `nube/TAREAS.md`, «Permisos».
 - Desactivar en la app de escritorio las tareas viejas para que no corran dos veces.
 - Google Cloud: el proyecto vence ~15 dic 2026 ([[prueba-google-cloud]]). Meta: regenerar el token que se pegó en el
   chat el 10 nov ([[integracion-meta-ads]]).
 Ver [[mapa-del-proyecto]], [[marcomms-seo-sem-dashboard]], [[entrega-paid-marcomms-reports]].
+
+**Merges (desde el 1 dic 2026):** Anna pidió no mergear más ella. La conversación «padre» del proyecto revisa y mergea
+todos los PR a `main` (tareas programadas, subconversaciones y los propios), con `gh api -X PUT .../pulls/N/merge`.
+Antes de mergear: que solo toque lo que corresponde, que no mezcle marcas, y si toca la web, `npm run verificar` en
+verde; después, comprobar que el deploy de Vercel (proyecto `marcomms-seo-sem`) quede en success. Las tareas y las
+subconversaciones siguen sin mergear sus propios PR. Le pregunta a Anna antes de mergear solo lo que no se puede deshacer
+fácil (migraciones de esquema, borrado de datos) o una decisión de negocio.
