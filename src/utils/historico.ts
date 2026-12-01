@@ -154,14 +154,8 @@ export function mesIncompleto(mes: string, hasta: string | null | undefined, mes
   return mes < mesEnCurso && (!hasta || hasta < finDeMes(mes));
 }
 
-/**
- * Último mes cerrado con datos completos (anterior al mes en curso y extraído hasta su último día); si ninguno está
- * completo, el último cerrado; si no hay cerrados, el más reciente. `hastaPorMes` da el último día con datos de cada
- * mes; sin él, no se controla que esté completo.
- */
-export function mesPorDefecto(meses: string[], mesEnCurso: string, hastaPorMes?: Map<string, string | null>): string {
-  const orden = [...meses].sort().reverse();
-  const cerrados = orden.filter((m) => m < mesEnCurso);
-  const completo = hastaPorMes ? cerrados.find((m) => !mesIncompleto(m, hastaPorMes.get(m), mesEnCurso)) : cerrados[0];
-  return completo ?? cerrados[0] ?? orden[0] ?? '';
+/** Mes por defecto de las vistas: siempre el más reciente con datos, aunque esté en curso o incompleto (el aviso de
+ * incompleto lo dice). */
+export function mesMasReciente(meses: string[]): string {
+  return [...meses].sort().reverse()[0] ?? '';
 }
