@@ -3,7 +3,7 @@
  * Google Ads. Una fila por sitio; al abrirla, alertas, canales y páginas de entrada pagas y orgánicas.
  * Vista «Histórico»: la evolución mes a mes desde dic 2025 (VistaSitiosHistorica).
  */
-import { useMemo, useState } from 'react';
+import { useMemo } from 'react';
 import { usePersistente, usePersistenteSet } from '@/hooks/usePersistente';
 import { AlertTriangle, ChevronRight, Info } from 'lucide-react';
 import { useCampanas, useGa4, useMetricas } from '@/hooks/useDatos';
@@ -196,8 +196,7 @@ export default function Sitios() {
   const met = useMetricas();
   // se recuerda al refrescar o volver a la pestaña
   const [cliente, setCliente] = usePersistente('sitios:cliente', '');
-  // el mes no se recuerda: cada vez que se entra se ve el más reciente
-  const [mesElegido, setMes] = useState('');
+  const [mesElegido, setMes] = usePersistente('sitios:mes', '');
   const [vista, setVista] = usePersistente<'mes' | 'historico'>('sitios:vista', 'mes');
   const [abiertos, setAbiertos] = usePersistenteSet('sitios:abiertos', []);
 
@@ -206,10 +205,8 @@ export default function Sitios() {
     ga4.datos.forEach((s) => m.set(s.mes, s));
     return [...m.values()].sort((a, b) => b.mes.localeCompare(a.mes)).map((s) => ({ mes: s.mes, dias: s.dias, hasta: s.hasta }));
   }, [ga4.datos]);
-  // Por defecto, el mes más reciente con datos, aunque esté en curso (la etiqueta dice hasta qué día llega).
-  const porDefecto = meses[0]?.mes ?? '';
-  const etiquetaMes = (m: (typeof meses)[number]) =>
-    m.dias === diasDelMes(m.mes) ? mesCorto(m.mes) : `${mesCorto(m.mes)} (al ${fecha(m.hasta)})`;
+  // Por defecto, el último mes completo: el mes en curso tiene pocos días y todavía no tiene el gasto de Ads cruzado.
+  const porDefecto = meses.find((m) => m.dias === diasDelMes(m.mes))?.mes ?? meses[0]?.mes ?? '';
   const mes = mesElegido || porDefecto;
 
   const filas = useMemo(
@@ -251,8 +248,8 @@ export default function Sitios() {
             ariaLabel="Mes"
             valor={mesElegido}
             onChange={setMes}
-            todo={meses[0] ? etiquetaMes(meses[0]) : ''}
-            opciones={meses.slice(1).map((m) => ({ id: m.mes, label: etiquetaMes(m) }))}
+            todo={`${mesCorto(porDefecto)} (último completo)`}
+            opciones={meses.filter((m) => m.mes !== porDefecto).map((m) => ({ id: m.mes, label: m.dias === diasDelMes(m.mes) ? mesCorto(m.mes) : `${mesCorto(m.mes)} (al ${fecha(m.hasta)})` }))}
           />
         )}
         <Alternador opciones={[['mes', 'Un mes'], ['historico', 'Histórico']]} valor={vista} onChange={(v) => setVista(v as 'mes' | 'historico')} />
