@@ -41,3 +41,9 @@ El navegador integrado ya no abre `file://`: para revisar, `preview_start` «inf
 Cuando piden «SEO y AEO», AEO = párrafo de entrada que responde primero, lista de pasos, FAQ de 30–40 palabras por
 respuesta y JSON-LD Service + FAQPage (aclarar que el rich result de FAQ ya no se muestra salvo gobierno/salud).
 Ver [[felipe-perfil]], [[mapa-del-proyecto]], [[nombre-cuc-usa]].
+
+**Nube (30 nov 2026):** el entorno «SEO-SEM» bloquea por defecto los sitios del grupo (403 del proxy y WebFetch sin
+DNS). Se agregó `argentina.controlunion.com` a los hosts permitidos; para otro sitio, pedir el host exacto con
+`update_environment` antes de leer la landing. Sin `.claude/launch.json` en la nube: revisar con `python3 -m http.server
+8765` + Playwright, **con «Desplegar todo» apretado** (las URL largas en «accion» desbordan a 375 px solo con los pasos
+abiertos). `informe_landing.py`: la escala del gráfico por mes saltaba de 10.000 a 10⁹ con máximos sobre 40.000; corregido.
