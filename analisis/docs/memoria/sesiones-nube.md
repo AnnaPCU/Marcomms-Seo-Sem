@@ -37,8 +37,14 @@ sin avisar: siempre verificar filas por día contra el JSON; si faltan, cargar e
 `publicar.py --solo campanas` (solo su fila) y reenviar. Para ahorrar, antes de mandar todo conviene comparar en la base
 (sumas por día de `metricas_dia`, md5 por evento de `cambios_ads`) y mandar solo lo que falta o cambió.
 
+**Entrega Paid (3 dic 2026, programada):** accesos OK (Ads y Meta), pero la sesión no tenía la herramienta `add_repo`
+y el acceso a GitHub estaba limitado a Marcomms-Seo-Sem, así que no se pudo clonar MarComms-Reports con push y no se
+entregó noviembre. Arreglo (persona): agregar **AnnaPCU/MarComms-Reports** a los repositorios del entorno «SEO-SEM»
+(Settings → Repositories), así la sesión lo trae clonado con push (`/home/user/marcomms-reports`, que
+`entrega_paid.py` ya busca). Después, correr la entrega a mano o esperar a la del mes siguiente (`--mes 2026-11`).
+
 **Lo que hace una persona, no Claude:**
-- Agregar AnnaPCU/Marcomms-Seo-Sem a los repositorios del entorno «SEO-SEM» (obligatorio) y el conector de Supabase
+- Agregar AnnaPCU/Marcomms-Seo-Sem y AnnaPCU/MarComms-Reports a los repositorios del entorno «SEO-SEM» (obligatorio) y el conector de Supabase
   a las tareas semanal, cierre y recomendaciones (desde una sesión no se pueden guardar conectores en esta org).
 - Las reglas de permiso de `.claude/settings.json` (el clasificador no deja que Claude se las agregue): bloque listo en
   `nube/TAREAS.md`, «Permisos».
