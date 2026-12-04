@@ -1,0 +1,33 @@
+{
+ "nota": "Decisiones tomadas a ojo sobre las hojas de contacto (4 dic 2026). 'descartes': URL de la imagen -> motivo. 'recortes': URL -> formato -> posición del recorte sobre el eje que sobra (0 = izquierda/arriba, 1 = derecha/abajo). Para rehabilitar una foto, borrar su línea de 'descartes' y volver a correr scripts/ads_imagenes.py.",
+ "descartes": {
+  "https://americas.peterson-solutions.com/wp-content/uploads/sites/45/2023/08/AdobeStock_631916479.jpeg": "texto protagonista en la escena (pantalla con leyendas)",
+  "https://americas.peterson-solutions.com/wp-content/uploads/sites/45/2026/08/ChatGPT-Image-10-ago-2026-10_42_02.jpg": "texto protagonista (etiqueta con leyendas)",
+  "https://americas.peterson-solutions.com/wp-content/uploads/sites/45/2026/06/ChatGPT-Image-4-jun-2026-13_37_30-e1780591093710.png": "íconos gráficos superpuestos",
+  "https://americas.peterson-solutions.com/wp-content/uploads/sites/45/2024/12/peterson-solutions-launch.png": "logo superpuesto",
+  "https://americas.peterson-solutions.com/wp-content/uploads/sites/45/2023/07/AdobeStock_583028026-scaled.jpeg": "texto superpuesto (NET ZERO)",
+  "https://americas.peterson-solutions.com/wp-content/uploads/sites/45/2023/07/Academy03-scaled.jpeg": "gráficos superpuestos",
+  "https://argentina.controlunion.com/wp-content/uploads/sites/33/2023/08/COMP-VECTOR-3-scaled.jpg": "ilustración vectorial, no es una foto",
+  "https://argentina.controlunion.com/wp-content/uploads/sites/33/2026/05/ciberseguridad-e1778784496619.png": "íconos gráficos superpuestos",
+  "https://argentina.controlunion.com/wp-content/uploads/sites/33/2026/05/standard-quality-control-concept-m-scaled.jpg": "gráficos superpuestos",
+  "https://argentina.controlunion.com/wp-content/uploads/sites/33/2023/07/AdobeStock_614431506-1-scaled.jpeg": "íconos gráficos superpuestos (tildes)",
+  "https://argentina.controlunion.com/wp-content/uploads/sites/33/2023/08/AdobeStock_614431506-scaled.jpeg": "íconos gráficos superpuestos (tildes)",
+  "https://argentina.controlunion.com/wp-content/uploads/sites/33/2023/05/t.jpg": "foto de evento con cartelería: texto y logos de terceros, baja resolución",
+  "https://northamerica.controlunion.com/wp-content/uploads/sites/38/2025/02/ChatGPT-Image-7-may-2026-11_31_25.png": "tinte de color superpuesto y cartel con texto",
+  "https://northamerica.controlunion.com/wp-content/uploads/sites/38/2025/02/ChatGPT-Image-7-may-2026-11_32_23.png": "tinte de color superpuesto; sellos que imitan un logo"
+ },
+ "recortes": {
+  "https://americas.peterson-solutions.com/wp-content/uploads/sites/45/2024/01/Adobe-forrest-sun-eudr-peterson.jpg": {
+   "1x1": 1.0
+  },
+  "https://argentina.controlunion.com/wp-content/uploads/sites/33/2024/08/pexels-kervin-edward-lara-3976320-1-scaled.jpg": {
+   "1x1": 1.0
+  },
+  "https://northamerica.controlunion.com/wp-content/uploads/sites/38/2025/03/Food-4-scaled.jpg": {
+   "1x1": 1.0
+  },
+  "https://northamerica.controlunion.com/wp-content/uploads/sites/38/2025/04/AdobeStock_624378758-scaled.jpeg": {
+   "1x1": 0.9
+  }
+ }
+}

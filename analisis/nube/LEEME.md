@@ -24,7 +24,15 @@ nube (claude.ai/code), igual que MarComms Hub, sin depender de que la compu de F
    ```
    graph.facebook.com
    *.supabase.co
+   argentina.controlunion.com
+   mexico.controlunion.com
+   espana.controlunion.com
+   portugal.controlunion.com
+   northamerica.controlunion.com
+   americas.peterson-solutions.com
    ```
+   Los sitios propios hacen falta para leer las landings (informes de landing, `scripts/ads_imagenes.py`). Si una
+   campaña nueva apunta a otro subdominio, hay que sumarlo.
    Las APIs de Google (`*.googleapis.com`) y PyPI ya están en la lista por defecto.
 5. **Setup script:** pegá esto. Deja instaladas las dependencias en la imagen del entorno, que queda en caché unos 7 días:
    ```
