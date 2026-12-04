@@ -64,9 +64,18 @@ def a_df(filas, extra):
 def tipo_cambio(moneda, meses):
     """Promedio mensual del tipo de cambio oficial BCRA (pesos por unidad de `moneda`) para cada mes pedido."""
     out = {}
+    # Los meses ya cerrados se toman del archivo anterior (el promedio no cambia): así no hace falta llegar al BCRA,
+    # que el entorno de nube no deja consultar (dic 2026).
+    try:
+        previo = json.load(open(os.path.join(INF, "tipo_cambio_eur_ars.json"), encoding="utf-8"))["tipos"].get(moneda, {})
+    except (OSError, ValueError, KeyError):
+        previo = {}
     for mes in sorted(meses):
         y, m = map(int, mes.split("-"))
         fin = min(dt.date(y, m, calendar.monthrange(y, m)[1]), HOY)
+        if mes in previo and fin < HOY.replace(day=1):
+            out[mes] = previo[mes]
+            continue
         r = requests.get(BCRA.format(moneda=moneda), params={"fechadesde": f"{mes}-01", "fechahasta": str(fin)}, timeout=60)
         r.raise_for_status()
         vals = [d["tipoCotizacion"] for f in r.json()["results"] for d in f["detalle"] if d["codigoMoneda"] == moneda]
