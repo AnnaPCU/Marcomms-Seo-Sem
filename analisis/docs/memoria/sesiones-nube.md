@@ -43,6 +43,15 @@ entregó noviembre. Arreglo (persona): agregar **AnnaPCU/MarComms-Reports** a lo
 (Settings → Repositories), así la sesión lo trae clonado con push (`/home/user/marcomms-reports`, que
 `entrega_paid.py` ya busca). Después, correr la entrega a mano o esperar a la del mes siguiente (`--mes 2026-11`).
 
+**Cierre de mes (4 dic 2026, programada):** anduvo de punta a punta con el conector. El entorno bloquea
+`api.bcra.gob.ar` (403 del proxy): `ads_historico.py` ahora toma del `informe/tipo_cambio_eur_ars.json` anterior los
+meses en euros ya cerrados y solo va al BCRA por los que falten (no debería faltar ninguno: la cuenta en euros ya no
+gasta). Para ahorrar tokens se comparó cada tabla contra la base antes de mandar: campañas (estado y presupuesto),
+`metricas_dia` por día, GA4 por md5 de `datos` y `cambios_ads` por md5 de `resumen` por evento; solo se mandaron las
+filas que faltaban, recortando el SQL de `publicar.py` (las sentencias de campañas/grupos del `historico.sql` son
+`on conflict do nothing` y se saltean si ya existen). El paso 6 ter se calculó replicando `src/utils/impacto.ts` en una
+consulta SQL (resultado en `informe/cierre_2026-11.md`).
+
 **Lo que hace una persona, no Claude:**
 - Agregar AnnaPCU/Marcomms-Seo-Sem y AnnaPCU/MarComms-Reports a los repositorios del entorno «SEO-SEM» (obligatorio) y el conector de Supabase
   a las tareas semanal, cierre y recomendaciones (desde una sesión no se pueden guardar conectores en esta org).
