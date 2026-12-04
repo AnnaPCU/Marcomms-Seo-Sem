@@ -224,12 +224,16 @@ export default function VistaPresupuesto() {
       else s.add(k);
       return s;
     });
-  const expandirTodo = () => {
+  // filas que se pueden desplegar (las que tienen hijos)
+  const desplegables = useMemo(() => {
     const s = new Set<string>();
     const recorrer = (ns: Nodo[]) => ns.forEach((n) => (n.hijos.length && s.add(n.clave), recorrer(n.hijos)));
     recorrer(arbol);
-    setAbiertos(s);
-  };
+    return s;
+  }, [arbol]);
+  // un solo botón: si ya está todo desplegado, minimiza todo; si no, expande todo
+  const todoAbierto = desplegables.size > 0 && [...desplegables].every((k) => abiertos.has(k));
+  const alternarTodo = () => setAbiertos(todoAbierto ? new Set<string>() : new Set(desplegables));
 
   const error = camp.error || met.error || metG.error || metD.error;
   if (error) return <ErrorBox mensaje={error} />;
@@ -315,10 +319,11 @@ export default function VistaPresupuesto() {
               {modoVer !== 'calendario' && (
                 <button
                   type="button"
-                  onClick={expandirTodo}
+                  onClick={alternarTodo}
+                  aria-expanded={todoAbierto}
                   className="rounded-lg border border-mc-hair bg-mc-sup px-3 py-1.5 text-sm text-mc-navy hover:bg-mc-tint"
                 >
-                  Expandir todo
+                  {todoAbierto ? 'Minimizar todo' : 'Expandir todo'}
                 </button>
               )}
             </div>
