@@ -1,0 +1,717 @@
+{
+ "cuenta": "1606422184",
+ "csv": "campanas/imagenes-search-2026-12/cu/imagenes_editor_cu.csv",
+ "fecha": "2026-12-04T18:17:22",
+ "imagenes": [
+  {
+   "nombre": "cu_adobestock-11334480-725236_191x1",
+   "recurso": "customers/1606422184/assets/445884720147"
+  },
+  {
+   "nombre": "cu_adobestock-11334480-725236_1x1",
+   "recurso": "customers/1606422184/assets/445884742050"
+  },
+  {
+   "nombre": "cu_adobestock-128206740-05046c_191x1",
+   "recurso": "customers/1606422184/assets/445884738348"
+  },
+  {
+   "nombre": "cu_adobestock-128206740-05046c_1x1",
+   "recurso": "customers/1606422184/assets/445884745350"
+  },
+  {
+   "nombre": "cu_adobestock-187642375-12c05a_191x1",
+   "recurso": "customers/1606422184/assets/445884724530"
+  },
+  {
+   "nombre": "cu_adobestock-187642375-12c05a_1x1",
+   "recurso": "customers/1606422184/assets/445812714436"
+  },
+  {
+   "nombre": "cu_adobestock-192168592-30fbfb_191x1",
+   "recurso": "customers/1606422184/assets/445884742059"
+  },
+  {
+   "nombre": "cu_adobestock-192168592-30fbfb_1x1",
+   "recurso": "customers/1606422184/assets/445884742062"
+  },
+  {
+   "nombre": "cu_adobestock-246586912-4e05d7_191x1",
+   "recurso": "customers/1606422184/assets/445709578496"
+  },
+  {
+   "nombre": "cu_adobestock-246586912-4e05d7_1x1",
+   "recurso": "customers/1606422184/assets/445884738354"
+  },
+  {
+   "nombre": "cu_adobestock-423332772-8a09d1_191x1",
+   "recurso": "customers/1606422184/assets/445709748758"
+  },
+  {
+   "nombre": "cu_adobestock-423332772-8a09d1_1x1",
+   "recurso": "customers/1606422184/assets/445812767170"
+  },
+  {
+   "nombre": "cu_adobestock-476934084-d2b1c5_191x1",
+   "recurso": "customers/1606422184/assets/445812734119"
+  },
+  {
+   "nombre": "cu_adobestock-476934084-d2b1c5_1x1",
+   "recurso": "customers/1606422184/assets/445709712002"
+  },
+  {
+   "nombre": "cu_adobestock-79822092-536245_191x1",
+   "recurso": "customers/1606422184/assets/445812767176"
+  },
+  {
+   "nombre": "cu_adobestock-79822092-536245_1x1",
+   "recurso": "customers/1606422184/assets/445884750756"
+  },
+  {
+   "nombre": "cu_agriculture-b4237b_191x1",
+   "recurso": "customers/1606422184/assets/445812767179"
+  },
+  {
+   "nombre": "cu_agriculture-b4237b_1x1",
+   "recurso": "customers/1606422184/assets/445812737617"
+  },
+  {
+   "nombre": "cu_andy-kelly-401394-unsplash-667e4d_191x1",
+   "recurso": "customers/1606422184/assets/445884720228"
+  },
+  {
+   "nombre": "cu_andy-kelly-401394-unsplash-667e4d_1x1",
+   "recurso": "customers/1606422184/assets/445884743118"
+  },
+  {
+   "nombre": "cu_cocoa-c418cb_191x1",
+   "recurso": "customers/1606422184/assets/445884725256"
+  },
+  {
+   "nombre": "cu_cocoa-c418cb_1x1",
+   "recurso": "customers/1606422184/assets/445884738975"
+  },
+  {
+   "nombre": "cu_coffee-0a3a62_191x1",
+   "recurso": "customers/1606422184/assets/445884743121"
+  },
+  {
+   "nombre": "cu_coffee-0a3a62_1x1",
+   "recurso": "customers/1606422184/assets/445812714874"
+  },
+  {
+   "nombre": "cu_forest-4-1-269814_191x1",
+   "recurso": "customers/1606422184/assets/445884725259"
+  },
+  {
+   "nombre": "cu_forest-4-1-269814_1x1",
+   "recurso": "customers/1606422184/assets/445709772368"
+  },
+  {
+   "nombre": "cu_good-agriculture-practice-28e94d_191x1",
+   "recurso": "customers/1606422184/assets/445884743124"
+  },
+  {
+   "nombre": "cu_good-agriculture-practice-28e94d_1x1",
+   "recurso": "customers/1606422184/assets/445884738978"
+  },
+  {
+   "nombre": "cu_laboratorio-9-630508_191x1",
+   "recurso": "customers/1606422184/assets/445812734314"
+  },
+  {
+   "nombre": "cu_laboratorio-9-630508_1x1",
+   "recurso": "customers/1606422184/assets/445709712161"
+  },
+  {
+   "nombre": "cu_organic-agriculture-2-e4d584_191x1",
+   "recurso": "customers/1606422184/assets/445884751113"
+  },
+  {
+   "nombre": "cu_organic-agriculture-2-e4d584_1x1",
+   "recurso": "customers/1606422184/assets/445709789219"
+  },
+  {
+   "nombre": "cu_palm-oil-field-ca7c87_191x1",
+   "recurso": "customers/1606422184/assets/445709789225"
+  },
+  {
+   "nombre": "cu_palm-oil-field-ca7c87_1x1",
+   "recurso": "customers/1606422184/assets/445884759705"
+  },
+  {
+   "nombre": "cu_palma-4-da4b7c_191x1",
+   "recurso": "customers/1606422184/assets/445884751119"
+  },
+  {
+   "nombre": "cu_palma-4-da4b7c_1x1",
+   "recurso": "customers/1606422184/assets/445709789234"
+  },
+  {
+   "nombre": "cu_pexels-jill-wellington-1638660-39351-8ca1a8_191x1",
+   "recurso": "customers/1606422184/assets/445812737878"
+  },
+  {
+   "nombre": "cu_pexels-jill-wellington-1638660-39351-8ca1a8_1x1",
+   "recurso": "customers/1606422184/assets/445709789240"
+  },
+  {
+   "nombre": "cu_pexels-kervin-edward-lara-3976320-1-99aac5_191x1",
+   "recurso": "customers/1606422184/assets/445709785595"
+  },
+  {
+   "nombre": "cu_pexels-kervin-edward-lara-3976320-1-99aac5_1x1",
+   "recurso": "customers/1606422184/assets/445812767836"
+  },
+  {
+   "nombre": "cu_pexels-paula-128639-0e35da_191x1",
+   "recurso": "customers/1606422184/assets/445812775525"
+  },
+  {
+   "nombre": "cu_pexels-paula-128639-0e35da_1x1",
+   "recurso": "customers/1606422184/assets/445812767839"
+  },
+  {
+   "nombre": "cu_pexels-pixabay-532192-1f840f_191x1",
+   "recurso": "customers/1606422184/assets/445884758004"
+  },
+  {
+   "nombre": "cu_pexels-pixabay-532192-1f840f_1x1",
+   "recurso": "customers/1606422184/assets/445812775528"
+  },
+  {
+   "nombre": "cu_picture1-fa570d_191x1",
+   "recurso": "customers/1606422184/assets/445812776530"
+  },
+  {
+   "nombre": "cu_picture1-fa570d_1x1",
+   "recurso": "customers/1606422184/assets/445812767842"
+  },
+  {
+   "nombre": "cu_picture5-f8b9d2_191x1",
+   "recurso": "customers/1606422184/assets/445709785598"
+  },
+  {
+   "nombre": "cu_picture5-f8b9d2_1x1",
+   "recurso": "customers/1606422184/assets/445709770262"
+  },
+  {
+   "nombre": "cu_soja-bean-d15edb_191x1",
+   "recurso": "customers/1606422184/assets/445709790263"
+  },
+  {
+   "nombre": "cu_soja-bean-d15edb_1x1",
+   "recurso": "customers/1606422184/assets/445709790266"
+  },
+  {
+   "nombre": "cu_soyabean-seed-ad169c_191x1",
+   "recurso": "customers/1606422184/assets/445812734503"
+  },
+  {
+   "nombre": "cu_soyabean-seed-ad169c_1x1",
+   "recurso": "customers/1606422184/assets/445709712335"
+  },
+  {
+   "nombre": "cu_wood-1ecc32_191x1",
+   "recurso": "customers/1606422184/assets/445884759906"
+  },
+  {
+   "nombre": "cu_wood-1ecc32_1x1",
+   "recurso": "customers/1606422184/assets/445812787141"
+  }
+ ],
+ "vinculos": [
+  {
+   "campana": "CU Argentina - Agro sostentible - Search",
+   "grupo": "FTUSA",
+   "imagen": "imagenes/cu_adobestock-11334480-725236_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/200908413980~445884742050~AD_IMAGE"
+  },
+  {
+   "campana": "CU Argentina - Agro sostentible - Search",
+   "grupo": "FTUSA",
+   "imagen": "imagenes/cu_adobestock-11334480-725236_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/200908413980~445884720147~AD_IMAGE"
+  },
+  {
+   "campana": "CU Argentina - Agroexportación - Search",
+   "grupo": "EUDR compra",
+   "imagen": "imagenes/cu_adobestock-192168592-30fbfb_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/200908412780~445884742062~AD_IMAGE"
+  },
+  {
+   "campana": "CU Argentina - Agroexportación - Search",
+   "grupo": "EUDR compra",
+   "imagen": "imagenes/cu_adobestock-192168592-30fbfb_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/200908412780~445884742059~AD_IMAGE"
+  },
+  {
+   "campana": "CU Argentina - Agroexportación - Search",
+   "grupo": "EUDR proceso",
+   "imagen": "imagenes/cu_adobestock-192168592-30fbfb_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/200908412820~445884742062~AD_IMAGE"
+  },
+  {
+   "campana": "CU Argentina - Agroexportación - Search",
+   "grupo": "EUDR proceso",
+   "imagen": "imagenes/cu_adobestock-192168592-30fbfb_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/200908412820~445884742059~AD_IMAGE"
+  },
+  {
+   "campana": "CU Argentina - Biocombustible - Search",
+   "grupo": "2BS compra",
+   "imagen": "imagenes/cu_adobestock-128206740-05046c_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/200908413500~445884745350~AD_IMAGE"
+  },
+  {
+   "campana": "CU Argentina - Biocombustible - Search",
+   "grupo": "2BS compra",
+   "imagen": "imagenes/cu_adobestock-128206740-05046c_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/200908413500~445884738348~AD_IMAGE"
+  },
+  {
+   "campana": "CU Argentina - Biocombustible - Search",
+   "grupo": "RFS2 compra",
+   "imagen": "imagenes/cu_adobestock-187642375-12c05a_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/200908413340~445812714436~AD_IMAGE"
+  },
+  {
+   "campana": "CU Argentina - Biocombustible - Search",
+   "grupo": "RFS2 compra",
+   "imagen": "imagenes/cu_adobestock-187642375-12c05a_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/200908413340~445884724530~AD_IMAGE"
+  },
+  {
+   "campana": "CU Argentina - Cadena de Custodia - Search",
+   "grupo": "FSC compra",
+   "imagen": "imagenes/cu_adobestock-246586912-4e05d7_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/200908414300~445884738354~AD_IMAGE"
+  },
+  {
+   "campana": "CU Argentina - Cadena de Custodia - Search",
+   "grupo": "FSC compra",
+   "imagen": "imagenes/cu_adobestock-246586912-4e05d7_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/200908414300~445709578496~AD_IMAGE"
+  },
+  {
+   "campana": "CU Argentina - Cadena de Custodia - Search",
+   "grupo": "FSC sector",
+   "imagen": "imagenes/cu_adobestock-246586912-4e05d7_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/200908414460~445884738354~AD_IMAGE"
+  },
+  {
+   "campana": "CU Argentina - Cadena de Custodia - Search",
+   "grupo": "FSC sector",
+   "imagen": "imagenes/cu_adobestock-246586912-4e05d7_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/200908414460~445709578496~AD_IMAGE"
+  },
+  {
+   "campana": "CU Argentina - Agro sostentible - Search",
+   "grupo": "FTUSA",
+   "imagen": "imagenes/cu_adobestock-476934084-d2b1c5_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/200908413980~445709712002~AD_IMAGE"
+  },
+  {
+   "campana": "CU Argentina - Agro sostentible - Search",
+   "grupo": "FTUSA",
+   "imagen": "imagenes/cu_adobestock-476934084-d2b1c5_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/200908413980~445812734119~AD_IMAGE"
+  },
+  {
+   "campana": "CU Argentina - Agro sostentible - Search",
+   "grupo": "RTRS COC",
+   "imagen": "imagenes/cu_agriculture-b4237b_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/200908413580~445812737617~AD_IMAGE"
+  },
+  {
+   "campana": "CU Argentina - Agro sostentible - Search",
+   "grupo": "RTRS COC",
+   "imagen": "imagenes/cu_agriculture-b4237b_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/200908413580~445812767179~AD_IMAGE"
+  },
+  {
+   "campana": "CU Argentina - Agroexportación - Search",
+   "grupo": "EUDR compra",
+   "imagen": "imagenes/cu_adobestock-423332772-8a09d1_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/200908412780~445812767170~AD_IMAGE"
+  },
+  {
+   "campana": "CU Argentina - Agroexportación - Search",
+   "grupo": "EUDR compra",
+   "imagen": "imagenes/cu_adobestock-423332772-8a09d1_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/200908412780~445709748758~AD_IMAGE"
+  },
+  {
+   "campana": "CU Argentina - Agroexportación - Search",
+   "grupo": "EUDR proceso",
+   "imagen": "imagenes/cu_adobestock-423332772-8a09d1_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/200908412820~445812767170~AD_IMAGE"
+  },
+  {
+   "campana": "CU Argentina - Agroexportación - Search",
+   "grupo": "EUDR proceso",
+   "imagen": "imagenes/cu_adobestock-423332772-8a09d1_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/200908412820~445709748758~AD_IMAGE"
+  },
+  {
+   "campana": "CU Argentina - Industria - Search",
+   "grupo": "FSSC compra",
+   "imagen": "imagenes/cu_adobestock-79822092-536245_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/200908414020~445884750756~AD_IMAGE"
+  },
+  {
+   "campana": "CU Argentina - Industria - Search",
+   "grupo": "FSSC compra",
+   "imagen": "imagenes/cu_adobestock-79822092-536245_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/200908414020~445812767176~AD_IMAGE"
+  },
+  {
+   "campana": "CU Argentina - Industria - Search",
+   "grupo": "FSSC proceso",
+   "imagen": "imagenes/cu_adobestock-79822092-536245_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/200908414060~445884750756~AD_IMAGE"
+  },
+  {
+   "campana": "CU Argentina - Industria - Search",
+   "grupo": "FSSC proceso",
+   "imagen": "imagenes/cu_adobestock-79822092-536245_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/200908414060~445812767176~AD_IMAGE"
+  },
+  {
+   "campana": "CU Argentina - Smeta - Search",
+   "grupo": "SMETA proceso",
+   "imagen": "imagenes/cu_adobestock-440299419-feb2c7_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/207284362491~445715520508~AD_IMAGE"
+  },
+  {
+   "campana": "CU Argentina - Smeta - Search",
+   "grupo": "SMETA proceso",
+   "imagen": "imagenes/cu_adobestock-440299419-feb2c7_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/207284362491~445715556637~AD_IMAGE"
+  },
+  {
+   "campana": "CU Argentina - Agro sostentible - Search",
+   "grupo": "Regenagri",
+   "imagen": "imagenes/cu_good-agriculture-practice-28e94d_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/200908413780~445884738978~AD_IMAGE"
+  },
+  {
+   "campana": "CU Argentina - Agro sostentible - Search",
+   "grupo": "Regenagri",
+   "imagen": "imagenes/cu_good-agriculture-practice-28e94d_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/200908413780~445884743124~AD_IMAGE"
+  },
+  {
+   "campana": "CU Argentina - Agroexportación - Search",
+   "grupo": "EUDR compra",
+   "imagen": "imagenes/cu_cocoa-c418cb_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/200908412780~445884738975~AD_IMAGE"
+  },
+  {
+   "campana": "CU Argentina - Agroexportación - Search",
+   "grupo": "EUDR compra",
+   "imagen": "imagenes/cu_cocoa-c418cb_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/200908412780~445884725256~AD_IMAGE"
+  },
+  {
+   "campana": "CU Argentina - Agroexportación - Search",
+   "grupo": "EUDR compra",
+   "imagen": "imagenes/cu_coffee-0a3a62_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/200908412780~445812714874~AD_IMAGE"
+  },
+  {
+   "campana": "CU Argentina - Agroexportación - Search",
+   "grupo": "EUDR compra",
+   "imagen": "imagenes/cu_coffee-0a3a62_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/200908412780~445884743121~AD_IMAGE"
+  },
+  {
+   "campana": "CU Argentina - Agroexportación - Search",
+   "grupo": "EUDR compra",
+   "imagen": "imagenes/cu_andy-kelly-401394-unsplash-667e4d_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/200908412780~445884743118~AD_IMAGE"
+  },
+  {
+   "campana": "CU Argentina - Agroexportación - Search",
+   "grupo": "EUDR compra",
+   "imagen": "imagenes/cu_andy-kelly-401394-unsplash-667e4d_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/200908412780~445884720228~AD_IMAGE"
+  },
+  {
+   "campana": "CU Argentina - Agroexportación - Search",
+   "grupo": "EUDR proceso",
+   "imagen": "imagenes/cu_cocoa-c418cb_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/200908412820~445884738975~AD_IMAGE"
+  },
+  {
+   "campana": "CU Argentina - Agroexportación - Search",
+   "grupo": "EUDR proceso",
+   "imagen": "imagenes/cu_cocoa-c418cb_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/200908412820~445884725256~AD_IMAGE"
+  },
+  {
+   "campana": "CU Argentina - Agroexportación - Search",
+   "grupo": "EUDR proceso",
+   "imagen": "imagenes/cu_coffee-0a3a62_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/200908412820~445812714874~AD_IMAGE"
+  },
+  {
+   "campana": "CU Argentina - Agroexportación - Search",
+   "grupo": "EUDR proceso",
+   "imagen": "imagenes/cu_coffee-0a3a62_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/200908412820~445884743121~AD_IMAGE"
+  },
+  {
+   "campana": "CU Argentina - Agroexportación - Search",
+   "grupo": "EUDR proceso",
+   "imagen": "imagenes/cu_andy-kelly-401394-unsplash-667e4d_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/200908412820~445884743118~AD_IMAGE"
+  },
+  {
+   "campana": "CU Argentina - Agroexportación - Search",
+   "grupo": "EUDR proceso",
+   "imagen": "imagenes/cu_andy-kelly-401394-unsplash-667e4d_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/200908412820~445884720228~AD_IMAGE"
+  },
+  {
+   "campana": "CU Argentina - Cadena de Custodia - Search",
+   "grupo": "FSC compra",
+   "imagen": "imagenes/cu_forest-4-1-269814_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/200908414300~445709772368~AD_IMAGE"
+  },
+  {
+   "campana": "CU Argentina - Cadena de Custodia - Search",
+   "grupo": "FSC compra",
+   "imagen": "imagenes/cu_forest-4-1-269814_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/200908414300~445884725259~AD_IMAGE"
+  },
+  {
+   "campana": "CU Argentina - Cadena de Custodia - Search",
+   "grupo": "FSC sector",
+   "imagen": "imagenes/cu_forest-4-1-269814_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/200908414460~445709772368~AD_IMAGE"
+  },
+  {
+   "campana": "CU Argentina - Cadena de Custodia - Search",
+   "grupo": "FSC sector",
+   "imagen": "imagenes/cu_forest-4-1-269814_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/200908414460~445884725259~AD_IMAGE"
+  },
+  {
+   "campana": "CU Argentina - Agroexportación - Search",
+   "grupo": "GGAP compra",
+   "imagen": "imagenes/cu_pexels-jill-wellington-1638660-39351-8ca1a8_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/200908413020~445709789240~AD_IMAGE"
+  },
+  {
+   "campana": "CU Argentina - Agroexportación - Search",
+   "grupo": "GGAP compra",
+   "imagen": "imagenes/cu_pexels-jill-wellington-1638660-39351-8ca1a8_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/200908413020~445812737878~AD_IMAGE"
+  },
+  {
+   "campana": "CU Argentina - Agroexportación - Search",
+   "grupo": "Organico compra",
+   "imagen": "imagenes/cu_organic-agriculture-2-e4d584_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/200908412860~445709789219~AD_IMAGE"
+  },
+  {
+   "campana": "CU Argentina - Agroexportación - Search",
+   "grupo": "Organico compra",
+   "imagen": "imagenes/cu_organic-agriculture-2-e4d584_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/200908412860~445884751113~AD_IMAGE"
+  },
+  {
+   "campana": "CU Argentina - Cadena de Custodia - Search",
+   "grupo": "RSPO compra",
+   "imagen": "imagenes/cu_palm-oil-field-ca7c87_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/200908414500~445884759705~AD_IMAGE"
+  },
+  {
+   "campana": "CU Argentina - Cadena de Custodia - Search",
+   "grupo": "RSPO compra",
+   "imagen": "imagenes/cu_palm-oil-field-ca7c87_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/200908414500~445709789225~AD_IMAGE"
+  },
+  {
+   "campana": "CU Argentina - Cadena de Custodia - Search",
+   "grupo": "RSPO compra",
+   "imagen": "imagenes/cu_palma-4-da4b7c_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/200908414500~445709789234~AD_IMAGE"
+  },
+  {
+   "campana": "CU Argentina - Cadena de Custodia - Search",
+   "grupo": "RSPO compra",
+   "imagen": "imagenes/cu_palma-4-da4b7c_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/200908414500~445884751119~AD_IMAGE"
+  },
+  {
+   "campana": "CU Argentina - Industria - Search",
+   "grupo": "FSSC compra",
+   "imagen": "imagenes/cu_laboratorio-9-630508_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/200908414020~445709712161~AD_IMAGE"
+  },
+  {
+   "campana": "CU Argentina - Industria - Search",
+   "grupo": "FSSC compra",
+   "imagen": "imagenes/cu_laboratorio-9-630508_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/200908414020~445812734314~AD_IMAGE"
+  },
+  {
+   "campana": "CU Argentina - Industria - Search",
+   "grupo": "FSSC proceso",
+   "imagen": "imagenes/cu_laboratorio-9-630508_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/200908414060~445709712161~AD_IMAGE"
+  },
+  {
+   "campana": "CU Argentina - Industria - Search",
+   "grupo": "FSSC proceso",
+   "imagen": "imagenes/cu_laboratorio-9-630508_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/200908414060~445812734314~AD_IMAGE"
+  },
+  {
+   "campana": "CU Argentina - Biocombustible - Search",
+   "grupo": "2BS compra",
+   "imagen": "imagenes/cu_pexels-paula-128639-0e35da_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/200908413500~445812767839~AD_IMAGE"
+  },
+  {
+   "campana": "CU Argentina - Biocombustible - Search",
+   "grupo": "2BS compra",
+   "imagen": "imagenes/cu_pexels-paula-128639-0e35da_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/200908413500~445812775525~AD_IMAGE"
+  },
+  {
+   "campana": "CU Argentina - Biocombustible - Search",
+   "grupo": "ISCC CORSIA compra",
+   "imagen": "imagenes/cu_picture5-f8b9d2_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/200908413300~445709770262~AD_IMAGE"
+  },
+  {
+   "campana": "CU Argentina - Biocombustible - Search",
+   "grupo": "ISCC CORSIA compra",
+   "imagen": "imagenes/cu_picture5-f8b9d2_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/200908413300~445709785598~AD_IMAGE"
+  },
+  {
+   "campana": "CU Argentina - Biocombustible - Search",
+   "grupo": "ISCC EU compra",
+   "imagen": "imagenes/cu_picture1-fa570d_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/200908413060~445812767842~AD_IMAGE"
+  },
+  {
+   "campana": "CU Argentina - Biocombustible - Search",
+   "grupo": "ISCC EU compra",
+   "imagen": "imagenes/cu_picture1-fa570d_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/200908413060~445812776530~AD_IMAGE"
+  },
+  {
+   "campana": "CU Argentina - Biocombustible - Search",
+   "grupo": "ISCC sector",
+   "imagen": "imagenes/cu_picture1-fa570d_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/200908413100~445812767842~AD_IMAGE"
+  },
+  {
+   "campana": "CU Argentina - Biocombustible - Search",
+   "grupo": "ISCC sector",
+   "imagen": "imagenes/cu_picture1-fa570d_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/200908413100~445812776530~AD_IMAGE"
+  },
+  {
+   "campana": "CU Argentina - GHG - Search",
+   "grupo": "GHG verificación",
+   "imagen": "imagenes/cu_pexels-kervin-edward-lara-3976320-1-99aac5_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/200908414540~445812767836~AD_IMAGE"
+  },
+  {
+   "campana": "CU Argentina - GHG - Search",
+   "grupo": "GHG verificación",
+   "imagen": "imagenes/cu_pexels-kervin-edward-lara-3976320-1-99aac5_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/200908414540~445709785595~AD_IMAGE"
+  },
+  {
+   "campana": "CU Argentina - GHG - Search",
+   "grupo": "GHG verificación",
+   "imagen": "imagenes/cu_pexels-pixabay-532192-1f840f_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/200908414540~445812775528~AD_IMAGE"
+  },
+  {
+   "campana": "CU Argentina - GHG - Search",
+   "grupo": "GHG verificación",
+   "imagen": "imagenes/cu_pexels-pixabay-532192-1f840f_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/200908414540~445884758004~AD_IMAGE"
+  },
+  {
+   "campana": "CU Argentina - Agro sostentible - Search",
+   "grupo": "RTRS producción",
+   "imagen": "imagenes/cu_soyabean-seed-ad169c_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/200908413540~445709712335~AD_IMAGE"
+  },
+  {
+   "campana": "CU Argentina - Agro sostentible - Search",
+   "grupo": "RTRS producción",
+   "imagen": "imagenes/cu_soyabean-seed-ad169c_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/200908413540~445812734503~AD_IMAGE"
+  },
+  {
+   "campana": "CU Argentina - Agro sostentible - Search",
+   "grupo": "RTRS producción",
+   "imagen": "imagenes/cu_soja-bean-d15edb_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/200908413540~445709790266~AD_IMAGE"
+  },
+  {
+   "campana": "CU Argentina - Agro sostentible - Search",
+   "grupo": "RTRS producción",
+   "imagen": "imagenes/cu_soja-bean-d15edb_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/200908413540~445709790263~AD_IMAGE"
+  },
+  {
+   "campana": "CU Argentina - Agroexportación - Search",
+   "grupo": "EUDR compra",
+   "imagen": "imagenes/cu_soja-bean-d15edb_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/200908412780~445709790266~AD_IMAGE"
+  },
+  {
+   "campana": "CU Argentina - Agroexportación - Search",
+   "grupo": "EUDR compra",
+   "imagen": "imagenes/cu_soja-bean-d15edb_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/200908412780~445709790263~AD_IMAGE"
+  },
+  {
+   "campana": "CU Argentina - Agroexportación - Search",
+   "grupo": "EUDR compra",
+   "imagen": "imagenes/cu_wood-1ecc32_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/200908412780~445812787141~AD_IMAGE"
+  },
+  {
+   "campana": "CU Argentina - Agroexportación - Search",
+   "grupo": "EUDR compra",
+   "imagen": "imagenes/cu_wood-1ecc32_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/200908412780~445884759906~AD_IMAGE"
+  },
+  {
+   "campana": "CU Argentina - Agroexportación - Search",
+   "grupo": "EUDR proceso",
+   "imagen": "imagenes/cu_soja-bean-d15edb_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/200908412820~445709790266~AD_IMAGE"
+  },
+  {
+   "campana": "CU Argentina - Agroexportación - Search",
+   "grupo": "EUDR proceso",
+   "imagen": "imagenes/cu_soja-bean-d15edb_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/200908412820~445709790263~AD_IMAGE"
+  },
+  {
+   "campana": "CU Argentina - Agroexportación - Search",
+   "grupo": "EUDR proceso",
+   "imagen": "imagenes/cu_wood-1ecc32_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/200908412820~445812787141~AD_IMAGE"
+  },
+  {
+   "campana": "CU Argentina - Agroexportación - Search",
+   "grupo": "EUDR proceso",
+   "imagen": "imagenes/cu_wood-1ecc32_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/200908412820~445884759906~AD_IMAGE"
+  }
+ ]
+}

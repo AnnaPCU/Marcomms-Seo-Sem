@@ -10,6 +10,8 @@ con su CSV.
         simula: valida contra Google sin escribir nada
   python scripts/ads_imagenes_subir.py <csv> --grupo "CU Argentina - Smeta - Search|SMETA compra" --aplicar
         sube de verdad, solo ese grupo
+  python scripts/ads_imagenes_subir.py <csv> --prefijo "CU Argentina - " --aplicar
+        sube de verdad las campañas cuyo nombre empieza así
 
 ESCRIBE EN LA CUENTA EN VIVO cuando lleva --aplicar: hace falta un «sí» explícito de quien administra la cuenta para
 cada tanda. Sin --aplicar no cambia nada. Es idempotente: no repite imágenes ni vínculos que ya existen. Cada corrida
@@ -64,6 +66,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("csv", nargs="?")
     ap.add_argument("--grupo", action="append", help='limitar a "Campaña|Grupo" (se puede repetir)')
+    ap.add_argument("--prefijo", help='limitar a las campañas cuyo nombre empieza así, p. ej. "CU Argentina - "')
     ap.add_argument("--aplicar", action="store_true", help="escribir en la cuenta; sin esto solo valida")
     ap.add_argument("--deshacer", help="registro de una subida anterior: quita los vínculos que creó")
     a = ap.parse_args()
@@ -80,6 +83,8 @@ def main():
         faltan = pedidos - {(f["Campaign"], f["Ad group"]) for f in filas}
         if faltan:
             sys.exit(f"No están en el CSV: {sorted(faltan)}")
+    if a.prefijo:
+        filas = [f for f in filas if f["Campaign"].startswith(a.prefijo)]
     if not filas:
         sys.exit("No hay filas para subir.")
 

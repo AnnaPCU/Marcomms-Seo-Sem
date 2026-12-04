@@ -15,8 +15,10 @@ la extracción masiva desde la landing de cada anuncio.
   absoluta. No se encontró la causa. No insistir por ese camino sin un dato nuevo.
 - Se sube por la API con `scripts/ads_imagenes_subir.py` (mismo CSV). Sin `--aplicar` solo valida; con `--aplicar`
   escribe en la cuenta en vivo y deja un registro `subida_*.json` para deshacer con `--deshacer`. Cada tanda necesita un
-  «sí» explícito de Anna. Prueba hecha el 4 dic 2026 con su OK: 2 imágenes en «SMETA compra» (CU Argentina - Smeta),
-  en revisión de Google. El resto (302 vínculos de CU y 186 de PS) quedó sin subir, a la espera de su decisión.
+  «sí» explícito de Anna. Subido el 4 dic 2026 con su OK: primero 2 imágenes de prueba en «SMETA compra» y después
+  todas las campañas «CU Argentina - » (84 vínculos en 21 grupos, 56 imágenes), todas en revisión de Google. Sin subir,
+  a la espera de su decisión: «PCU - Argentina» ISO 27001 (8 vínculos), CU España, Portugal, Canadá y Estados Unidos
+  (212) y Peterson Solutions (186).
 - Antes de esa prueba la cuenta no tenía ninguna imagen vinculada a campañas ni grupos.
 - Hallazgos de paso: el anuncio 824719684493 (CU Argentina - Biocombustible, grupo «ISCC plus compra») apunta a una
   página que da 404. El de Regenagri (CU Argentina, 824719684514) y los 8 de PCU España ISO 27001 redirigen (301) a la
