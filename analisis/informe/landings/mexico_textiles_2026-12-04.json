@@ -1,0 +1,521 @@
+{
+  "marca": "cu",
+  "slug": "mx-textil-20261204",
+  "nombre": "Certificaciones para la cadena de suministro textil",
+  "url": "Borrador sin publicar en mexico.controlunion.com (página «HIGG 2027»)",
+  "kpis": [
+    {
+      "valor": "41.904",
+      "etiqueta": "Impresiones del tema textil",
+      "nota": "ago 2025–nov 2026 · sitio de México"
+    },
+    {
+      "valor": "2,4%",
+      "etiqueta": "Parte que es Higg",
+      "nota": "1.016 impresiones · 0 clics"
+    },
+    {
+      "valor": "0 de 3",
+      "etiqueta": "Programas más buscados en el borrador",
+      "nota": "GRS, RCS y SMETA no figuran; GOTS, solo en una fecha"
+    },
+    {
+      "valor": "43",
+      "etiqueta": "Contactos GA4 de páginas textiles",
+      "nota": "dic 2025–nov 2026 · 34 de SMETA y GRS"
+    }
+  ],
+  "diag_sub": "El borrador gira en torno a Higg, pero lo que se busca en México es GRS, SMETA y GOTS",
+  "grafico_mes": {
+    "titulo": "Impresiones orgánicas por mes",
+    "cap": "Search Console. Páginas de programas textiles del sitio de México. Entre diciembre de 2025 y febrero de 2026 la propiedad no tiene datos.",
+    "meses": [
+      "mar",
+      "abr",
+      "may",
+      "jun",
+      "jul",
+      "ago",
+      "sep",
+      "oct",
+      "nov"
+    ],
+    "ultimo_parcial": false,
+    "series": [
+      {
+        "nombre": "GRS, RCS, OCS, GOTS y SMETA",
+        "valores": [
+          5733,
+          6551,
+          5818,
+          4916,
+          5618,
+          5116,
+          5524,
+          3306,
+          4037
+        ]
+      },
+      {
+        "nombre": "Páginas Higg",
+        "valores": [
+          77,
+          39,
+          147,
+          308,
+          121,
+          208,
+          89,
+          315,
+          651
+        ]
+      }
+    ]
+  },
+  "ranking": {
+    "titulo": "Qué se busca del tema en el sitio",
+    "cap": "Búsquedas visibles agrupadas por programa, sin repetir consultas (agosto 2025 a noviembre 2026). Casi todas las de Higg están en inglés.",
+    "unidad": "impresiones orgánicas · Search Console",
+    "filas": [
+      {
+        "etiqueta": "GRS y RCS",
+        "nota": "75 clics · posición 7,7",
+        "valor": 27278,
+        "destacar": true
+      },
+      {
+        "etiqueta": "SMETA",
+        "nota": "26 clics · posición 9,7",
+        "valor": 11299,
+        "destacar": true
+      },
+      {
+        "etiqueta": "GOTS",
+        "nota": "3 clics · posición 13,0",
+        "valor": 2054
+      },
+      {
+        "etiqueta": "Higg",
+        "nota": "0 clics · posición 18,9",
+        "valor": 1016
+      },
+      {
+        "etiqueta": "«Textil» sin programa",
+        "nota": "0 clics · posición 21,5",
+        "valor": 257
+      }
+    ]
+  },
+  "pasos": [
+    {
+      "titulo": "Publicar en la URL de Textiles y corregir la maqueta",
+      "donde": "WordPress › borrador «HIGG 2027»",
+      "tipo": "Técnico",
+      "nota": "Si la página se publica en una URL nueva, compite con /industry/textiles/ por las mismas búsquedas. Reemplazar el contenido de esa URL conserva lo que ya posiciona.",
+      "cambios": [
+        {
+          "campo": "URL",
+          "accion": "Publicar el contenido nuevo en",
+          "cargar": "/industry/textiles/"
+        },
+        {
+          "campo": "Miga de pan",
+          "hoy": "HIGG 2027",
+          "cargar": "Textiles"
+        },
+        {
+          "campo": "Bloque «Del hilo a la prenda…»",
+          "accion": "Quitar la copia duplicada",
+          "cargar": "Dejar una sola vez el bloque con las dos columnas «Soy fábrica o proveedor» y «Soy marca o retailer»."
+        },
+        {
+          "campo": "Elementos sueltos",
+          "accion": "Quitar",
+          "cargar": "Las dos imágenes recortadas y el formulario con reCAPTCHA y botón «Enviar» que aparecen fuera de lugar entre la cabecera y el primer bloque."
+        },
+        {
+          "campo": "Botones de las tarjetas de otros programas",
+          "hoy": "More info",
+          "cargar": "Más información"
+        }
+      ],
+      "por_que": [
+        "/industry/textiles/ ya tiene 2.333 impresiones en posición 7,4, 48 sesiones orgánicas y 6 clics a email en el último año.",
+        "En la captura, el bloque «Del hilo a la prenda» aparece dos veces, la primera con la columna de marcas vacía, y entre las dos hay un formulario suelto. Eso confunde tanto a quien lee como a Google."
+      ]
+    },
+    {
+      "titulo": "Title y meta description",
+      "donde": "WordPress › SEO de la página",
+      "tipo": "SEO",
+      "cambios": [
+        {
+          "campo": "Title",
+          "cargar": "Certificación textil: GRS, GOTS y SMETA | Control Union",
+          "max": 60
+        },
+        {
+          "campo": "Meta description",
+          "cargar": "Control Union certifica y audita fábricas y marcas textiles en México y Centroamérica: GRS, RCS, OCS, GOTS, SMETA y verificación Higg FEM y FSLM.",
+          "max": 155
+        }
+      ],
+      "por_que": [
+        "El title de la página publicada es «Industria Textil - Certificaciones - Control Union México» y no nombra ningún programa.",
+        "GRS y SMETA suman 38.577 impresiones: son los nombres que la gente escribe."
+      ]
+    },
+    {
+      "titulo": "H1 y párrafo de entrada que dice qué se ofrece",
+      "donde": "Cabecera y primer bloque",
+      "tipo": "AEO",
+      "cambios": [
+        {
+          "campo": "H1",
+          "hoy": "Certificaciones para la cadena de suministro textil",
+          "cargar": "Certificaciones y auditorías para la cadena de suministro textil"
+        },
+        {
+          "campo": "Párrafo de entrada (nuevo, debajo del H1)",
+          "cargar": "Control Union certifica, audita y verifica a fábricas, proveedores y marcas de la cadena textil en México y Centroamérica. Emitimos certificados de contenido reciclado y orgánico (GRS, RCS, OCS y GOTS), realizamos auditorías sociales SMETA y verificamos los módulos Higg FEM y Higg FSLM."
+        },
+        {
+          "campo": "H2",
+          "hoy": "Del hilo a la prenda, con auditores en México y Centroamérica.",
+          "cargar": "Del hilo a la prenda, con auditores en México y Centroamérica"
+        }
+      ],
+      "por_que": [
+        "Hoy la cabecera no tiene texto: después del H1 viene un lema sin verbo. Nadie sabe qué hace Control Union hasta la mitad de la página.",
+        "Los motores de respuesta toman la primera frase que define el servicio. Esta dice quién, qué, con qué programas y dónde."
+      ]
+    },
+    {
+      "titulo": "Las dos columnas: fábrica y marca",
+      "donde": "Bloque «Del hilo a la prenda»",
+      "tipo": "SEO",
+      "nota": "El borrador incluye «ZDHC InCheck». El sitio de México no tiene página de ZDHC: confirmar con la unidad que se ofrece antes de mantenerlo.",
+      "cambios": [
+        {
+          "campo": "Soy fábrica o proveedor · ítem 1",
+          "hoy": "Producto y trazabilidad: Ecosistema Higg",
+          "cargar": "Contenido reciclado: certificación GRS y RCS"
+        },
+        {
+          "campo": "Soy fábrica o proveedor · ítem 2",
+          "hoy": "Social y laboral: ZDHC InCheck",
+          "cargar": "Contenido orgánico: certificación GOTS y OCS"
+        },
+        {
+          "campo": "Soy fábrica o proveedor · ítem 3",
+          "hoy": "Ambiental y clima: Academy",
+          "cargar": "Condiciones laborales: auditoría SMETA y verificación Higg FSLM"
+        },
+        {
+          "campo": "Soy fábrica o proveedor · ítem 4",
+          "cargar": "Desempeño ambiental: verificación Higg FEM"
+        },
+        {
+          "campo": "Soy marca o retailer · ítem 1",
+          "hoy": "Claims, auditorías a proveedores y Higg verificado",
+          "cargar": "Certificados de transacción que respaldan cada claim de la etiqueta"
+        },
+        {
+          "campo": "Soy marca o retailer · ítem 2",
+          "hoy": "Programas a la medida o capacitación",
+          "cargar": "Auditorías a sus proveedores en México y Centroamérica"
+        },
+        {
+          "campo": "Soy marca o retailer · ítem 3",
+          "cargar": "Verificación de los datos Higg de su cadena"
+        },
+        {
+          "campo": "Soy marca o retailer · ítem 4",
+          "cargar": "Capacitación para su equipo y sus proveedores en Control Union Academy"
+        }
+      ],
+      "por_que": [
+        "Hoy los ítems mezclan categorías con herramientas («Ambiental y clima: Academy»): Academy es capacitación, no un programa ambiental.",
+        "Cada ítem nuevo nombra el programa que la fábrica o la marca ya conoce."
+      ]
+    },
+    {
+      "titulo": "Tres tarjetas que nombran los programas",
+      "donde": "Sección «¿Qué necesito para venderle a las marcas?»",
+      "tipo": "SEO",
+      "cambios": [
+        {
+          "campo": "Bajada",
+          "hoy": "Un solo organismo para todas las certificaciones que le piden.",
+          "cargar": "Un solo organismo certificador para los programas que le piden sus clientes."
+        },
+        {
+          "campo": "Producto y trazabilidad",
+          "cargar": "GRS, RCS, OCS y GOTS: certifican el contenido reciclado u orgánico y su cadena de custodia hasta la prenda."
+        },
+        {
+          "campo": "Social y laboral",
+          "cargar": "SMETA y Higg FSLM: auditan condiciones de trabajo, salud y seguridad, y ética comercial."
+        },
+        {
+          "campo": "Ambiental y clima",
+          "cargar": "Higg FEM: verifica el desempeño ambiental de la planta en energía, agua, emisiones, residuos y químicos."
+        },
+        {
+          "campo": "Enlaces",
+          "accion": "Enlazar cada sigla a su página",
+          "cargar": "GRS → /programa-de-certificacion/grs-global-recycled-standard/ · RCS → /programa-de-certificacion/rcs-100-recycled-claim-standard/ · OCS → /programa-de-certificacion/ocs-blended-organic-content-standard/ · GOTS → /programa-de-certificacion/gots-global-organic-textile-standard/ · SMETA → /programa-de-certificacion/smeta/ · Higg FEM y FSLM → sus páginas de programa"
+        }
+      ],
+      "por_que": [
+        "Las tres tarjetas solo tienen el título y «Solicitar cotización»: no dicen qué se certifica.",
+        "Las páginas de SMETA y GRS generaron 34 de los 43 contactos textiles del año. Enlazarlas reparte autoridad hacia lo que ya convierte."
+      ]
+    },
+    {
+      "titulo": "Cambiar el vocabulario de consultoría",
+      "donde": "Secciones «¿Cómo podemos ayudar?» y «¿Cómo aseguro que mis proveedores cumplen?»",
+      "tipo": "SEO",
+      "nota": "Regla de marca: Control Union certifica, audita, inspecciona y verifica. «Estrategia», «ruta de certificación» y «decidir» sugieren consultoría al mismo cliente que se audita.",
+      "cambios": [
+        {
+          "campo": "H2",
+          "hoy": "¿Cómo podemos ayudar?",
+          "cargar": "Qué certificamos, auditamos y verificamos"
+        },
+        {
+          "campo": "Tarjeta 1",
+          "hoy": "Estrategia · Ruta de certificación",
+          "cargar": "Contenido reciclado · GRS y RCS"
+        },
+        {
+          "campo": "Tarjeta 2",
+          "hoy": "Trazabilidad · Productos y claims",
+          "cargar": "Contenido orgánico · GOTS y OCS"
+        },
+        {
+          "campo": "Tarjeta 3",
+          "hoy": "Personas · Condiciones laborales",
+          "cargar": "Condiciones laborales · SMETA y Higg FSLM"
+        },
+        {
+          "campo": "Tarjeta 4",
+          "hoy": "Ambiental · Planta y clima",
+          "cargar": "Desempeño ambiental · Higg FEM"
+        },
+        {
+          "campo": "Tarjeta 5",
+          "hoy": "Químicos · ZDHC y MRSL",
+          "cargar": "Datos de planta · Higg FDM"
+        },
+        {
+          "campo": "Tarjeta 6",
+          "hoy": "Datos · Decidir y reportar",
+          "cargar": "Capacitación · Control Union Academy"
+        },
+        {
+          "campo": "Acordeón de marcas",
+          "hoy": "Conocer a sus proveedores",
+          "cargar": "Auditar a sus proveedores"
+        }
+      ],
+      "por_que": [
+        "Seis tarjetas de dos palabras («Datos · Decidir y reportar») no explican un servicio: es la razón principal de que la página no se entienda.",
+        "Si ZDHC se confirma, puede volver como séptima tarjeta («Gestión de químicos · ZDHC»)."
+      ]
+    },
+    {
+      "titulo": "Higg Index: qué es cada módulo",
+      "donde": "Sección «HIGG Index» › texto de cada acordeón",
+      "tipo": "AEO",
+      "nota": "Confirmar con la unidad qué módulos verifica Control Union en México antes de publicar (la página dice «verificador aprobado por Cascale»).",
+      "cambios": [
+        {
+          "campo": "Bajada",
+          "hoy": "Herramientas de Cascale para medir el desempeño ambiental y social, en la plataforma Worldly.",
+          "cargar": "El Higg Index es el conjunto de herramientas de Cascale con las que fábricas y marcas miden su desempeño ambiental y social en la plataforma Worldly. Control Union verifica los resultados como organismo aprobado por Cascale."
+        },
+        {
+          "campo": "Higg FEM",
+          "hoy": "Ambiental anual.",
+          "cargar": "Facility Environmental Module: autoevaluación ambiental anual de la planta (energía, emisiones, agua, residuos y químicos). Control Union verifica en sitio los datos declarados."
+        },
+        {
+          "campo": "Higg FSLM",
+          "hoy": "Social y laboral.",
+          "cargar": "Facility Social & Labor Module: autoevaluación anual de condiciones de trabajo, salarios, jornada, salud y seguridad. Control Union verifica en sitio los datos declarados."
+        },
+        {
+          "campo": "Higg FDM",
+          "hoy": "Datos mensuales.",
+          "cargar": "Facility Data Manager: registro mensual de los datos ambientales de la planta en Worldly, que alimenta el Higg FEM."
+        },
+        {
+          "campo": "Higg FEP",
+          "hoy": "Prácticas básicas.",
+          "cargar": "Foundational Environmental Performance: evaluación ambiental de prácticas básicas, pensada para plantas que inician con Higg."
+        }
+      ],
+      "por_que": [
+        "«Ambiental anual» o «Datos mensuales» no dicen qué es cada módulo ni qué hace Control Union.",
+        "Las búsquedas de Higg en el sitio son preguntas («higg fem verification», «higg fslm vs smeta», «higg fem audit checklist»): esperan una definición."
+      ]
+    },
+    {
+      "titulo": "Cifras oficiales, línea de tiempo y otros programas",
+      "donde": "Secciones «¿Por qué Control Union?», «Lo que cambia en 2027» y «Otros programas que ofrecemos»",
+      "tipo": "SEO",
+      "cambios": [
+        {
+          "campo": "Cifra 1",
+          "hoy": "108+ Programas de certificación",
+          "cargar": "200+ programas de certificación"
+        },
+        {
+          "campo": "Cifra 2",
+          "hoy": "66+ Oficinas",
+          "cargar": "274+ oficinas y laboratorios"
+        },
+        {
+          "campo": "Cifras nuevas",
+          "cargar": "100+ años · 80+ países"
+        },
+        {
+          "campo": "Texto",
+          "hoy": "Verificador aprobado · entrenador aprobado por Cascale · cotización integral",
+          "cargar": "Verificador y capacitador aprobado por Cascale, con auditores en México y Centroamérica y una sola cotización para varios programas."
+        },
+        {
+          "campo": "Línea de tiempo · hito sin fecha",
+          "hoy": "? · Materials Matter · Higg FEM 2026",
+          "accion": "Quitar hasta tener la fecha confirmada",
+          "cargar": "(sin hito)"
+        },
+        {
+          "campo": "Otros programas",
+          "hoy": "FSC® · ISO 27001 · ASC",
+          "cargar": "GRS · GOTS · SMETA"
+        }
+      ],
+      "por_que": [
+        "Las cifras oficiales del grupo son 100+ años, 80+ países, 274+ oficinas y laboratorios y 200+ programas. 108 y 66 no coinciden con ninguna.",
+        "Un signo de pregunta como fecha transmite que no se sabe. FSC, ISO 27001 y ASC no tienen relación con el textil."
+      ]
+    },
+    {
+      "titulo": "Proceso como lista numerada",
+      "donde": "Nueva sección antes del bloque «¿Por qué Control Union?»",
+      "tipo": "AEO",
+      "cambios": [
+        {
+          "campo": "H2",
+          "cargar": "Cómo obtener la certificación"
+        },
+        {
+          "campo": "Lista numerada",
+          "cargar": "1. Completar la solicitud con los programas, los productos y los sitios a certificar.\n2. Recibir la propuesta económica.\n3. Confirmar la propuesta y coordinar la fecha de auditoría.\n4. Recibir el informe de auditoría y, si se cumplen los requisitos, el certificado."
+        },
+        {
+          "campo": "Botón",
+          "accion": "Botón → formulario de contacto",
+          "cargar": "Solicitar cotización"
+        }
+      ],
+      "por_que": [
+        "La página publicada ya tiene estos cuatro pasos y el borrador no los incluye.",
+        "Una lista ordenada es el formato que citan los motores de respuesta cuando alguien pregunta cómo certificarse."
+      ]
+    },
+    {
+      "titulo": "Sección de preguntas frecuentes",
+      "donde": "Antes del pie",
+      "tipo": "AEO",
+      "cambios": [
+        {
+          "campo": "H2",
+          "cargar": "Preguntas frecuentes sobre certificación textil"
+        },
+        {
+          "campo": "Pregunta 1",
+          "cargar": "¿Qué certificación necesita una fábrica textil para venderle a marcas internacionales?"
+        },
+        {
+          "campo": "Respuesta 1 · 40 palabras",
+          "cargar": "Depende de lo que la marca declara en la etiqueta. Para contenido reciclado se pide GRS o RCS; para algodón orgánico, GOTS u OCS; para condiciones laborales, una auditoría SMETA o la verificación Higg FSLM; para desempeño ambiental, Higg FEM."
+        },
+        {
+          "campo": "Pregunta 2",
+          "cargar": "¿Qué es la certificación GRS?"
+        },
+        {
+          "campo": "Respuesta 2 · 38 palabras",
+          "cargar": "GRS (Global Recycled Standard) es una norma de Textile Exchange que certifica el contenido reciclado de un producto y su cadena de custodia. Además exige requisitos sociales, ambientales y de uso de químicos en cada etapa de producción."
+        },
+        {
+          "campo": "Pregunta 3",
+          "cargar": "¿Qué diferencia hay entre GRS y RCS?"
+        },
+        {
+          "campo": "Respuesta 3 · 37 palabras",
+          "cargar": "Las dos certifican contenido reciclado con trazabilidad hasta el producto final. RCS verifica solo el contenido reciclado y su cadena de custodia; GRS agrega requisitos sociales, ambientales y de químicos para cada sitio que procesa el material."
+        },
+        {
+          "campo": "Pregunta 4",
+          "cargar": "¿Qué es la verificación Higg FEM?"
+        },
+        {
+          "campo": "Respuesta 4 · 37 palabras",
+          "cargar": "Higg FEM es la autoevaluación ambiental anual de una planta en la plataforma Worldly: energía, emisiones, agua, residuos y químicos. Un verificador aprobado por Cascale revisa en sitio que los datos declarados correspondan a la operación real."
+        }
+      ],
+      "por_que": [
+        "Cada respuesta tiene entre 30 y 40 palabras y responde en la primera frase.",
+        "Salen de búsquedas reales del sitio: «grs que es» (3.179 impresiones, posición 3,9), «que es grs» (1.433), «que significa grs» (700), «higg fem verification»."
+      ]
+    },
+    {
+      "titulo": "Datos estructurados: servicio y preguntas frecuentes",
+      "donde": "Bloque HTML personalizado o campo de schema",
+      "tipo": "Técnico",
+      "nota": "Pegar cada bloque dentro de <script type=\"application/ld+json\">…</script>. Las preguntas tienen que coincidir con el texto visible. El resultado enriquecido de preguntas frecuentes solo se muestra en sitios de gobierno y de salud; el marcado sirve igual para que buscadores y asistentes entiendan la página.",
+      "cambios": [
+        {
+          "campo": "JSON-LD · Service",
+          "cargar": "{\"@context\":\"https://schema.org\",\"@type\":\"Service\",\"name\":\"Certificaciones y auditorías para la cadena de suministro textil\",\"serviceType\":\"Certificación, auditoría y verificación textil\",\"url\":\"https://mexico.controlunion.com/industry/textiles/\",\"description\":\"Certificación GRS, RCS, OCS y GOTS, auditorías SMETA y verificación Higg FEM y FSLM para fábricas, proveedores y marcas textiles en México y Centroamérica.\",\"provider\":{\"@type\":\"Organization\",\"name\":\"Control Union México\",\"url\":\"https://mexico.controlunion.com/\"},\"areaServed\":[{\"@type\":\"Country\",\"name\":\"México\"},{\"@type\":\"Place\",\"name\":\"Centroamérica\"}]}"
+        },
+        {
+          "campo": "JSON-LD · FAQPage",
+          "cargar": "{\"@context\":\"https://schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"¿Qué certificación necesita una fábrica textil para venderle a marcas internacionales?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Depende de lo que la marca declara en la etiqueta. Para contenido reciclado se pide GRS o RCS; para algodón orgánico, GOTS u OCS; para condiciones laborales, una auditoría SMETA o la verificación Higg FSLM; para desempeño ambiental, Higg FEM.\"}},{\"@type\":\"Question\",\"name\":\"¿Qué es la certificación GRS?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"GRS (Global Recycled Standard) es una norma de Textile Exchange que certifica el contenido reciclado de un producto y su cadena de custodia. Además exige requisitos sociales, ambientales y de uso de químicos en cada etapa de producción.\"}},{\"@type\":\"Question\",\"name\":\"¿Qué diferencia hay entre GRS y RCS?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Las dos certifican contenido reciclado con trazabilidad hasta el producto final. RCS verifica solo el contenido reciclado y su cadena de custodia; GRS agrega requisitos sociales, ambientales y de químicos para cada sitio que procesa el material.\"}},{\"@type\":\"Question\",\"name\":\"¿Qué es la verificación Higg FEM?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Higg FEM es la autoevaluación ambiental anual de una planta en la plataforma Worldly: energía, emisiones, agua, residuos y químicos. Un verificador aprobado por Cascale revisa en sitio que los datos declarados correspondan a la operación real.\"}}]}"
+        }
+      ],
+      "por_que": [
+        "Los dos bloques se validaron como JSON. Si la página se publica en otra URL, cambiar el campo «url» del Service."
+      ]
+    }
+  ],
+  "medir_sub": "Contando desde el día en que se publique",
+  "medir": [
+    {
+      "cuando": "A las 4 semanas · Search Console",
+      "items": [
+        "Impresiones de /industry/textiles/: base 93 en noviembre (posición 4,8).",
+        "Búsquedas de la página que nombran un programa (GRS, GOTS, SMETA, Higg): hoy casi ninguna; la principal es «certificaciones textiles» (143 impresiones en el período).",
+        "Posición media como banda, no como cifra exacta."
+      ]
+    },
+    {
+      "cuando": "A las 4 semanas · GA4",
+      "items": [
+        "Contactos desde la página (formulario y clic a email): base 6 en el último año.",
+        "Clics desde la página hacia GRS, GOTS, SMETA y Higg: base 0, porque hoy no los enlaza."
+      ]
+    },
+    {
+      "cuando": "Al publicar",
+      "items": [
+        "Prueba de resultados enriquecidos de Google: Service y FAQPage sin errores.",
+        "Revisar la página en el celular: sin bloques duplicados ni el formulario suelto."
+      ]
+    }
+  ]
+}
