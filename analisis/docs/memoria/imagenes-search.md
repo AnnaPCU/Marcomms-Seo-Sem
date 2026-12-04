@@ -15,4 +15,8 @@ la extracción masiva desde la landing de cada anuncio.
 - Al 4 dic 2026 la cuenta no tenía ninguna imagen vinculada a campañas ni grupos. Si se suben, la subida la hace una
   persona desde Editor: el script solo lee.
 - Hallazgos de paso: el anuncio 824719684493 (CU Argentina - Biocombustible, grupo «ISCC plus compra») apunta a una
-  página que da 404; el de Regenagri (CU Argentina) y los 8 de PCU España ISO 27001 redirigen a la versión en inglés.
+  página que da 404. El de Regenagri (CU Argentina, 824719684514) y los 8 de PCU España ISO 27001 redirigen (301) a la
+  versión en inglés; las versiones en español existen: `/programa-de-certificacion/regenagri/` en argentina y
+  `/programa-de-certificacion/iso-27001/` en espana. La de ISO 27001 en español tiene 6 fotos más que la inglesa: si
+  se corrige la URL final, conviene volver a correr el script.
+- Prueba de importación: `cu/imagenes_editor_cu_prueba.csv` (un solo grupo, «SMETA compra» de CU Argentina - Smeta).
