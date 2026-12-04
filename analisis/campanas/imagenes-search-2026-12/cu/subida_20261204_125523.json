@@ -1,0 +1,29 @@
+{
+ "cuenta": "1606422184",
+ "csv": "campanas/imagenes-search-2026-12/cu/imagenes_editor_cu.csv",
+ "fecha": "2026-12-04T12:55:22",
+ "imagenes": [
+  {
+   "nombre": "cu_adobestock-440299419-feb2c7_191x1",
+   "recurso": "customers/1606422184/assets/445715556637"
+  },
+  {
+   "nombre": "cu_adobestock-440299419-feb2c7_1x1",
+   "recurso": "customers/1606422184/assets/445715520508"
+  }
+ ],
+ "vinculos": [
+  {
+   "campana": "CU Argentina - Smeta - Search",
+   "grupo": "SMETA compra",
+   "imagen": "imagenes/cu_adobestock-440299419-feb2c7_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/207284362531~445715520508~AD_IMAGE"
+  },
+  {
+   "campana": "CU Argentina - Smeta - Search",
+   "grupo": "SMETA compra",
+   "imagen": "imagenes/cu_adobestock-440299419-feb2c7_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/207284362531~445715556637~AD_IMAGE"
+  }
+ ]
+}

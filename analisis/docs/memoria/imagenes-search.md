@@ -10,10 +10,14 @@ la extracción masiva desde la landing de cada anuncio.
 - Lo que Google no aprueba y se descarta siempre: logos de programas y sellos, texto o íconos superpuestos, tintes de
   color, ilustraciones, collages. El filtro automático no alcanza: hay que mirar las hojas de contacto (`--hojas`) y
   anotar las decisiones en `revision.json`.
-- Las columnas del CSV salen de la ayuda de Google Ads Editor citada por el buscador; la página no se pudo abrir desde
-  la nube. Falta confirmar con una importación real (probar primero con un grupo).
-- Al 4 dic 2026 la cuenta no tenía ninguna imagen vinculada a campañas ni grupos. Si se suben, la subida la hace una
-  persona desde Editor: el script solo lee.
+- La importación por Google Ads Editor no funcionó (4 dic 2026): Editor reconoce el CSV como «Imagen (recursos del
+  anuncio)» pero rechaza cada fila con «Falta el archivo de imagen o no es válido», con ruta relativa y con ruta
+  absoluta. No se encontró la causa. No insistir por ese camino sin un dato nuevo.
+- Se sube por la API con `scripts/ads_imagenes_subir.py` (mismo CSV). Sin `--aplicar` solo valida; con `--aplicar`
+  escribe en la cuenta en vivo y deja un registro `subida_*.json` para deshacer con `--deshacer`. Cada tanda necesita un
+  «sí» explícito de Anna. Prueba hecha el 4 dic 2026 con su OK: 2 imágenes en «SMETA compra» (CU Argentina - Smeta),
+  en revisión de Google. El resto (302 vínculos de CU y 186 de PS) quedó sin subir, a la espera de su decisión.
+- Antes de esa prueba la cuenta no tenía ninguna imagen vinculada a campañas ni grupos.
 - Hallazgos de paso: el anuncio 824719684493 (CU Argentina - Biocombustible, grupo «ISCC plus compra») apunta a una
   página que da 404. El de Regenagri (CU Argentina, 824719684514) y los 8 de PCU España ISO 27001 redirigen (301) a la
   versión en inglés; las versiones en español existen: `/programa-de-certificacion/regenagri/` en argentina y

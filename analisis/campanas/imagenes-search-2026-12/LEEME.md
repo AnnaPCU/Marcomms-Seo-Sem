@@ -17,7 +17,20 @@ landing es de Control Union) y `ps/` (Peterson Solutions). Cada carpeta se impor
 
 Las imágenes no se guardan en el repo (pesan unos 39 MB): se regeneran con el script o se bajan del zip entregado.
 
-## Cómo importar en Google Ads Editor
+## Cómo subirlas
+
+La importación por Editor (abajo) no funcionó en la prueba del 4 dic 2026: Editor rechaza cada imagen con «Falta el
+archivo de imagen o no es válido». Se suben por la API, con el mismo CSV:
+
+```
+python scripts/ads_imagenes_subir.py campanas/imagenes-search-2026-12/cu/imagenes_editor_cu.csv            (simula)
+python scripts/ads_imagenes_subir.py <csv> --grupo "Campaña|Grupo" --aplicar                               (sube ese grupo)
+python scripts/ads_imagenes_subir.py --deshacer campanas/imagenes-search-2026-12/cu/subida_<fecha>.json    (quita los vínculos)
+```
+
+Con `--aplicar` escribe en la cuenta en vivo: hace falta el visto bueno de quien administra la cuenta para cada tanda.
+
+## Cómo importar en Google Ads Editor (no funcionó; queda como referencia)
 
 1. Descomprimir el zip de la marca en una carpeta de la compu. El CSV y la carpeta `imagenes/` tienen que quedar juntos.
 2. En Editor, bajar los cambios recientes de la cuenta (Get recent changes).
