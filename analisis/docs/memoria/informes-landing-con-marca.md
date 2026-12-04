@@ -47,3 +47,8 @@ DNS). Se agregó `argentina.controlunion.com` a los hosts permitidos; para otro 
 `update_environment` antes de leer la landing. Sin `.claude/launch.json` en la nube: revisar con `python3 -m http.server
 8765` + Playwright, **con «Desplegar todo» apretado** (las URL largas en «accion» desbordan a 375 px solo con los pasos
 abiertos). `informe_landing.py`: la escala del gráfico por mes saltaba de 10.000 a 10⁹ con máximos sobre 40.000; corregido.
+
+**Borradores (4 dic 2026):** Felipe puede mandar una captura en PDF de una página sin publicar (barra de WordPress
+visible, no está en el sitemap y las URL dan 404). Se analiza el texto del PDF contra la demanda del tema en Search
+Console y GA4. En el JSON, `url` puede ser texto sin http («Borrador sin publicar…») y el generador lo muestra sin enlace.
+Si el borrador duplica el tema de una página publicada (p. ej. /industry/textiles/ en México), recomendar publicarlo en esa URL.

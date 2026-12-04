@@ -357,7 +357,7 @@ footer{{margin-top:56px;position:relative;padding:22px 0 34px}}
 
   <div class="hero reveal">
     <h1>{e(d['nombre'])}</h1>
-    <a class="url" href="{e(d['url'])}" target="_blank" rel="noopener">{e(d['url'])}</a>
+    {f'<a class="url" href="{e(d["url"])}" target="_blank" rel="noopener">{e(d["url"])}</a>' if d['url'].startswith('http') else f'<span class="url">{e(d["url"])}</span>'}
     <div class="kpis">{kpis}</div>
   </div>
 
