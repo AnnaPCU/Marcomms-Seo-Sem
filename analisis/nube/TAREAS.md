@@ -50,7 +50,7 @@ Las tareas equivalentes de la app de escritorio («revision-mensual-sem», «rec
 2. `git add analisis/` y commit en la rama de la sesión (la `claude/…` que asigna la nube), solo con cambios dentro de
    `analisis/`. Si `git status` muestra algo fuera de `analisis/`, no lo commitees y anotalo en el resumen.
 3. Push de esa rama y **un PR a `main`** titulado «<Tarea> · <período>» (p. ej. «Cierre de mes · 2026-11»), con el
-   resumen en la descripción. **No se mergea**: lo aprueba una persona (se puede desde la app de GitHub en el celular).
+   resumen en la descripción. **La tarea no mergea su propio PR**: lo revisa y lo mergea la conversación «padre» del proyecto (desde el 1 dic 2026, por pedido de Anna; ella no mergea más).
    Los commits que solo tocan `analisis/` no disparan un deploy en Vercel (`ignoreCommand` de `vercel.json`).
 4. Si aprendiste algo que vale para las próximas sesiones (un acceso, una decisión, un problema de datos), anotalo en
    el archivo que corresponda de `analisis/docs/memoria/` dentro del mismo PR.

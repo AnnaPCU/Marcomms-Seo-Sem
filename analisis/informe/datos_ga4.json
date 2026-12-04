@@ -11752,5 +11752,1200 @@
     }
    ]
   }
+ },
+ {
+  "sitio": "argentina.controlunion.com",
+  "marca": "CU",
+  "nombre": "Control Union Argentina",
+  "propiedad": "properties/512118948",
+  "mes": "2026-11",
+  "desde": "2026-11-01",
+  "hasta": "2026-11-30",
+  "dias": 30,
+  "datos": {
+   "sesiones": 2200,
+   "interaccion": 1196,
+   "usuarios": 1708,
+   "vistas": 3300,
+   "duracion_media": 180,
+   "canales": {
+    "Organic Search": {
+     "sesiones": 783,
+     "interaccion": 519
+    },
+    "Paid Search": {
+     "sesiones": 724,
+     "interaccion": 502
+    },
+    "Direct": {
+     "sesiones": 535,
+     "interaccion": 96
+    },
+    "Referral": {
+     "sesiones": 86,
+     "interaccion": 48
+    },
+    "Organic Social": {
+     "sesiones": 52,
+     "interaccion": 25
+    },
+    "Unassigned": {
+     "sesiones": 10,
+     "interaccion": 0
+    },
+    "AI Assistant": {
+     "sesiones": 6,
+     "interaccion": 3
+    },
+    "Cross-network": {
+     "sesiones": 4,
+     "interaccion": 4
+    },
+    "Paid Other": {
+     "sesiones": 1,
+     "interaccion": 0
+    }
+   },
+   "contactos": {
+    "Organic Search": {
+     "formularios": 0,
+     "emails": 7
+    },
+    "Paid Search": {
+     "formularios": 0,
+     "emails": 2
+    }
+   },
+   "contactos_total": 9,
+   "directo_sin_interaccion": 439,
+   "landings_pagas": [
+    {
+     "pagina": "/eudr-eu-deforestation-regulation",
+     "sesiones": 304,
+     "interaccion": 246
+    },
+    {
+     "pagina": "/programa-de-certificacion/iso-27001",
+     "sesiones": 120,
+     "interaccion": 77
+    },
+    {
+     "pagina": "(not set)",
+     "sesiones": 63,
+     "interaccion": 4
+    },
+    {
+     "pagina": "/programa-de-certificacion/fssc-22000-food-safety-system-certification",
+     "sesiones": 57,
+     "interaccion": 42
+    },
+    {
+     "pagina": "/programa-de-certificacion/fsc-forest-stewardship-council",
+     "sesiones": 31,
+     "interaccion": 22
+    },
+    {
+     "pagina": "/industry/huella-de-carbono",
+     "sesiones": 23,
+     "interaccion": 16
+    },
+    {
+     "pagina": "/programa-de-certificacion/smeta",
+     "sesiones": 23,
+     "interaccion": 18
+    },
+    {
+     "pagina": "/",
+     "sesiones": 15,
+     "interaccion": 11
+    }
+   ],
+   "landings_organicas": [
+    {
+     "pagina": "/",
+     "sesiones": 245,
+     "interaccion": 194
+    },
+    {
+     "pagina": "/programa-de-certificacion/visec-plataforma-de-trazabilidad-para-soja-y-carne-sin-deforestacion",
+     "sesiones": 154,
+     "interaccion": 113
+    },
+    {
+     "pagina": "(not set)",
+     "sesiones": 88,
+     "interaccion": 5
+    },
+    {
+     "pagina": "/vacantes",
+     "sesiones": 31,
+     "interaccion": 18
+    },
+    {
+     "pagina": "/nosotros",
+     "sesiones": 30,
+     "interaccion": 21
+    },
+    {
+     "pagina": "/contacto",
+     "sesiones": 20,
+     "interaccion": 13
+    },
+    {
+     "pagina": "/en/certification-program/visec-traceability-platform-for-deforestation-free-soy-and-beef",
+     "sesiones": 10,
+     "interaccion": 8
+    },
+    {
+     "pagina": "/politica-de-calidad",
+     "sesiones": 9,
+     "interaccion": 5
+    }
+   ]
+  }
+ },
+ {
+  "sitio": "brasil.controlunion.com",
+  "marca": "CU",
+  "nombre": "Control Union Brasil",
+  "propiedad": "properties/512120869",
+  "mes": "2026-11",
+  "desde": "2026-11-01",
+  "hasta": "2026-11-30",
+  "dias": 30,
+  "datos": {
+   "sesiones": 930,
+   "interaccion": 505,
+   "usuarios": 753,
+   "vistas": 1720,
+   "duracion_media": 160,
+   "canales": {
+    "Organic Search": {
+     "sesiones": 526,
+     "interaccion": 378
+    },
+    "Direct": {
+     "sesiones": 372,
+     "interaccion": 106
+    },
+    "Organic Social": {
+     "sesiones": 19,
+     "interaccion": 17
+    },
+    "Unassigned": {
+     "sesiones": 8,
+     "interaccion": 0
+    },
+    "Referral": {
+     "sesiones": 6,
+     "interaccion": 5
+    }
+   },
+   "contactos": {
+    "Organic Search": {
+     "formularios": 0,
+     "emails": 21
+    },
+    "Direct": {
+     "formularios": 0,
+     "emails": 5
+    },
+    "Unassigned": {
+     "formularios": 0,
+     "emails": 3
+    },
+    "Referral": {
+     "formularios": 0,
+     "emails": 1
+    }
+   },
+   "contactos_total": 30,
+   "directo_sin_interaccion": 266,
+   "landings_pagas": [],
+   "landings_organicas": [
+    {
+     "pagina": "/",
+     "sesiones": 252,
+     "interaccion": 205
+    },
+    {
+     "pagina": "(not set)",
+     "sesiones": 54,
+     "interaccion": 2
+    },
+    {
+     "pagina": "/vagas",
+     "sesiones": 39,
+     "interaccion": 29
+    },
+    {
+     "pagina": "/contato",
+     "sesiones": 29,
+     "interaccion": 21
+    },
+    {
+     "pagina": "/quem-somos",
+     "sesiones": 10,
+     "interaccion": 8
+    },
+    {
+     "pagina": "/en/contact",
+     "sesiones": 9,
+     "interaccion": 7
+    },
+    {
+     "pagina": "/programas-de-certificacao/regenagri",
+     "sesiones": 9,
+     "interaccion": 6
+    },
+    {
+     "pagina": "/carreiras",
+     "sesiones": 8,
+     "interaccion": 8
+    }
+   ]
+  }
+ },
+ {
+  "sitio": "chile.controlunion.com",
+  "marca": "CU",
+  "nombre": "Control Union Chile",
+  "propiedad": "properties/512070842",
+  "mes": "2026-11",
+  "desde": "2026-11-01",
+  "hasta": "2026-11-30",
+  "dias": 30,
+  "datos": {
+   "sesiones": 412,
+   "interaccion": 146,
+   "usuarios": 363,
+   "vistas": 633,
+   "duracion_media": 99,
+   "canales": {
+    "Direct": {
+     "sesiones": 272,
+     "interaccion": 55
+    },
+    "Organic Search": {
+     "sesiones": 128,
+     "interaccion": 83
+    },
+    "Organic Social": {
+     "sesiones": 6,
+     "interaccion": 5
+    },
+    "Referral": {
+     "sesiones": 4,
+     "interaccion": 3
+    },
+    "Unassigned": {
+     "sesiones": 1,
+     "interaccion": 0
+    }
+   },
+   "contactos": {
+    "Organic Search": {
+     "formularios": 0,
+     "emails": 15
+    }
+   },
+   "contactos_total": 15,
+   "directo_sin_interaccion": 217,
+   "landings_pagas": [],
+   "landings_organicas": [
+    {
+     "pagina": "/",
+     "sesiones": 42,
+     "interaccion": 30
+    },
+    {
+     "pagina": "(not set)",
+     "sesiones": 18,
+     "interaccion": 0
+    },
+    {
+     "pagina": "/programa-de-certificacion/grasp",
+     "sesiones": 8,
+     "interaccion": 7
+    },
+    {
+     "pagina": "/control-de-calidad",
+     "sesiones": 6,
+     "interaccion": 5
+    },
+    {
+     "pagina": "/programa-de-certificacion/bap-best-aquaculture-practice",
+     "sesiones": 6,
+     "interaccion": 6
+    },
+    {
+     "pagina": "/academy",
+     "sesiones": 4,
+     "interaccion": 0
+    },
+    {
+     "pagina": "/en/certification-program/organic-chile",
+     "sesiones": 4,
+     "interaccion": 4
+    },
+    {
+     "pagina": "/programa-de-certificacion/globalg-a-p",
+     "sesiones": 4,
+     "interaccion": 2
+    }
+   ]
+  }
+ },
+ {
+  "sitio": "espana.controlunion.com",
+  "marca": "CU",
+  "nombre": "Control Union España",
+  "propiedad": "properties/512083164",
+  "mes": "2026-11",
+  "desde": "2026-11-01",
+  "hasta": "2026-11-30",
+  "dias": 30,
+  "datos": {
+   "sesiones": 944,
+   "interaccion": 383,
+   "usuarios": 800,
+   "vistas": 1655,
+   "duracion_media": 139,
+   "canales": {
+    "Direct": {
+     "sesiones": 482,
+     "interaccion": 76
+    },
+    "Organic Search": {
+     "sesiones": 281,
+     "interaccion": 199
+    },
+    "Paid Search": {
+     "sesiones": 141,
+     "interaccion": 90
+    },
+    "Paid Other": {
+     "sesiones": 16,
+     "interaccion": 9
+    },
+    "Referral": {
+     "sesiones": 10,
+     "interaccion": 3
+    },
+    "Unassigned": {
+     "sesiones": 6,
+     "interaccion": 0
+    },
+    "AI Assistant": {
+     "sesiones": 5,
+     "interaccion": 3
+    },
+    "Organic Social": {
+     "sesiones": 2,
+     "interaccion": 2
+    }
+   },
+   "contactos": {
+    "Organic Search": {
+     "formularios": 0,
+     "emails": 2
+    },
+    "Paid Search": {
+     "formularios": 0,
+     "emails": 2
+    }
+   },
+   "contactos_total": 4,
+   "directo_sin_interaccion": 406,
+   "landings_pagas": [
+    {
+     "pagina": "/programa-de-certificacion/certificado-ahorro-energetico-cae",
+     "sesiones": 21,
+     "interaccion": 12
+    },
+    {
+     "pagina": "/programa-de-certificacion/pefc-programa-para-la-homologacion-de-esquemas-nacionales",
+     "sesiones": 19,
+     "interaccion": 15
+    },
+    {
+     "pagina": "/en/certification-program/certification-program-iso-27001-certification",
+     "sesiones": 15,
+     "interaccion": 7
+    },
+    {
+     "pagina": "/industry/seguridad-alimentaria",
+     "sesiones": 13,
+     "interaccion": 11
+    },
+    {
+     "pagina": "/programa-de-certificacion/gots-global-organic-textile-standard",
+     "sesiones": 12,
+     "interaccion": 6
+    },
+    {
+     "pagina": "/programa-de-certificacion/iscc_eu-international-sustainability-and-carbon-certification",
+     "sesiones": 11,
+     "interaccion": 8
+    },
+    {
+     "pagina": "/programa-de-certificacion/smeta",
+     "sesiones": 10,
+     "interaccion": 9
+    },
+    {
+     "pagina": "(not set)",
+     "sesiones": 9,
+     "interaccion": 0
+    }
+   ],
+   "landings_organicas": [
+    {
+     "pagina": "/",
+     "sesiones": 52,
+     "interaccion": 44
+    },
+    {
+     "pagina": "/programa-de-certificacion/iso-21401",
+     "sesiones": 29,
+     "interaccion": 20
+    },
+    {
+     "pagina": "(not set)",
+     "sesiones": 23,
+     "interaccion": 2
+    },
+    {
+     "pagina": "/programa-de-certificacion/sustainable-bioenergy-standard",
+     "sesiones": 15,
+     "interaccion": 5
+    },
+    {
+     "pagina": "/en/certification-program/une-en-15343",
+     "sesiones": 14,
+     "interaccion": 12
+    },
+    {
+     "pagina": "/contacto",
+     "sesiones": 12,
+     "interaccion": 11
+    },
+    {
+     "pagina": "/nosotros",
+     "sesiones": 7,
+     "interaccion": 5
+    },
+    {
+     "pagina": "/en",
+     "sesiones": 6,
+     "interaccion": 6
+    }
+   ]
+  }
+ },
+ {
+  "sitio": "mexico.controlunion.com",
+  "marca": "CU",
+  "nombre": "Control Union México",
+  "propiedad": "properties/512088729",
+  "mes": "2026-11",
+  "desde": "2026-11-01",
+  "hasta": "2026-11-30",
+  "dias": 30,
+  "datos": {
+   "sesiones": 661,
+   "interaccion": 263,
+   "usuarios": 533,
+   "vistas": 1045,
+   "duracion_media": 227,
+   "canales": {
+    "Direct": {
+     "sesiones": 388,
+     "interaccion": 80
+    },
+    "Organic Search": {
+     "sesiones": 267,
+     "interaccion": 179
+    },
+    "AI Assistant": {
+     "sesiones": 3,
+     "interaccion": 2
+    },
+    "Referral": {
+     "sesiones": 2,
+     "interaccion": 1
+    },
+    "Organic Social": {
+     "sesiones": 1,
+     "interaccion": 1
+    },
+    "Unassigned": {
+     "sesiones": 1,
+     "interaccion": 0
+    }
+   },
+   "contactos": {
+    "Organic Search": {
+     "formularios": 0,
+     "emails": 12
+    },
+    "Direct": {
+     "formularios": 0,
+     "emails": 1
+    }
+   },
+   "contactos_total": 13,
+   "directo_sin_interaccion": 308,
+   "landings_pagas": [],
+   "landings_organicas": [
+    {
+     "pagina": "/",
+     "sesiones": 52,
+     "interaccion": 45
+    },
+    {
+     "pagina": "(not set)",
+     "sesiones": 31,
+     "interaccion": 1
+    },
+    {
+     "pagina": "/contacto-mexico",
+     "sesiones": 26,
+     "interaccion": 10
+    },
+    {
+     "pagina": "/vacancy/auditor-organico",
+     "sesiones": 19,
+     "interaccion": 12
+    },
+    {
+     "pagina": "/programa-de-certificacion/organico-mexico",
+     "sesiones": 12,
+     "interaccion": 12
+    },
+    {
+     "pagina": "/programa-de-certificacion/primusgfs",
+     "sesiones": 12,
+     "interaccion": 9
+    },
+    {
+     "pagina": "/vacantes",
+     "sesiones": 8,
+     "interaccion": 8
+    },
+    {
+     "pagina": "/programa-de-certificacion/gstc-global-sustainable-tourism-council",
+     "sesiones": 7,
+     "interaccion": 5
+    }
+   ]
+  }
+ },
+ {
+  "sitio": "northamerica.controlunion.com",
+  "marca": "CU",
+  "nombre": "Control Union North America",
+  "propiedad": "properties/512051793",
+  "mes": "2026-11",
+  "desde": "2026-11-01",
+  "hasta": "2026-11-30",
+  "dias": 30,
+  "datos": {
+   "sesiones": 1147,
+   "interaccion": 438,
+   "usuarios": 988,
+   "vistas": 1814,
+   "duracion_media": 91,
+   "canales": {
+    "Direct": {
+     "sesiones": 778,
+     "interaccion": 220
+    },
+    "Organic Search": {
+     "sesiones": 151,
+     "interaccion": 100
+    },
+    "Paid Search": {
+     "sesiones": 151,
+     "interaccion": 86
+    },
+    "Organic Social": {
+     "sesiones": 31,
+     "interaccion": 14
+    },
+    "Referral": {
+     "sesiones": 28,
+     "interaccion": 17
+    },
+    "Unassigned": {
+     "sesiones": 9,
+     "interaccion": 0
+    }
+   },
+   "contactos": {
+    "Organic Social": {
+     "formularios": 0,
+     "emails": 1
+    },
+    "Referral": {
+     "formularios": 0,
+     "emails": 1
+    }
+   },
+   "contactos_total": 2,
+   "directo_sin_interaccion": 558,
+   "landings_pagas": [
+    {
+     "pagina": "/certification-program/usda-organic-nop-certification",
+     "sesiones": 39,
+     "interaccion": 28
+    },
+    {
+     "pagina": "/industry/forestry",
+     "sesiones": 37,
+     "interaccion": 20
+    },
+    {
+     "pagina": "/certification-program/smeta-2-pillar-and-4-pillar-assessments",
+     "sesiones": 19,
+     "interaccion": 11
+    },
+    {
+     "pagina": "/industry/aquaculture-and-fisheries",
+     "sesiones": 15,
+     "interaccion": 12
+    },
+    {
+     "pagina": "/certification-program/canadagap",
+     "sesiones": 11,
+     "interaccion": 7
+    },
+    {
+     "pagina": "(not set)",
+     "sesiones": 10,
+     "interaccion": 0
+    },
+    {
+     "pagina": "/certification-program/globalg-a-p",
+     "sesiones": 8,
+     "interaccion": 5
+    },
+    {
+     "pagina": "/academy",
+     "sesiones": 3,
+     "interaccion": 1
+    }
+   ],
+   "landings_organicas": [
+    {
+     "pagina": "/",
+     "sesiones": 62,
+     "interaccion": 47
+    },
+    {
+     "pagina": "(not set)",
+     "sesiones": 23,
+     "interaccion": 2
+    },
+    {
+     "pagina": "/contact",
+     "sesiones": 10,
+     "interaccion": 8
+    },
+    {
+     "pagina": "/insight/primusgfs-v4-changes",
+     "sesiones": 10,
+     "interaccion": 8
+    },
+    {
+     "pagina": "/certification-program/fdm-higg-facility-data-manager",
+     "sesiones": 7,
+     "interaccion": 5
+    },
+    {
+     "pagina": "/certification-programs",
+     "sesiones": 7,
+     "interaccion": 5
+    },
+    {
+     "pagina": "/vacancies",
+     "sesiones": 5,
+     "interaccion": 5
+    },
+    {
+     "pagina": "/about-us",
+     "sesiones": 4,
+     "interaccion": 3
+    }
+   ]
+  }
+ },
+ {
+  "sitio": "peru.controlunion.com",
+  "marca": "CU",
+  "nombre": "Control Union Perú",
+  "propiedad": "properties/512089024",
+  "mes": "2026-11",
+  "desde": "2026-11-01",
+  "hasta": "2026-11-30",
+  "dias": 30,
+  "datos": {
+   "sesiones": 1778,
+   "interaccion": 860,
+   "usuarios": 1276,
+   "vistas": 3012,
+   "duracion_media": 221,
+   "canales": {
+    "Organic Search": {
+     "sesiones": 941,
+     "interaccion": 597
+    },
+    "Direct": {
+     "sesiones": 742,
+     "interaccion": 210
+    },
+    "Referral": {
+     "sesiones": 59,
+     "interaccion": 32
+    },
+    "AI Assistant": {
+     "sesiones": 23,
+     "interaccion": 13
+    },
+    "Organic Social": {
+     "sesiones": 7,
+     "interaccion": 6
+    },
+    "Unassigned": {
+     "sesiones": 7,
+     "interaccion": 0
+    }
+   },
+   "contactos": {
+    "Organic Search": {
+     "formularios": 0,
+     "emails": 13
+    },
+    "Direct": {
+     "formularios": 0,
+     "emails": 4
+    }
+   },
+   "contactos_total": 17,
+   "directo_sin_interaccion": 532,
+   "landings_pagas": [],
+   "landings_organicas": [
+    {
+     "pagina": "/",
+     "sesiones": 245,
+     "interaccion": 199
+    },
+    {
+     "pagina": "(not set)",
+     "sesiones": 127,
+     "interaccion": 6
+    },
+    {
+     "pagina": "/programa-de-certificacion/organic-certification",
+     "sesiones": 38,
+     "interaccion": 31
+    },
+    {
+     "pagina": "/programa-de-certificacion/ras-responsible-alpaca-standard",
+     "sesiones": 29,
+     "interaccion": 21
+    },
+    {
+     "pagina": "/clientes-certificados",
+     "sesiones": 26,
+     "interaccion": 14
+    },
+    {
+     "pagina": "/nosotros",
+     "sesiones": 24,
+     "interaccion": 13
+    },
+    {
+     "pagina": "/vacantes",
+     "sesiones": 20,
+     "interaccion": 17
+    },
+    {
+     "pagina": "/programa-de-certificacion/eu-regulation-eec-no-2018-848-of-organic-production",
+     "sesiones": 15,
+     "interaccion": 11
+    }
+   ]
+  }
+ },
+ {
+  "sitio": "portugal.controlunion.com",
+  "marca": "CU",
+  "nombre": "Control Union Portugal",
+  "propiedad": "properties/512089818",
+  "mes": "2026-11",
+  "desde": "2026-11-01",
+  "hasta": "2026-11-30",
+  "dias": 30,
+  "datos": {
+   "sesiones": 438,
+   "interaccion": 133,
+   "usuarios": 391,
+   "vistas": 678,
+   "duracion_media": 63,
+   "canales": {
+    "Direct": {
+     "sesiones": 302,
+     "interaccion": 45
+    },
+    "Organic Search": {
+     "sesiones": 88,
+     "interaccion": 60
+    },
+    "Paid Search": {
+     "sesiones": 30,
+     "interaccion": 19
+    },
+    "Paid Other": {
+     "sesiones": 10,
+     "interaccion": 5
+    },
+    "Referral": {
+     "sesiones": 4,
+     "interaccion": 2
+    },
+    "AI Assistant": {
+     "sesiones": 2,
+     "interaccion": 2
+    },
+    "Unassigned": {
+     "sesiones": 1,
+     "interaccion": 0
+    }
+   },
+   "contactos": {
+    "Organic Search": {
+     "formularios": 0,
+     "emails": 2
+    }
+   },
+   "contactos_total": 2,
+   "directo_sin_interaccion": 257,
+   "landings_pagas": [
+    {
+     "pagina": "/programas-de-certificacao/smeta",
+     "sesiones": 7,
+     "interaccion": 4
+    },
+    {
+     "pagina": "/programas-de-certificacao/gots-global-organic-textile-standard",
+     "sesiones": 6,
+     "interaccion": 5
+    },
+    {
+     "pagina": "/programas-de-certificacao/pefc",
+     "sesiones": 5,
+     "interaccion": 3
+    },
+    {
+     "pagina": "/programas-de-certificacao/grs-global-recycled-standard",
+     "sesiones": 3,
+     "interaccion": 1
+    },
+    {
+     "pagina": "/",
+     "sesiones": 2,
+     "interaccion": 1
+    },
+    {
+     "pagina": "/programas-de-certificacao/fsc-forest-stewardship-council",
+     "sesiones": 2,
+     "interaccion": 1
+    },
+    {
+     "pagina": "(not set)",
+     "sesiones": 1,
+     "interaccion": 0
+    },
+    {
+     "pagina": "/programas-de-certificacao/iscc-certified-biomass-and-bioenergy",
+     "sesiones": 1,
+     "interaccion": 1
+    }
+   ],
+   "landings_organicas": [
+    {
+     "pagina": "/",
+     "sesiones": 30,
+     "interaccion": 27
+    },
+    {
+     "pagina": "/esquemas-de-certificacao",
+     "sesiones": 5,
+     "interaccion": 0
+    },
+    {
+     "pagina": "/programas-de-certificacao/grs-global-recycled-standard",
+     "sesiones": 5,
+     "interaccion": 4
+    },
+    {
+     "pagina": "/insight/certificacoes-voluntarias-e-eudr",
+     "sesiones": 4,
+     "interaccion": 0
+    },
+    {
+     "pagina": "/en/certification-program/eu-regulation",
+     "sesiones": 3,
+     "interaccion": 1
+    },
+    {
+     "pagina": "/en/login",
+     "sesiones": 3,
+     "interaccion": 3
+    },
+    {
+     "pagina": "/programas-de-certificacao/une-en-15343",
+     "sesiones": 3,
+     "interaccion": 0
+    },
+    {
+     "pagina": "(not set)",
+     "sesiones": 2,
+     "interaccion": 0
+    }
+   ]
+  }
+ },
+ {
+  "sitio": "iberia.peterson-solutions.com",
+  "marca": "PS",
+  "nombre": "Peterson Solutions Iberia",
+  "propiedad": "properties/514881149",
+  "mes": "2026-11",
+  "desde": "2026-11-01",
+  "hasta": "2026-11-30",
+  "dias": 30,
+  "datos": {
+   "sesiones": 232,
+   "interaccion": 115,
+   "usuarios": 181,
+   "vistas": 317,
+   "duracion_media": 198,
+   "canales": {
+    "Direct": {
+     "sesiones": 129,
+     "interaccion": 53
+    },
+    "Organic Search": {
+     "sesiones": 59,
+     "interaccion": 40
+    },
+    "Email": {
+     "sesiones": 23,
+     "interaccion": 13
+    },
+    "Unassigned": {
+     "sesiones": 9,
+     "interaccion": 0
+    },
+    "Organic Social": {
+     "sesiones": 6,
+     "interaccion": 4
+    },
+    "Referral": {
+     "sesiones": 6,
+     "interaccion": 5
+    }
+   },
+   "contactos": {},
+   "contactos_total": 0,
+   "directo_sin_interaccion": 76,
+   "landings_pagas": [],
+   "landings_organicas": [
+    {
+     "pagina": "/",
+     "sesiones": 26,
+     "interaccion": 22
+    },
+    {
+     "pagina": "(not set)",
+     "sesiones": 8,
+     "interaccion": 0
+    },
+    {
+     "pagina": "/pt-pt/home/sobre-peterson",
+     "sesiones": 5,
+     "interaccion": 3
+    },
+    {
+     "pagina": "/vacantes",
+     "sesiones": 3,
+     "interaccion": 2
+    },
+    {
+     "pagina": "/eudr-readiness-pulse-2026",
+     "sesiones": 2,
+     "interaccion": 2
+    },
+    {
+     "pagina": "/insight/aceite-de-palma-y-eudr",
+     "sesiones": 2,
+     "interaccion": 2
+    },
+    {
+     "pagina": "/en",
+     "sesiones": 1,
+     "interaccion": 1
+    },
+    {
+     "pagina": "/en/health-safety-and-environment-quality-hseq",
+     "sesiones": 1,
+     "interaccion": 1
+    }
+   ]
+  }
+ },
+ {
+  "sitio": "americas.peterson-solutions.com",
+  "marca": "PS",
+  "nombre": "Peterson Solutions South America",
+  "propiedad": "properties/514880041",
+  "mes": "2026-11",
+  "desde": "2026-11-01",
+  "hasta": "2026-11-30",
+  "dias": 30,
+  "datos": {
+   "sesiones": 594,
+   "interaccion": 304,
+   "usuarios": 476,
+   "vistas": 980,
+   "duracion_media": 167,
+   "canales": {
+    "Direct": {
+     "sesiones": 206,
+     "interaccion": 62
+    },
+    "Paid Search": {
+     "sesiones": 186,
+     "interaccion": 122
+    },
+    "Organic Search": {
+     "sesiones": 138,
+     "interaccion": 89
+    },
+    "Referral": {
+     "sesiones": 31,
+     "interaccion": 21
+    },
+    "Organic Social": {
+     "sesiones": 14,
+     "interaccion": 8
+    },
+    "Unassigned": {
+     "sesiones": 14,
+     "interaccion": 0
+    },
+    "AI Assistant": {
+     "sesiones": 2,
+     "interaccion": 2
+    },
+    "Organic Video": {
+     "sesiones": 1,
+     "interaccion": 0
+    },
+    "Paid Other": {
+     "sesiones": 1,
+     "interaccion": 0
+    }
+   },
+   "contactos": {},
+   "contactos_total": 0,
+   "directo_sin_interaccion": 144,
+   "landings_pagas": [
+    {
+     "pagina": "/service/sostenibilidad-en-la-cadena-de-suministro/agricultura-regenerativa",
+     "sesiones": 52,
+     "interaccion": 39
+    },
+    {
+     "pagina": "/service/estrategia-y-gestion-de-sostenibilidad/gei-y-servicios-medioambientales",
+     "sesiones": 44,
+     "interaccion": 26
+    },
+    {
+     "pagina": "/tecnomani-2026",
+     "sesiones": 23,
+     "interaccion": 21
+    },
+    {
+     "pagina": "/industry/bioenergia",
+     "sesiones": 21,
+     "interaccion": 14
+    },
+    {
+     "pagina": "/service/estrategia-y-gestion-de-sostenibilidad",
+     "sesiones": 21,
+     "interaccion": 11
+    },
+    {
+     "pagina": "(not set)",
+     "sesiones": 6,
+     "interaccion": 0
+    },
+    {
+     "pagina": "/service/sostenibilidad-en-la-cadena-de-suministro",
+     "sesiones": 6,
+     "interaccion": 3
+    },
+    {
+     "pagina": "/service/preparacion-para-certificaciones",
+     "sesiones": 5,
+     "interaccion": 4
+    }
+   ],
+   "landings_organicas": [
+    {
+     "pagina": "/pt-br",
+     "sesiones": 52,
+     "interaccion": 44
+    },
+    {
+     "pagina": "/",
+     "sesiones": 24,
+     "interaccion": 16
+    },
+    {
+     "pagina": "(not set)",
+     "sesiones": 8,
+     "interaccion": 0
+    },
+    {
+     "pagina": "/pt-br/vacancies",
+     "sesiones": 7,
+     "interaccion": 6
+    },
+    {
+     "pagina": "/en",
+     "sesiones": 6,
+     "interaccion": 3
+    },
+    {
+     "pagina": "/home/sobre-peterson",
+     "sesiones": 6,
+     "interaccion": 2
+    },
+    {
+     "pagina": "/en/contact",
+     "sesiones": 4,
+     "interaccion": 1
+    },
+    {
+     "pagina": "/pt-br/home/sobre-peterson",
+     "sesiones": 4,
+     "interaccion": 3
+    }
+   ]
+  }
  }
 ]

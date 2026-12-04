@@ -1,0 +1,13 @@
+{"reporte": "terminos", "desde": "2026-11-01", "hasta": "2026-11-30", "status": "ok", "filas": 5592, "ts": "2026-12-04T08:43:27"}
+{"reporte": "keywords", "desde": "2026-11-01", "hasta": "2026-11-30", "status": "ok", "filas": 1743, "ts": "2026-12-04T08:43:29"}
+{"reporte": "anuncios", "desde": "2026-11-01", "hasta": "2026-11-30", "status": "ok", "filas": 167, "ts": "2026-12-04T08:43:30"}
+{"reporte": "recursos", "desde": "2026-11-01", "hasta": "2026-11-30", "status": "ok", "filas": 3625, "ts": "2026-12-04T08:43:31"}
+{"status": "ok", "filas": 2002, "reporte": "diario", "desde": "2026-10-01", "hasta": "2026-11-30", "ts": "2026-12-04T08:43:34"}
+{"status": "ok", "filas": 178, "reporte": "historico", "cuenta": "1606422184", "desde": "2024-01-01", "hasta": "2026-11-30", "ts": "2026-12-04T08:43:41"}
+{"status": "ok", "filas": 390, "reporte": "historico", "cuenta": "1606422184", "desde": "2024-01-01", "hasta": "2026-11-30", "ts": "2026-12-04T08:43:42"}
+{"status": "ok", "filas": 170, "reporte": "historico", "cuenta": "6527967282", "desde": "2024-01-01", "hasta": "2026-11-30", "ts": "2026-12-04T08:43:44"}
+{"status": "ok", "filas": 290, "reporte": "historico", "cuenta": "6527967282", "desde": "2024-01-01", "hasta": "2026-11-30", "ts": "2026-12-04T08:43:45"}
+{"status": "ok", "filas": 178, "reporte": "historico", "cuenta": "1606422184", "desde": "2024-01-01", "hasta": "2026-11-30", "ts": "2026-12-04T08:44:52"}
+{"status": "ok", "filas": 390, "reporte": "historico", "cuenta": "1606422184", "desde": "2024-01-01", "hasta": "2026-11-30", "ts": "2026-12-04T08:44:53"}
+{"status": "ok", "filas": 170, "reporte": "historico", "cuenta": "6527967282", "desde": "2024-01-01", "hasta": "2026-11-30", "ts": "2026-12-04T08:44:55"}
+{"status": "ok", "filas": 290, "reporte": "historico", "cuenta": "6527967282", "desde": "2024-01-01", "hasta": "2026-11-30", "ts": "2026-12-04T08:44:56"}

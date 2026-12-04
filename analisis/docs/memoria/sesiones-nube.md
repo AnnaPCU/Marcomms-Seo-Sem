@@ -37,13 +37,34 @@ sin avisar: siempre verificar filas por día contra el JSON; si faltan, cargar e
 `publicar.py --solo campanas` (solo su fila) y reenviar. Para ahorrar, antes de mandar todo conviene comparar en la base
 (sumas por día de `metricas_dia`, md5 por evento de `cambios_ads`) y mandar solo lo que falta o cambió.
 
+**Entrega Paid (3 dic 2026, programada):** accesos OK (Ads y Meta), pero la sesión no tenía la herramienta `add_repo`
+y el acceso a GitHub estaba limitado a Marcomms-Seo-Sem, así que no se pudo clonar MarComms-Reports con push y no se
+entregó noviembre. Arreglo (persona): agregar **AnnaPCU/MarComms-Reports** a los repositorios del entorno «SEO-SEM»
+(Settings → Repositories), así la sesión lo trae clonado con push (`/home/user/marcomms-reports`, que
+`entrega_paid.py` ya busca). Después, correr la entrega a mano o esperar a la del mes siguiente (`--mes 2026-11`).
+
+**Cierre de mes (4 dic 2026, programada):** anduvo de punta a punta con el conector. El entorno bloquea
+`api.bcra.gob.ar` (403 del proxy): `ads_historico.py` ahora toma del `informe/tipo_cambio_eur_ars.json` anterior los
+meses en euros ya cerrados y solo va al BCRA por los que falten (no debería faltar ninguno: la cuenta en euros ya no
+gasta). Para ahorrar tokens se comparó cada tabla contra la base antes de mandar: campañas (estado y presupuesto),
+`metricas_dia` por día, GA4 por md5 de `datos` y `cambios_ads` por md5 de `resumen` por evento; solo se mandaron las
+filas que faltaban, recortando el SQL de `publicar.py` (las sentencias de campañas/grupos del `historico.sql` son
+`on conflict do nothing` y se saltean si ya existen). El paso 6 ter se calculó replicando `src/utils/impacto.ts` en una
+consulta SQL (resultado en `informe/cierre_2026-11.md`).
+
 **Lo que hace una persona, no Claude:**
-- Agregar AnnaPCU/Marcomms-Seo-Sem a los repositorios del entorno «SEO-SEM» (obligatorio) y el conector de Supabase
+- Agregar AnnaPCU/Marcomms-Seo-Sem y AnnaPCU/MarComms-Reports a los repositorios del entorno «SEO-SEM» (obligatorio) y el conector de Supabase
   a las tareas semanal, cierre y recomendaciones (desde una sesión no se pueden guardar conectores en esta org).
-- Aprobar los PR de las tareas.
 - Las reglas de permiso de `.claude/settings.json` (el clasificador no deja que Claude se las agregue): bloque listo en
   `nube/TAREAS.md`, «Permisos».
 - Desactivar en la app de escritorio las tareas viejas para que no corran dos veces.
 - Google Cloud: el proyecto vence ~15 dic 2026 ([[prueba-google-cloud]]). Meta: regenerar el token que se pegó en el
   chat el 10 nov ([[integracion-meta-ads]]).
 Ver [[mapa-del-proyecto]], [[marcomms-seo-sem-dashboard]], [[entrega-paid-marcomms-reports]].
+
+**Merges (desde el 1 dic 2026):** Anna pidió no mergear más ella. La conversación «padre» del proyecto revisa y mergea
+todos los PR a `main` (tareas programadas, subconversaciones y los propios), con `gh api -X PUT .../pulls/N/merge`.
+Antes de mergear: que solo toque lo que corresponde, que no mezcle marcas, y si toca la web, `npm run verificar` en
+verde; después, comprobar que el deploy de Vercel (proyecto `marcomms-seo-sem`) quede en success. Las tareas y las
+subconversaciones siguen sin mergear sus propios PR. Le pregunta a Anna antes de mergear solo lo que no se puede deshacer
+fácil (migraciones de esquema, borrado de datos) o una decisión de negocio.

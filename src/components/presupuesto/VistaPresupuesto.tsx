@@ -13,7 +13,7 @@ import { useCampanas, useGrupos, useMetricas, useMetricasDia, useMetricasGrupo }
 import { Alternador, ErrorBox, SeccionTitulo, Select, Tarjeta, Vacio } from '@/components/shared/Ui';
 import { EsqueletoPresupuesto } from '@/components/shared/Loader';
 import { ars, campanaCorta, entero, fecha, mesActual, mesCorto } from '@/utils/formato';
-import { mesIncompleto, mesPorDefecto } from '@/utils/historico';
+import { mesIncompleto, mesMasReciente } from '@/utils/historico';
 import type { MetricaMes } from '@/services/metricas';
 import {
   armarArbol, consumoMes, decenasDelMes, diasDelMes, gastoPorDecena, mesDesdeDiario, resumir, ritmo, semaforo, ultimoDiaConDatos,
@@ -130,8 +130,8 @@ export default function VistaPresupuesto() {
     for (const m of metMes) if (m.hasta && (!h.get(m.mes) || m.hasta > h.get(m.mes)!)) h.set(m.mes, m.hasta);
     return h;
   }, [metMes]);
-  // por defecto, el mes actual; si todavía no tiene datos, el último cerrado completo
-  const porDefecto = meses.includes(enCurso) ? enCurso : mesPorDefecto(meses, enCurso, hastaPorMes);
+  // por defecto, el mes más reciente con datos (aunque esté incompleto: el aviso lo dice)
+  const porDefecto = mesMasReciente(meses);
   const mes = mesElegido && meses.includes(mesElegido) ? mesElegido : porDefecto;
   const delMes = useMemo(() => metMes.filter((m) => m.mes === mes), [metMes, mes]);
   const etiquetaMes = (m: string) =>
@@ -233,7 +233,9 @@ export default function VistaPresupuesto() {
 
   const error = camp.error || met.error || metG.error || metD.error;
   if (error) return <ErrorBox mensaje={error} />;
-  if (camp.cargando || met.cargando) return <EsqueletoPresupuesto />;
+  // también espera el gasto diario: con él se arma el mes más reciente (sin cierre todavía); si se dibuja antes, el
+  // selector arranca en el último mes con cierre y salta al más reciente cuando llega el diario
+  if (camp.cargando || met.cargando || metD.cargando) return <EsqueletoPresupuesto />;
   if (!delMes.length) return <Vacio>Todavía no hay gasto cargado. Corré scripts/publicar.py después de una extracción de Ads.</Vacio>;
 
   return (
