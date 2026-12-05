@@ -68,3 +68,19 @@ Antes de mergear: que solo toque lo que corresponde, que no mezcle marcas, y si 
 verde; después, comprobar que el deploy de Vercel (proyecto `marcomms-seo-sem`) quede en success. Las tareas y las
 subconversaciones siguen sin mergear sus propios PR. Le pregunta a Anna antes de mergear solo lo que no se puede deshacer
 fácil (migraciones de esquema, borrado de datos) o una decisión de negocio.
+
+**Recomendaciones (5 dic 2026, programada):** anduvo de punta a punta con el conector (9 SEM nuevas, 4 ajustes, 30
+verificadas; detalle en `informe/revision_sem_2026-12.md`). Lecciones:
+- La red del entorno bloquea `brasil.`, `chile.` y `peru.controlunion.com` e `iberia.peterson-solutions.com` (403 del
+  proxy); Argentina, España, Portugal, México, Norteamérica y Américas responden. Sin esos dominios permitidos no se
+  pueden verificar las «hechas» SEO de esos sitios ni copiar su title/meta para una tarjeta nueva.
+- El SQL de la revisión pesó ~120 KB y hay que mandarlo entero por el conector: conviene una sentencia por tanda, sin
+  `begin/commit`, y verificar al final leyendo las tarjetas de la base y comparando el JSON de `evidencia` con el local
+  (objeto contra objeto, no md5). Los ajustes no son idempotentes (suman una entrada a `revisiones`): se mandan una vez.
+- Un ajuste que agrega ítems a un paso obliga a reenviar todos los `pasos` de la tarjeta (el SQL combina la evidencia
+  solo en el primer nivel). Y el validador de vocabulario mira también los pasos viejos que se reenvían.
+- Para verificar «hechas» SEM alcanza con cruzar cada ítem (negativa, keyword, título, descripción, grupo) con el
+  último snapshot de estructura; para las SEO, comparar title, meta y H1 propuestos con la página en vivo.
+- Cada cifra de una tarjeta se calculó con un script desde los CSV, con `assert` sobre lo que se afirma. Así apareció
+  que Forestry de Canadá sí tuvo una conversión en agosto y que sumar negativas por separado contaba dos veces un
+  mismo término.
