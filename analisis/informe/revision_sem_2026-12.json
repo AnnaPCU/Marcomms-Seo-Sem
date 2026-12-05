@@ -1,0 +1,2950 @@
+{
+ "mes": "2026-12",
+ "datos_hasta": "2026-11-30",
+ "nuevas": [
+  {
+   "clave": "CU:SEM:campana:cu-canada-smeta-search@2026-12",
+   "marca": "CU",
+   "campana": "CU Canada - Smeta - Search",
+   "grupo": null,
+   "titulo": "CU Canada - Smeta: pasar a frase la amplia «sedex certification» (96% del gasto de nov) y sumar 7 negativas",
+   "detalle": "Una sola keyword, la amplia «sedex certification», se llevó ARS 52.420 de los ARS 54.568 de noviembre (96%); en octubre, ARS 53.488 de ARS 70.178. Por ahí entran búsquedas de nuestra propia marca (8 clics, ARS 14.748 en nov), que en orgánico ya está primera, y nombres de otras empresas. La campaña no tiene conversiones en oct ni nov.",
+   "prioridad": "alta",
+   "evidencia": {
+    "ficha": "campana",
+    "campana": "CU Canada - Smeta - Search",
+    "datos_hasta": "4 dic 2026 (estructura); métricas 1 oct – 30 nov 2026",
+    "unidad": "Canadá",
+    "acciones": [
+     "keywords",
+     "negativas"
+    ],
+    "resumen": "Cambiar la amplia por frase, comprar [smeta] en exacta y dejar de pagar las búsquedas de marca y de otras empresas.",
+    "por_que": "Nov 2026: 24 clics, ARS 54.568, 0 conversiones. Oct 2026: 30 clics, ARS 70.178, 0 conversiones. «sedex certification» (amplia, nivel de calidad 5) gastó ARS 52.420 en nov y ARS 53.488 en oct. En nov, por esa keyword, las búsquedas de marca («control union canada», «control union canada inc», «control union», «controlunion») sumaron 8 clics y ARS 14.748. Las 7 negativas cubren ARS 38.327 y 16 clics de oct–nov. Las otras 35 keywords del grupo casi no gastan: «smeta audit» (frase) ARS 12.848 en los dos meses.",
+    "ya_hecho": "La campaña no tuvo tarjeta hasta ahora. El 24 nov solo se editó la configuración; keywords y negativas (14 de campaña, genéricas) son las de siempre.",
+    "pasos": [
+     {
+      "accion": "keywords",
+      "titulo": "Cambiar la amplia «sedex certification» por frase y sumar [smeta]",
+      "donde": "CU Canada - Smeta - Search › grupo «Smeta»",
+      "detalle": "Google Ads no deja cambiar la concordancia: se agregan las dos keywords nuevas y se pausa la amplia.",
+      "items": [
+       {
+        "accion": "agregar",
+        "tipo": "keyword",
+        "texto": "sedex certification",
+        "concordancia": "frase",
+        "destino": "Grupo «Smeta»",
+        "motivo": "Reemplaza a la amplia: mantiene «sedex certification» y sus variantes y deja afuera las empresas y las búsquedas genéricas.",
+        "prioritario": true
+       },
+       {
+        "accion": "agregar",
+        "tipo": "keyword",
+        "texto": "smeta",
+        "concordancia": "exacta",
+        "destino": "Grupo «Smeta»",
+        "motivo": "Es la búsqueda relevante que hoy entra por la amplia: ARS 19.643 y 8 clics en oct–nov, con 112 impresiones. Sin la amplia, ninguna otra keyword la toma.",
+        "prioritario": true
+       },
+       {
+        "accion": "pausar",
+        "tipo": "keyword",
+        "texto": "sedex certification",
+        "concordancia": "amplia",
+        "destino": "Grupo «Smeta»",
+        "motivo": "Nov 2026: ARS 52.420 de ARS 54.568 (96%), 22 de 24 clics. Oct: ARS 53.488 de ARS 70.178 (76%). Nivel de calidad 5.",
+        "prioritario": true
+       }
+      ]
+     },
+     {
+      "accion": "negativas",
+      "titulo": "Sumar 7 negativas de campaña",
+      "donde": "CU Canada - Smeta - Search › toda la campaña",
+      "detalle": "Las negativas no cubren plurales ni variantes: por eso la marca va escrita de las dos formas.",
+      "items": [
+       {
+        "accion": "agregar",
+        "tipo": "negativa",
+        "texto": "control union",
+        "concordancia": "frase",
+        "destino": "Toda la campaña",
+        "motivo": "Oct–nov 2026: «control union canada» (ARS 15.607, 7 clics); «control union canada inc» (ARS 1.376, 1 clic); en total 5 búsquedas, ARS 18.006 y 9 clics. En orgánico, «control union canada» ya está en posición 1–2 desde Canadá (Search Console, oct–nov 2026: 60 impresiones, 14 clics): es pagar por quien ya nos busca. Bloquea también «control union smeta»: esa búsqueda nos encuentra igual en orgánico.",
+        "prioritario": true
+       },
+       {
+        "accion": "agregar",
+        "tipo": "negativa",
+        "texto": "controlunion",
+        "concordancia": "amplia",
+        "destino": "Toda la campaña",
+        "motivo": "Oct–nov 2026: «controlunion» (ARS 794, 1 clic). La misma búsqueda de marca, escrita junta.",
+        "prioritario": true
+       },
+       {
+        "accion": "agregar",
+        "tipo": "negativa",
+        "texto": "figbytes",
+        "concordancia": "amplia",
+        "destino": "Toda la campaña",
+        "motivo": "Oct–nov 2026: «figbytes» (ARS 3.987, 1 clic). Es una empresa de software de sostenibilidad.",
+        "prioritario": true
+       },
+       {
+        "accion": "agregar",
+        "tipo": "negativa",
+        "texto": "hb supply chain",
+        "concordancia": "frase",
+        "destino": "Toda la campaña",
+        "motivo": "Oct–nov 2026: «hb supply chain services» (ARS 3.840, 1 clic). Es otra empresa.",
+        "prioritario": true
+       },
+       {
+        "accion": "agregar",
+        "tipo": "negativa",
+        "texto": "maple supply chain",
+        "concordancia": "frase",
+        "destino": "Toda la campaña",
+        "motivo": "Oct–nov 2026: «maple supply chain» (ARS 3.061, 1 clic). Es otra empresa.",
+        "prioritario": true
+       },
+       {
+        "accion": "agregar",
+        "tipo": "negativa",
+        "texto": "supply chain management",
+        "concordancia": "frase",
+        "destino": "Toda la campaña",
+        "motivo": "Oct–nov 2026: «supply chain management» (ARS 3.990, 1 clic); «what does supply chain management do» (ARS 2.521, 1 clic); en total 6 búsquedas, ARS 6.510 y 2 clics. Búsqueda genérica de gestión de cadena de suministro, sin relación con una auditoría SMETA.",
+        "prioritario": true
+       },
+       {
+        "accion": "agregar",
+        "tipo": "negativa",
+        "texto": "c est quoi",
+        "concordancia": "frase",
+        "destino": "Toda la campaña",
+        "motivo": "Oct–nov 2026: «audit smeta c est quoi» (ARS 2.129, 1 clic). Búsqueda de definición en francés («qué es»); «what is» ya es negativa.",
+        "prioritario": true
+       }
+      ]
+     }
+    ],
+    "keywords": [
+     {
+      "texto": "sedex certification",
+      "concordancia": "frase",
+      "grupo": "Smeta",
+      "accion": "agregar",
+      "motivo": "Reemplaza a la amplia: mantiene «sedex certification» y sus variantes y deja afuera las empresas y las búsquedas genéricas."
+     },
+     {
+      "texto": "smeta",
+      "concordancia": "exacta",
+      "grupo": "Smeta",
+      "accion": "agregar",
+      "motivo": "Es la búsqueda relevante que hoy entra por la amplia: ARS 19.643 y 8 clics en oct–nov, con 112 impresiones. Sin la amplia, ninguna otra keyword la toma."
+     },
+     {
+      "texto": "sedex certification",
+      "concordancia": "amplia",
+      "grupo": "Smeta",
+      "accion": "pausar",
+      "motivo": "Nov 2026: ARS 52.420 de ARS 54.568 (96%), 22 de 24 clics. Oct: ARS 53.488 de ARS 70.178 (76%). Nivel de calidad 5."
+     }
+    ],
+    "negativas": [
+     {
+      "texto": "control union",
+      "concordancia": "frase",
+      "nivel": "campaña",
+      "grupo": null,
+      "motivo": "Oct–nov 2026: «control union canada» (ARS 15.607, 7 clics)."
+     },
+     {
+      "texto": "controlunion",
+      "concordancia": "amplia",
+      "nivel": "campaña",
+      "grupo": null,
+      "motivo": "Oct–nov 2026: «controlunion» (ARS 794, 1 clic)."
+     },
+     {
+      "texto": "figbytes",
+      "concordancia": "amplia",
+      "nivel": "campaña",
+      "grupo": null,
+      "motivo": "Oct–nov 2026: «figbytes» (ARS 3.987, 1 clic)."
+     },
+     {
+      "texto": "hb supply chain",
+      "concordancia": "frase",
+      "nivel": "campaña",
+      "grupo": null,
+      "motivo": "Oct–nov 2026: «hb supply chain services» (ARS 3.840, 1 clic)."
+     },
+     {
+      "texto": "maple supply chain",
+      "concordancia": "frase",
+      "nivel": "campaña",
+      "grupo": null,
+      "motivo": "Oct–nov 2026: «maple supply chain» (ARS 3.061, 1 clic)."
+     },
+     {
+      "texto": "supply chain management",
+      "concordancia": "frase",
+      "nivel": "campaña",
+      "grupo": null,
+      "motivo": "Oct–nov 2026: «supply chain management» (ARS 3.990, 1 clic)."
+     },
+     {
+      "texto": "c est quoi",
+      "concordancia": "frase",
+      "nivel": "campaña",
+      "grupo": null,
+      "motivo": "Oct–nov 2026: «audit smeta c est quoi» (ARS 2.129, 1 clic)."
+     }
+    ],
+    "negativas_decision": "Sí: 7 de campaña. Dos son de marca propia (en orgánico ya estamos en posición 1–2), tres de otras empresas y dos de búsquedas genéricas o de definición.",
+    "organico": [
+     {
+      "query": "control union canada",
+      "impr": 60,
+      "pos": 1.6
+     },
+     {
+      "query": "control union",
+      "impr": 130,
+      "pos": 1.3
+     }
+    ],
+    "organico_desde": "Canadá",
+    "organico_hasta": "30 nov 2026"
+   }
+  },
+  {
+   "clave": "CU:SEM:campana:cu-canada-forestry-search@2026-12",
+   "marca": "CU",
+   "campana": "CU Canada - Forestry - Search",
+   "grupo": null,
+   "titulo": "CU Canada - Forestry: cambiar las 3 amplias (ARS 48.389 en nov, 46% del gasto) y sumar 14 negativas",
+   "detalle": "La campaña sigue activa por decisión del cliente (nov 2026) y lleva ARS 538.111 desde agosto con una sola conversión (en agosto); de septiembre a noviembre, ARS 385.756 sin ninguna. Lo que se puede mejorar sin pausarla: tres keywords amplias con nivel de calidad 1–2 se llevaron ARS 48.389 en nov y ARS 58.247 en oct con búsquedas de cursos, permisos y carreras forestales. Pasarlas a frase y cargar 14 negativas deja el presupuesto en FSC y PEFC.",
+   "prioridad": "alta",
+   "evidencia": {
+    "ficha": "campana",
+    "campana": "CU Canada - Forestry - Search",
+    "datos_hasta": "4 dic 2026 (estructura); métricas 1 oct – 30 nov 2026",
+    "unidad": "Canadá",
+    "acciones": [
+     "keywords",
+     "negativas"
+    ],
+    "resumen": "Sacar las tres amplias y cortar cursos, permisos y definiciones, para que el presupuesto quede en las búsquedas de certificación FSC y PEFC.",
+    "por_que": "Ago–nov 2026: ARS 538.111 y 1 conversión (agosto); sep–nov: ARS 385.756, 0 conversiones. Nov: 41 clics, ARS 105.187 (CPC medio ARS 2.566); oct: 52 clics, ARS 139.102. Las amplias «forest certification canada» (nivel de calidad 1), «pefc certified» (nivel 2) y «forest certificate» sumaron ARS 48.389 en nov (46%) y ARS 58.247 en oct (42%). Las 14 negativas cubren ARS 45.193 y 17 clics visibles de oct–nov. En orgánico el sitio casi no aparece para FSC desde Canadá (223 impresiones en doce meses, análisis de sep 2026), así que acá el pago no pisa nada.",
+    "ya_hecho": "La tarjeta de septiembre que proponía pausar Forestry y Aqua se descartó en noviembre: el cliente pidió mantenerlas. En la campaña no hubo cambios de keywords ni de negativas (14 de campaña, genéricas); el 24 nov solo se editó la configuración.",
+    "pasos": [
+     {
+      "accion": "keywords",
+      "titulo": "Cambiar 2 amplias por frase y pausar la tercera",
+      "donde": "CU Canada - Forestry - Search › grupos «Forestry cert» y «PEFC»",
+      "detalle": "Google Ads no deja cambiar la concordancia: se agrega la frase y se pausa la amplia.",
+      "items": [
+       {
+        "accion": "agregar",
+        "tipo": "keyword",
+        "texto": "forest certification canada",
+        "concordancia": "frase",
+        "destino": "Grupo «Forestry cert»",
+        "motivo": "Reemplaza a la amplia del mismo texto.",
+        "prioritario": true
+       },
+       {
+        "accion": "pausar",
+        "tipo": "keyword",
+        "texto": "forest certification canada",
+        "concordancia": "amplia",
+        "destino": "Grupo «Forestry cert»",
+        "motivo": "Nov: ARS 19.589 y 8 clics; oct: ARS 9.160. Nivel de calidad 1.",
+        "prioritario": true
+       },
+       {
+        "accion": "agregar",
+        "tipo": "keyword",
+        "texto": "pefc certified",
+        "concordancia": "frase",
+        "destino": "Grupo «PEFC»",
+        "motivo": "Reemplaza a la amplia del mismo texto.",
+        "prioritario": true
+       },
+       {
+        "accion": "pausar",
+        "tipo": "keyword",
+        "texto": "pefc certified",
+        "concordancia": "amplia",
+        "destino": "Grupo «PEFC»",
+        "motivo": "Nov: ARS 17.946 y 7 clics; oct: ARS 34.825. Nivel de calidad 2.",
+        "prioritario": true
+       },
+       {
+        "accion": "pausar",
+        "tipo": "keyword",
+        "texto": "forest certificate",
+        "concordancia": "amplia",
+        "destino": "Grupo «Forestry cert»",
+        "motivo": "Nov: ARS 10.854 y 4 clics; oct: ARS 14.262. Trae «forestry technician certification», «forestry and wildlife», «bc faller certification», «biomass». No se reemplaza: «forest certification» ya está en frase y en exacta en el mismo grupo.",
+        "prioritario": true
+       }
+      ]
+     },
+     {
+      "accion": "negativas",
+      "titulo": "Sumar 14 negativas de campaña",
+      "donde": "CU Canada - Forestry - Search › toda la campaña",
+      "detalle": "Salen de los términos de búsqueda con clic de octubre y noviembre.",
+      "items": [
+       {
+        "accion": "agregar",
+        "tipo": "negativa",
+        "texto": "bynamic",
+        "concordancia": "amplia",
+        "destino": "Toda la campaña",
+        "motivo": "Oct–nov 2026: «bynamic» (ARS 6.658, 2 clics). Es una empresa.",
+        "prioritario": true
+       },
+       {
+        "accion": "agregar",
+        "tipo": "negativa",
+        "texto": "permit",
+        "concordancia": "amplia",
+        "destino": "Toda la campaña",
+        "motivo": "Oct–nov 2026: «forestry permit» (ARS 4.431, 1 clic). Permisos forestales, no certificación.",
+        "prioritario": true
+       },
+       {
+        "accion": "agregar",
+        "tipo": "negativa",
+        "texto": "license",
+        "concordancia": "amplia",
+        "destino": "Toda la campaña",
+        "motivo": "Oct–nov 2026: «forestry license» (ARS 1.608, 1 clic); en total 4 búsquedas, ARS 1.608 y 1 clic. Licencias, no certificación."
+       },
+       {
+        "accion": "agregar",
+        "tipo": "negativa",
+        "texto": "technician",
+        "concordancia": "amplia",
+        "destino": "Toda la campaña",
+        "motivo": "Oct–nov 2026: «forestry technician certification» (ARS 3.291, 1 clic). Formación de técnicos forestales.",
+        "prioritario": true
+       },
+       {
+        "accion": "agregar",
+        "tipo": "negativa",
+        "texto": "courses",
+        "concordancia": "amplia",
+        "destino": "Toda la campaña",
+        "motivo": "Oct–nov 2026: «online forestry courses bc» (ARS 2.265, 1 clic). «course» ya es negativa, pero no cubre el plural.",
+        "prioritario": true
+       },
+       {
+        "accion": "agregar",
+        "tipo": "negativa",
+        "texto": "faller",
+        "concordancia": "amplia",
+        "destino": "Toda la campaña",
+        "motivo": "Oct–nov 2026: «bc faller certification» (ARS 1.866, 1 clic). Certificación de motosierristas («faller») de Columbia Británica."
+       },
+       {
+        "accion": "agregar",
+        "tipo": "negativa",
+        "texto": "wildlife",
+        "concordancia": "amplia",
+        "destino": "Toda la campaña",
+        "motivo": "Oct–nov 2026: «forestry and wildlife» (ARS 3.056, 1 clic). Carreras de «forestry and wildlife».",
+        "prioritario": true
+       },
+       {
+        "accion": "agregar",
+        "tipo": "negativa",
+        "texto": "logging",
+        "concordancia": "amplia",
+        "destino": "Toda la campaña",
+        "motivo": "Oct–nov 2026: «logging industry» (ARS 2.594, 1 clic); en total 10 búsquedas, ARS 2.594 y 1 clic. Búsqueda genérica de la industria.",
+        "prioritario": true
+       },
+       {
+        "accion": "agregar",
+        "tipo": "negativa",
+        "texto": "woodlot",
+        "concordancia": "amplia",
+        "destino": "Toda la campaña",
+        "motivo": "Oct–nov 2026: «woodlot management» (ARS 1.766, 1 clic). Manejo de lotes forestales chicos, no certificación."
+       },
+       {
+        "accion": "agregar",
+        "tipo": "negativa",
+        "texto": "dep",
+        "concordancia": "amplia",
+        "destino": "Toda la campaña",
+        "motivo": "Oct–nov 2026: «dep foresterie» (ARS 2.364, 1 clic). «DEP foresterie» es un diploma de formación profesional de Quebec.",
+        "prioritario": true
+       },
+       {
+        "accion": "agregar",
+        "tipo": "negativa",
+        "texto": "what does",
+        "concordancia": "frase",
+        "destino": "Toda la campaña",
+        "motivo": "Oct–nov 2026: «what does fsc certified paper mean» (ARS 3.387, 1 clic); «what does fsc certified mean» (ARS 2.045, 1 clic); en total 8 búsquedas, ARS 5.432 y 2 clics. Preguntas de definición («what does fsc certified mean»); «what is» y «meaning» ya son negativas.",
+        "prioritario": true
+       },
+       {
+        "accion": "agregar",
+        "tipo": "negativa",
+        "texto": "fsc org",
+        "concordancia": "frase",
+        "destino": "Toda la campaña",
+        "motivo": "Oct–nov 2026: «fsc org» (ARS 3.236, 1 clic); «info fsc org certificate» (ARS 2.500, 1 clic); en total 7 búsquedas, ARS 5.737 y 2 clics. Gente que va al sitio de FSC o a su buscador de certificados.",
+        "prioritario": true
+       },
+       {
+        "accion": "agregar",
+        "tipo": "negativa",
+        "texto": "forest for all forever",
+        "concordancia": "frase",
+        "destino": "Toda la campaña",
+        "motivo": "Oct–nov 2026: «forest for all forever» (ARS 2.079, 1 clic). Es el lema de FSC: búsqueda de la marca FSC.",
+        "prioritario": true
+       },
+       {
+        "accion": "agregar",
+        "tipo": "negativa",
+        "texto": "vs",
+        "concordancia": "amplia",
+        "destino": "Toda la campaña",
+        "motivo": "Oct–nov 2026: «pefc vs fsc certification» (ARS 2.047, 1 clic). Comparaciones entre esquemas: lectura, no compra.",
+        "prioritario": true
+       }
+      ]
+     }
+    ],
+    "keywords": [
+     {
+      "texto": "forest certification canada",
+      "concordancia": "frase",
+      "grupo": "Forestry cert",
+      "accion": "agregar",
+      "motivo": "Reemplaza a la amplia del mismo texto."
+     },
+     {
+      "texto": "forest certification canada",
+      "concordancia": "amplia",
+      "grupo": "Forestry cert",
+      "accion": "pausar",
+      "motivo": "Nov: ARS 19.589 y 8 clics; oct: ARS 9.160. Nivel de calidad 1."
+     },
+     {
+      "texto": "pefc certified",
+      "concordancia": "frase",
+      "grupo": "PEFC",
+      "accion": "agregar",
+      "motivo": "Reemplaza a la amplia del mismo texto."
+     },
+     {
+      "texto": "pefc certified",
+      "concordancia": "amplia",
+      "grupo": "PEFC",
+      "accion": "pausar",
+      "motivo": "Nov: ARS 17.946 y 7 clics; oct: ARS 34.825. Nivel de calidad 2."
+     },
+     {
+      "texto": "forest certificate",
+      "concordancia": "amplia",
+      "grupo": "Forestry cert",
+      "accion": "pausar",
+      "motivo": "Nov: ARS 10.854 y 4 clics; oct: ARS 14.262. Trae «forestry technician certification», «forestry and wildlife», «bc faller certification», «biomass». No se reemplaza: «forest certification» ya está en frase y en exacta en el mismo grupo."
+     }
+    ],
+    "negativas": [
+     {
+      "texto": "bynamic",
+      "concordancia": "amplia",
+      "nivel": "campaña",
+      "grupo": null,
+      "motivo": "Oct–nov 2026: «bynamic» (ARS 6.658, 2 clics)."
+     },
+     {
+      "texto": "permit",
+      "concordancia": "amplia",
+      "nivel": "campaña",
+      "grupo": null,
+      "motivo": "Oct–nov 2026: «forestry permit» (ARS 4.431, 1 clic)."
+     },
+     {
+      "texto": "license",
+      "concordancia": "amplia",
+      "nivel": "campaña",
+      "grupo": null,
+      "motivo": "Oct–nov 2026: «forestry license» (ARS 1.608, 1 clic)."
+     },
+     {
+      "texto": "technician",
+      "concordancia": "amplia",
+      "nivel": "campaña",
+      "grupo": null,
+      "motivo": "Oct–nov 2026: «forestry technician certification» (ARS 3.291, 1 clic)."
+     },
+     {
+      "texto": "courses",
+      "concordancia": "amplia",
+      "nivel": "campaña",
+      "grupo": null,
+      "motivo": "Oct–nov 2026: «online forestry courses bc» (ARS 2.265, 1 clic)."
+     },
+     {
+      "texto": "faller",
+      "concordancia": "amplia",
+      "nivel": "campaña",
+      "grupo": null,
+      "motivo": "Oct–nov 2026: «bc faller certification» (ARS 1.866, 1 clic)."
+     },
+     {
+      "texto": "wildlife",
+      "concordancia": "amplia",
+      "nivel": "campaña",
+      "grupo": null,
+      "motivo": "Oct–nov 2026: «forestry and wildlife» (ARS 3.056, 1 clic)."
+     },
+     {
+      "texto": "logging",
+      "concordancia": "amplia",
+      "nivel": "campaña",
+      "grupo": null,
+      "motivo": "Oct–nov 2026: «logging industry» (ARS 2.594, 1 clic)."
+     },
+     {
+      "texto": "woodlot",
+      "concordancia": "amplia",
+      "nivel": "campaña",
+      "grupo": null,
+      "motivo": "Oct–nov 2026: «woodlot management» (ARS 1.766, 1 clic)."
+     },
+     {
+      "texto": "dep",
+      "concordancia": "amplia",
+      "nivel": "campaña",
+      "grupo": null,
+      "motivo": "Oct–nov 2026: «dep foresterie» (ARS 2.364, 1 clic)."
+     },
+     {
+      "texto": "what does",
+      "concordancia": "frase",
+      "nivel": "campaña",
+      "grupo": null,
+      "motivo": "Oct–nov 2026: «what does fsc certified paper mean» (ARS 3.387, 1 clic)."
+     },
+     {
+      "texto": "fsc org",
+      "concordancia": "frase",
+      "nivel": "campaña",
+      "grupo": null,
+      "motivo": "Oct–nov 2026: «fsc org» (ARS 3.236, 1 clic)."
+     },
+     {
+      "texto": "forest for all forever",
+      "concordancia": "frase",
+      "nivel": "campaña",
+      "grupo": null,
+      "motivo": "Oct–nov 2026: «forest for all forever» (ARS 2.079, 1 clic)."
+     },
+     {
+      "texto": "vs",
+      "concordancia": "amplia",
+      "nivel": "campaña",
+      "grupo": null,
+      "motivo": "Oct–nov 2026: «pefc vs fsc certification» (ARS 2.047, 1 clic)."
+     }
+    ],
+    "negativas_decision": "Sí: 14 de campaña, todas con clic pagado en oct–nov. No se negativiza «paper» ni «wood»: quien fabrica papel o madera certificada es cliente de cadena de custodia."
+   }
+  },
+  {
+   "clave": "CU:SEM:campana:cu-canada-canada-gap-search@2026-12",
+   "marca": "CU",
+   "campana": "CU Canada - Canada Gap - Search",
+   "grupo": null,
+   "titulo": "CU Canada - Canada Gap: la exacta [canada gap] también trae la tienda Gap (ARS 18.682 en nov); 4 negativas y pausar 3 amplias",
+   "detalle": "La exacta [canada gap], que se cargó el 6 nov por la tarjeta anterior, funciona (ARS 30.014, 10 clics en nov), pero por variantes cercanas también toma «gap canada», «the gap canada» y «gap for canada»: ARS 18.682 en nov, el 34% del gasto. Tres negativas en exacta lo cortan sin tocar «canada gap». Además quedaron activas las tres amplias que la tarjeta anterior pedía pausar.",
+   "prioridad": "media",
+   "evidencia": {
+    "ficha": "campana",
+    "campana": "CU Canada - Canada Gap - Search",
+    "datos_hasta": "4 dic 2026 (estructura); métricas 1 oct – 30 nov 2026",
+    "unidad": "Canadá",
+    "acciones": [
+     "negativas",
+     "pausa"
+    ],
+    "resumen": "Cortar las búsquedas de la tienda Gap con negativas exactas y terminar de pausar las amplias.",
+    "por_que": "Nov 2026: 19 clics, ARS 55.163, 0 conversiones. Por la exacta [canada gap]: «gap canada» 62 impresiones, 4 clics, ARS 11.993; «the gap canada» ARS 3.753; «gap for canada» ARS 2.936. La amplia «canada gap certification» gastó ARS 21.127 (38%), ARS 10.329 en búsquedas de HACCP, FDA y orgánico. «haccp» es negativa desde el 6 nov, así que esos dos clics deberían ser anteriores.",
+    "ya_hecho": "De la tarjeta anterior (hecha) se aplicaron 24 de 29 ítems el 6 nov: las 13 negativas, las exactas [canada gap] y [canadagap], la frase «canada gap» y el anuncio. No se pausaron las amplias «canada gap certification», «gap certification canada» y «canada gap audit». Corrección nuestra: la tarjeta anterior no previó que la exacta [canada gap] iba a tomar «gap canada».",
+    "pasos": [
+     {
+      "accion": "negativas",
+      "titulo": "Sumar 3 negativas exactas y 1 amplia",
+      "donde": "CU Canada - Canada Gap - Search › toda la campaña",
+      "detalle": "Las tres primeras van en concordancia exacta, con el orden de palabras tal cual: en amplia o en frase bloquearían también «canada gap».",
+      "items": [
+       {
+        "accion": "agregar",
+        "tipo": "negativa",
+        "texto": "the gap canada",
+        "concordancia": "exacta",
+        "destino": "Toda la campaña",
+        "motivo": "Nov 2026: 2 impresiones, 1 clic, ARS 3.753. Es la tienda de ropa Gap. En exacta, la negativa no toca «canada gap».",
+        "prioritario": true
+       },
+       {
+        "accion": "agregar",
+        "tipo": "negativa",
+        "texto": "gap for canada",
+        "concordancia": "exacta",
+        "destino": "Toda la campaña",
+        "motivo": "Nov 2026: 2 impresiones, 1 clic, ARS 2.936. No es el programa CanadaGAP. En exacta, la negativa no toca «canada gap».",
+        "prioritario": true
+       },
+       {
+        "accion": "agregar",
+        "tipo": "negativa",
+        "texto": "gap canada",
+        "concordancia": "exacta",
+        "destino": "Toda la campaña",
+        "motivo": "Nov 2026: 62 impresiones, 4 clics, ARS 11.993. Es como se busca la tienda Gap en Canadá: CTR 6%, contra 25% de «canada gap». El término solo no alcanza para estar seguros: si en Google Ads las búsquedas de los últimos días muestran productores, no cargarla.",
+        "prioritario": true
+       },
+       {
+        "accion": "agregar",
+        "tipo": "negativa",
+        "texto": "fda",
+        "concordancia": "amplia",
+        "destino": "Toda la campaña",
+        "motivo": "Nov 2026: «fda certification», 1 clic, ARS 2.528. Es la agencia de Estados Unidos, no CanadaGAP."
+       }
+      ]
+     },
+     {
+      "accion": "pausa",
+      "titulo": "Pausar las 3 amplias que quedaron activas",
+      "donde": "CU Canada - Canada Gap - Search › grupo «CanadaGAP cert»",
+      "detalle": "No hace falta agregar nada: las frases y exactas que las reemplazan ya están cargadas.",
+      "items": [
+       {
+        "accion": "pausar",
+        "tipo": "keyword",
+        "texto": "canada gap certification",
+        "concordancia": "amplia",
+        "destino": "Grupo «CanadaGAP cert»",
+        "motivo": "Nov: ARS 21.127 y 8 clics, de los cuales ARS 10.329 son «haccp certification», «haccp food safety», «fda certification» y «control union organic certification». Las búsquedas buenas las toman «canada gap» (frase y exacta) y «canadagap certification» (frase y exacta), que ya están activas.",
+        "prioritario": true
+       },
+       {
+        "accion": "pausar",
+        "tipo": "keyword",
+        "texto": "gap certification canada",
+        "concordancia": "amplia",
+        "destino": "Grupo «CanadaGAP cert»",
+        "motivo": "Sin gasto en oct–nov, pero es amplia y puede traer cualquier «GAP certification». La cubre «canada gap» en frase."
+       },
+       {
+        "accion": "pausar",
+        "tipo": "keyword",
+        "texto": "canada gap audit",
+        "concordancia": "amplia",
+        "destino": "Grupo «CanadaGAP cert»",
+        "motivo": "Sin gasto en oct–nov. La cubre «canadagap audit» (frase), activa en el grupo «CanadaGAP audit»."
+       }
+      ]
+     }
+    ],
+    "negativas": [
+     {
+      "texto": "the gap canada",
+      "concordancia": "exacta",
+      "nivel": "campaña",
+      "grupo": null,
+      "motivo": "Nov 2026: 2 impresiones, 1 clic, ARS 3.753."
+     },
+     {
+      "texto": "gap for canada",
+      "concordancia": "exacta",
+      "nivel": "campaña",
+      "grupo": null,
+      "motivo": "Nov 2026: 2 impresiones, 1 clic, ARS 2.936."
+     },
+     {
+      "texto": "gap canada",
+      "concordancia": "exacta",
+      "nivel": "campaña",
+      "grupo": null,
+      "motivo": "Nov 2026: 62 impresiones, 4 clics, ARS 11.993."
+     },
+     {
+      "texto": "fda",
+      "concordancia": "amplia",
+      "nivel": "campaña",
+      "grupo": null,
+      "motivo": "Nov 2026: «fda certification», 1 clic, ARS 2.528."
+     }
+    ],
+    "negativas_decision": "Sí: 3 exactas para la tienda Gap (la de «gap canada», a confirmar mirando las búsquedas) y «fda» en amplia."
+   }
+  },
+  {
+   "clave": "CU:SEM:campana:cu-portugal-bioenergia-search@2026-12",
+   "marca": "CU",
+   "campana": "CU Portugal - Bioenergia - Search",
+   "grupo": null,
+   "titulo": "CU Portugal - Bioenergia: pasar a frase la amplia «certificação iscc plus» (37% del gasto de nov) y sumar 7 negativas",
+   "detalle": "La amplia «certificação iscc plus» gastó ARS 22.021 en nov y ARS 30.974 en oct, y por ahí entran «ecovadis portugal», «o que é iso 14001», «intertek» y otras búsquedas que no nombran ISCC: ARS 23.849 visibles en los dos meses. Además, «iscc certificates» (el registro público de ISCC) se llevó ARS 19.674. Sin conversiones en oct ni nov.",
+   "prioridad": "media",
+   "evidencia": {
+    "ficha": "campana",
+    "campana": "CU Portugal - Bioenergia - Search",
+    "datos_hasta": "4 dic 2026 (estructura); métricas 1 oct – 30 nov 2026",
+    "unidad": "Portugal",
+    "acciones": [
+     "keywords",
+     "negativas"
+    ],
+    "resumen": "Comprar ISCC PLUS en frase y cortar ISO 14001, EcoVadis, otras certificadoras y el buscador de certificados.",
+    "por_que": "Nov 2026: 20 clics, ARS 59.348 (CPC medio ARS 2.967), 0 conversiones. Oct: 32 clics, ARS 68.802. «certificação iscc plus» (amplia, nivel de calidad 7): ARS 22.021 en nov (37%); de lo visible en nov, ARS 13.590 son búsquedas sin «iscc». Las 7 negativas cubren ARS 42.768 y 16 clics de oct–nov.",
+    "ya_hecho": "La campaña no tuvo tarjeta hasta ahora. Keywords y negativas (12 de campaña, genéricas) sin cambios; el 24 nov solo se editó la configuración.",
+    "pasos": [
+     {
+      "accion": "keywords",
+      "titulo": "Cambiar la amplia «certificação iscc plus» por frase",
+      "donde": "CU Portugal - Bioenergia - Search › grupo «ISCC»",
+      "detalle": "Se agrega la frase y se pausa la amplia.",
+      "items": [
+       {
+        "accion": "agregar",
+        "tipo": "keyword",
+        "texto": "certificação iscc plus",
+        "concordancia": "frase",
+        "destino": "Grupo «ISCC»",
+        "motivo": "Reemplaza a la amplia y mantiene las búsquedas de ISCC PLUS.",
+        "prioritario": true
+       },
+       {
+        "accion": "pausar",
+        "tipo": "keyword",
+        "texto": "certificação iscc plus",
+        "concordancia": "amplia",
+        "destino": "Grupo «ISCC»",
+        "motivo": "Nov: ARS 22.021 y 6 clics; oct: ARS 30.974 y 13 clics. En los dos meses, ARS 23.849 (8 clics visibles) fueron búsquedas que ni nombran ISCC.",
+        "prioritario": true
+       }
+      ]
+     },
+     {
+      "accion": "negativas",
+      "titulo": "Sumar 7 negativas de campaña",
+      "donde": "CU Portugal - Bioenergia - Search › toda la campaña",
+      "detalle": "«certificates» va en amplia y en inglés: «certificados» no la cubre.",
+      "items": [
+       {
+        "accion": "agregar",
+        "tipo": "negativa",
+        "texto": "14001",
+        "concordancia": "amplia",
+        "destino": "Toda la campaña",
+        "motivo": "Oct–nov 2026: «certificação iso 14001» (ARS 3.563, 1 clic); «o que é iso 14001» (ARS 3.258, 1 clic); en total 19 búsquedas, ARS 9.832 y 3 clics. ISO 14001 no tiene que ver con ISCC.",
+        "prioritario": true
+       },
+       {
+        "accion": "agregar",
+        "tipo": "negativa",
+        "texto": "ecovadis",
+        "concordancia": "amplia",
+        "destino": "Toda la campaña",
+        "motivo": "Oct–nov 2026: «ecovadis portugal» (ARS 4.504, 1 clic). Es una plataforma de calificación, no ISCC.",
+        "prioritario": true
+       },
+       {
+        "accion": "agregar",
+        "tipo": "negativa",
+        "texto": "intertek",
+        "concordancia": "amplia",
+        "destino": "Toda la campaña",
+        "motivo": "Oct–nov 2026: «intertek» (ARS 2.817, 1 clic). Otra certificadora.",
+        "prioritario": true
+       },
+       {
+        "accion": "agregar",
+        "tipo": "negativa",
+        "texto": "oceanscore",
+        "concordancia": "amplia",
+        "destino": "Toda la campaña",
+        "motivo": "Oct–nov 2026: «oceanscore» (ARS 3.563, 1 clic). Es una empresa.",
+        "prioritario": true
+       },
+       {
+        "accion": "agregar",
+        "tipo": "negativa",
+        "texto": "csrd",
+        "concordancia": "amplia",
+        "destino": "Toda la campaña",
+        "motivo": "Oct–nov 2026: «csrd» (ARS 2.378, 1 clic). Es la directiva de reporte, no ISCC.",
+        "prioritario": true
+       },
+       {
+        "accion": "agregar",
+        "tipo": "negativa",
+        "texto": "certificates",
+        "concordancia": "amplia",
+        "destino": "Toda la campaña",
+        "motivo": "Oct–nov 2026: «iscc certificates» (ARS 19.674, 9 clics); en total 3 búsquedas, ARS 19.674 y 9 clics. Es la búsqueda del registro público de certificados de ISCC: quien la hace quiere ver si un proveedor está certificado. Entra por «certificação iscc» (frase).",
+        "prioritario": true
+       },
+       {
+        "accion": "agregar",
+        "tipo": "negativa",
+        "texto": "o que é",
+        "concordancia": "frase",
+        "destino": "Toda la campaña",
+        "motivo": "Oct–nov 2026: «o que é iso 14001» (ARS 3.258, 1 clic). Búsqueda de definición.",
+        "prioritario": true
+       }
+      ]
+     }
+    ],
+    "keywords": [
+     {
+      "texto": "certificação iscc plus",
+      "concordancia": "frase",
+      "grupo": "ISCC",
+      "accion": "agregar",
+      "motivo": "Reemplaza a la amplia y mantiene las búsquedas de ISCC PLUS."
+     },
+     {
+      "texto": "certificação iscc plus",
+      "concordancia": "amplia",
+      "grupo": "ISCC",
+      "accion": "pausar",
+      "motivo": "Nov: ARS 22.021 y 6 clics; oct: ARS 30.974 y 13 clics. En los dos meses, ARS 23.849 (8 clics visibles) fueron búsquedas que ni nombran ISCC."
+     }
+    ],
+    "negativas": [
+     {
+      "texto": "14001",
+      "concordancia": "amplia",
+      "nivel": "campaña",
+      "grupo": null,
+      "motivo": "Oct–nov 2026: «certificação iso 14001» (ARS 3.563, 1 clic)."
+     },
+     {
+      "texto": "ecovadis",
+      "concordancia": "amplia",
+      "nivel": "campaña",
+      "grupo": null,
+      "motivo": "Oct–nov 2026: «ecovadis portugal» (ARS 4.504, 1 clic)."
+     },
+     {
+      "texto": "intertek",
+      "concordancia": "amplia",
+      "nivel": "campaña",
+      "grupo": null,
+      "motivo": "Oct–nov 2026: «intertek» (ARS 2.817, 1 clic)."
+     },
+     {
+      "texto": "oceanscore",
+      "concordancia": "amplia",
+      "nivel": "campaña",
+      "grupo": null,
+      "motivo": "Oct–nov 2026: «oceanscore» (ARS 3.563, 1 clic)."
+     },
+     {
+      "texto": "csrd",
+      "concordancia": "amplia",
+      "nivel": "campaña",
+      "grupo": null,
+      "motivo": "Oct–nov 2026: «csrd» (ARS 2.378, 1 clic)."
+     },
+     {
+      "texto": "certificates",
+      "concordancia": "amplia",
+      "nivel": "campaña",
+      "grupo": null,
+      "motivo": "Oct–nov 2026: «iscc certificates» (ARS 19.674, 9 clics)."
+     },
+     {
+      "texto": "o que é",
+      "concordancia": "frase",
+      "nivel": "campaña",
+      "grupo": null,
+      "motivo": "Oct–nov 2026: «o que é iso 14001» (ARS 3.258, 1 clic)."
+     }
+    ],
+    "negativas_decision": "Sí: 7 de campaña. No se negativiza «corsia» (hay una búsqueda con clic): ISCC CORSIA es un esquema que Control Union certifica."
+   }
+  },
+  {
+   "clave": "CU:SEM:campana:cu-portugal-smeta-search@2026-12",
+   "marca": "CU",
+   "campana": "CU Portugal - Smeta - Search",
+   "grupo": null,
+   "titulo": "CU Portugal - Smeta: pasar a frase la amplia «sedex smeta» (57% del gasto de nov) y sumar 10 negativas",
+   "detalle": "La amplia «sedex smeta» gastó ARS 32.396 en nov y ARS 51.688 en oct, y trae «iso 9001», «auditoria qualidade», «dnv portugal», «tuv portugal» y «estratégia esg»: ARS 33.636 visibles en los dos meses en búsquedas que no nombran SMETA ni Sedex. La conversión de noviembre vino por la exacta «smeta 4 pilares», que no se toca.",
+   "prioridad": "media",
+   "evidencia": {
+    "ficha": "campana",
+    "campana": "CU Portugal - Smeta - Search",
+    "datos_hasta": "4 dic 2026 (estructura); métricas 1 oct – 30 nov 2026",
+    "unidad": "Portugal",
+    "acciones": [
+     "keywords",
+     "negativas"
+    ],
+    "resumen": "Comprar «sedex smeta» en frase y cortar ISO, calidad, ESG y otras certificadoras; las exactas que convierten quedan igual.",
+    "por_que": "Nov 2026: 35 clics, ARS 56.352, 1 conversión (por «smeta 4 pilares», exacta). Oct: 36 clics, ARS 69.362, 0 conversiones. «sedex smeta» (amplia, nivel de calidad 5): ARS 32.396 en nov, ARS 51.688 en oct. Las 10 negativas cubren ARS 31.330 y 18 clics de oct–nov.",
+    "ya_hecho": "La campaña no tuvo tarjeta hasta ahora. Keywords y negativas (12 de campaña, genéricas) sin cambios; el 24 nov solo se editó la configuración.",
+    "pasos": [
+     {
+      "accion": "keywords",
+      "titulo": "Cambiar la amplia «sedex smeta» por frase",
+      "donde": "CU Portugal - Smeta - Search › grupo «Smeta»",
+      "detalle": "Se agrega la frase y se pausa la amplia.",
+      "items": [
+       {
+        "accion": "agregar",
+        "tipo": "keyword",
+        "texto": "sedex smeta",
+        "concordancia": "frase",
+        "destino": "Grupo «Smeta»",
+        "motivo": "Reemplaza a la amplia.",
+        "prioritario": true
+       },
+       {
+        "accion": "pausar",
+        "tipo": "keyword",
+        "texto": "sedex smeta",
+        "concordancia": "amplia",
+        "destino": "Grupo «Smeta»",
+        "motivo": "Nov: ARS 32.396 y 20 clics (57% del gasto); oct: ARS 51.688 y 26 clics (75%). En los dos meses, ARS 33.636 (19 clics visibles) fueron búsquedas que no dicen ni «smeta» ni «sedex».",
+        "prioritario": true
+       }
+      ]
+     },
+     {
+      "accion": "negativas",
+      "titulo": "Sumar 10 negativas de campaña",
+      "donde": "CU Portugal - Smeta - Search › toda la campaña",
+      "detalle": "«iso» en amplia bloquea cualquier búsqueda con esa palabra; la campaña no compra ninguna keyword con «iso».",
+      "items": [
+       {
+        "accion": "agregar",
+        "tipo": "negativa",
+        "texto": "iso",
+        "concordancia": "amplia",
+        "destino": "Toda la campaña",
+        "motivo": "Oct–nov 2026: «norma iso 9001» (ARS 2.664, 1 clic); «iso 45001 lead auditor course» (ARS 2.164, 1 clic); en total 94 búsquedas, ARS 6.950 y 3 clics. ISO 9001 e ISO 45001 no son SMETA.",
+        "prioritario": true
+       },
+       {
+        "accion": "agregar",
+        "tipo": "negativa",
+        "texto": "qualidade",
+        "concordancia": "amplia",
+        "destino": "Toda la campaña",
+        "motivo": "Oct–nov 2026: «auditoria qualidade» (ARS 3.592, 2 clics); «auditoria sistema de gestão da qualidade» (ARS 1.425, 1 clic); en total 25 búsquedas, ARS 5.017 y 3 clics. Auditorías de calidad, no SMETA.",
+        "prioritario": true
+       },
+       {
+        "accion": "agregar",
+        "tipo": "negativa",
+        "texto": "intertek",
+        "concordancia": "amplia",
+        "destino": "Toda la campaña",
+        "motivo": "Oct–nov 2026: «intertek portugal» (ARS 1.881, 1 clic); en total 3 búsquedas, ARS 1.881 y 1 clic. Otra certificadora."
+       },
+       {
+        "accion": "agregar",
+        "tipo": "negativa",
+        "texto": "dnv",
+        "concordancia": "amplia",
+        "destino": "Toda la campaña",
+        "motivo": "Oct–nov 2026: «dnv portugal» (ARS 1.675, 1 clic). Otra certificadora."
+       },
+       {
+        "accion": "agregar",
+        "tipo": "negativa",
+        "texto": "tuv",
+        "concordancia": "amplia",
+        "destino": "Toda la campaña",
+        "motivo": "Oct–nov 2026: «tuv portugal» (ARS 1.575, 1 clic); en total 3 búsquedas, ARS 1.575 y 1 clic. Otra certificadora."
+       },
+       {
+        "accion": "agregar",
+        "tipo": "negativa",
+        "texto": "bureau veritas",
+        "concordancia": "frase",
+        "destino": "Toda la campaña",
+        "motivo": "Oct–nov 2026: «bureau veritas o que faz» (ARS 1.509, 1 clic); en total 9 búsquedas, ARS 1.509 y 1 clic. Otra certificadora."
+       },
+       {
+        "accion": "agregar",
+        "tipo": "negativa",
+        "texto": "esg",
+        "concordancia": "amplia",
+        "destino": "Toda la campaña",
+        "motivo": "Oct–nov 2026: «estratégia esg» (ARS 2.129, 1 clic); en total 21 búsquedas, ARS 3.760 y 2 clics. Estrategia y servicios de ESG: no es una auditoría SMETA.",
+        "prioritario": true
+       },
+       {
+        "accion": "agregar",
+        "tipo": "negativa",
+        "texto": "scoring",
+        "concordancia": "amplia",
+        "destino": "Toda la campaña",
+        "motivo": "Oct–nov 2026: «scoring top 5» (ARS 3.564, 1 clic). Sin relación con SMETA.",
+        "prioritario": true
+       },
+       {
+        "accion": "agregar",
+        "tipo": "negativa",
+        "texto": "significado",
+        "concordancia": "amplia",
+        "destino": "Toda la campaña",
+        "motivo": "Oct–nov 2026: «auditoria smeta significado» (ARS 2.500, 2 clics); en total 5 búsquedas, ARS 2.500 y 2 clics. Búsqueda de definición.",
+        "prioritario": true
+       },
+       {
+        "accion": "agregar",
+        "tipo": "negativa",
+        "texto": "control union",
+        "concordancia": "frase",
+        "destino": "Toda la campaña",
+        "motivo": "Oct–nov 2026: «certification control union» (ARS 1.530, 1 clic); «control union» (ARS 1.368, 2 clics); en total 7 búsquedas, ARS 2.898 y 3 clics. Búsqueda de nuestra marca: comprobar antes en Search Console que el sitio de Portugal sale primero para «control union»; si es así, cargarla."
+       }
+      ]
+     }
+    ],
+    "keywords": [
+     {
+      "texto": "sedex smeta",
+      "concordancia": "frase",
+      "grupo": "Smeta",
+      "accion": "agregar",
+      "motivo": "Reemplaza a la amplia."
+     },
+     {
+      "texto": "sedex smeta",
+      "concordancia": "amplia",
+      "grupo": "Smeta",
+      "accion": "pausar",
+      "motivo": "Nov: ARS 32.396 y 20 clics (57% del gasto); oct: ARS 51.688 y 26 clics (75%). En los dos meses, ARS 33.636 (19 clics visibles) fueron búsquedas que no dicen ni «smeta» ni «sedex»."
+     }
+    ],
+    "negativas": [
+     {
+      "texto": "iso",
+      "concordancia": "amplia",
+      "nivel": "campaña",
+      "grupo": null,
+      "motivo": "Oct–nov 2026: «norma iso 9001» (ARS 2.664, 1 clic)."
+     },
+     {
+      "texto": "qualidade",
+      "concordancia": "amplia",
+      "nivel": "campaña",
+      "grupo": null,
+      "motivo": "Oct–nov 2026: «auditoria qualidade» (ARS 3.592, 2 clics)."
+     },
+     {
+      "texto": "intertek",
+      "concordancia": "amplia",
+      "nivel": "campaña",
+      "grupo": null,
+      "motivo": "Oct–nov 2026: «intertek portugal» (ARS 1.881, 1 clic)."
+     },
+     {
+      "texto": "dnv",
+      "concordancia": "amplia",
+      "nivel": "campaña",
+      "grupo": null,
+      "motivo": "Oct–nov 2026: «dnv portugal» (ARS 1.675, 1 clic)."
+     },
+     {
+      "texto": "tuv",
+      "concordancia": "amplia",
+      "nivel": "campaña",
+      "grupo": null,
+      "motivo": "Oct–nov 2026: «tuv portugal» (ARS 1.575, 1 clic)."
+     },
+     {
+      "texto": "bureau veritas",
+      "concordancia": "frase",
+      "nivel": "campaña",
+      "grupo": null,
+      "motivo": "Oct–nov 2026: «bureau veritas o que faz» (ARS 1.509, 1 clic)."
+     },
+     {
+      "texto": "esg",
+      "concordancia": "amplia",
+      "nivel": "campaña",
+      "grupo": null,
+      "motivo": "Oct–nov 2026: «estratégia esg» (ARS 2.129, 1 clic)."
+     },
+     {
+      "texto": "scoring",
+      "concordancia": "amplia",
+      "nivel": "campaña",
+      "grupo": null,
+      "motivo": "Oct–nov 2026: «scoring top 5» (ARS 3.564, 1 clic)."
+     },
+     {
+      "texto": "significado",
+      "concordancia": "amplia",
+      "nivel": "campaña",
+      "grupo": null,
+      "motivo": "Oct–nov 2026: «auditoria smeta significado» (ARS 2.500, 2 clics)."
+     },
+     {
+      "texto": "control union",
+      "concordancia": "frase",
+      "nivel": "campaña",
+      "grupo": null,
+      "motivo": "Oct–nov 2026: «certification control union» (ARS 1.530, 1 clic)."
+     }
+    ],
+    "negativas_decision": "Sí: 9 de campaña con clic pagado en oct–nov y una de marca propia, a confirmar con Search Console antes de cargarla."
+   }
+  },
+  {
+   "clave": "CU:SEM:campana:cu-united-states-organic-competidores-usda-nop-search@2026-12",
+   "marca": "CU",
+   "campana": "CU United States - Organic - Competidores USDA NOP - Search",
+   "grupo": null,
+   "titulo": "CUC USA - Competidores USDA NOP: ARS 185.147 por 11 clics (CPC ARS 16.832), sin impresiones desde el 25 nov; tope de CPC",
+   "detalle": "La campaña nueva de competidores publicó del 11 al 24 nov: 11 clics, ARS 185.147, sin conversiones, a ARS 16.832 por clic, el doble que la campaña principal de USDA NOP (ARS 8.481). Del 25 al 30 nov no tuvo ninguna impresión aunque figura activa. Tres keywords con nivel de calidad 1 se llevaron ARS 88.359 por 5 clics.",
+   "prioridad": "alta",
+   "evidencia": {
+    "ficha": "campana",
+    "campana": "CU United States - Organic - Competidores USDA NOP - Search",
+    "datos_hasta": "4 dic 2026 (estructura); métricas 1 oct – 30 nov 2026",
+    "unidad": "CUC USA",
+    "acciones": [
+     "revisar",
+     "pausa",
+     "negativas"
+    ],
+    "resumen": "Confirmar si se frenó a propósito; si sigue, tope de CPC, pausar las búsquedas de programas estatales y cortar las de sello.",
+    "por_que": "11–24 nov 2026 (11 días con impresiones): 204 impresiones, 11 clics, ARS 185.147, 0 conversiones. El presupuesto subió de ARS 10.000 a ARS 15.000 por día el 13 nov. Con «Maximizar conversiones» y sin conversiones registradas, Google no tiene tope: cada clic costó ARS 16.832 en promedio (USDA NOP principal, nov: ARS 8.481). Keywords con nivel de calidad 1: «wsda organic» ARS 37.538 por 2 clics, «qai organic certification» ARS 29.821 por 1 clic, «qcs organic certification» ARS 21.000 por 2 clics. La búsqueda «certified organic by qai» (14 impresiones, 1 clic, ARS 29.821) es de quien lee una etiqueta, no de quien busca certificadora. Con 11 clics no hay base estadística: son decisiones por intención de búsqueda.",
+    "ya_hecho": "La campaña se activó el 10 nov y el 13 nov se subió el presupuesto. El 24 nov a las 12:07 se editó la configuración de 29 campañas de la cuenta a la vez; el historial de la API no dice qué campo cambió. Desde el 25 nov esta campaña no tiene impresiones.",
+    "pasos": [
+     {
+      "accion": "revisar",
+      "titulo": "Ver por qué no publica desde el 25 nov",
+      "donde": "CU United States - Organic - Competidores USDA NOP - Search › Configuración de la campaña",
+      "detalle": "Figura habilitada y con presupuesto, pero sin impresiones del 25 al 30 nov.",
+      "items": [
+       {
+        "accion": "decidir",
+        "tipo": "texto",
+        "texto": "¿Se frenó a propósito el 24 nov (fecha de finalización o programación de anuncios)?",
+        "destino": "Configuración de la campaña › fechas y programación de anuncios",
+        "prioritario": true,
+        "motivo": "Si fue a propósito: pausar la campaña, para que no figure activa sin publicar, y dejar los otros pasos para cuando se reactive. Si no: mirar Diagnóstico de la campaña y seguir con los pasos 2 a 4."
+       }
+      ]
+     },
+     {
+      "accion": "estructura",
+      "titulo": "Ponerle tope al CPC",
+      "donde": "CU United States - Organic - Competidores USDA NOP - Search › Configuración de la campaña › Ofertas",
+      "detalle": "A confirmar con quien decide la cuenta: es un cambio de estrategia de puja.",
+      "items": [
+       {
+        "accion": "cambiar",
+        "tipo": "texto",
+        "texto": "Estrategia de oferta: «Maximizar clics» con límite de CPC máximo de ARS 8.500",
+        "destino": "Configuración de la campaña › Ofertas",
+        "prioritario": true,
+        "motivo": "ARS 8.500 es el CPC medio de la campaña principal de USDA NOP en nov (ARS 8.481). Hoy esta campaña paga ARS 16.832 por clic. Es lo mismo que se hizo en la campaña de GPFS (Maximizar clics)."
+       }
+      ]
+     },
+     {
+      "accion": "pausa",
+      "titulo": "Pausar las búsquedas de programas estatales y la de peor calidad",
+      "donde": "CU United States - Organic - Competidores USDA NOP - Search › grupos «Comparación regional» y «Comparación»",
+      "detalle": "Las tres tienen nivel de calidad 1.",
+      "items": [
+       {
+        "accion": "pausar",
+        "tipo": "keyword",
+        "texto": "wsda organic",
+        "concordancia": "frase",
+        "destino": "Grupo «Comparación regional»",
+        "motivo": "Nov: ARS 37.538 por 2 clics. WSDA es el programa orgánico del estado de Washington: quien lo busca quiere entrar a ese programa.",
+        "prioritario": true
+       },
+       {
+        "accion": "pausar",
+        "tipo": "keyword",
+        "texto": "qcs organic certification",
+        "concordancia": "frase",
+        "destino": "Grupo «Comparación regional»",
+        "motivo": "Nov: ARS 21.000 por 2 clics. Opcional: decidir según si Florida (QCS) es un mercado que interesa.",
+        "opcional": true
+       },
+       {
+        "accion": "pausar",
+        "tipo": "keyword",
+        "texto": "qai organic certification",
+        "concordancia": "frase",
+        "destino": "Grupo «Comparación»",
+        "motivo": "Nov: ARS 29.821 por 1 clic, y fue la búsqueda de etiqueta «certified organic by qai». Opcional si se carga la negativa del paso 4: QAI ya se compra con «quality assurance international organic».",
+        "opcional": true
+       }
+      ]
+     },
+     {
+      "accion": "negativas",
+      "titulo": "Sumar 1 negativa de campaña",
+      "donde": "CU United States - Organic - Competidores USDA NOP - Search › toda la campaña",
+      "detalle": "Corta las búsquedas de quien lee un sello en un producto.",
+      "items": [
+       {
+        "accion": "agregar",
+        "tipo": "negativa",
+        "texto": "certified organic by",
+        "concordancia": "frase",
+        "destino": "Toda la campaña",
+        "prioritario": true,
+        "motivo": "Nov: «certified organic by qai», 14 impresiones, 1 clic, ARS 29.821."
+       }
+      ]
+     }
+    ],
+    "negativas": [
+     {
+      "texto": "certified organic by",
+      "concordancia": "frase",
+      "nivel": "campaña",
+      "grupo": null,
+      "motivo": "«certified organic by qai»: ARS 29.821 por 1 clic en nov."
+     }
+    ],
+    "negativas_decision": "Sí: una, «certified organic by» en frase. La campaña ya tiene 137 negativas de campaña."
+   }
+  },
+  {
+   "clave": "CU:SEM:campana:cu-united-states-organic-usda-nop-search@2026-12",
+   "marca": "CU",
+   "campana": "CU United States - Organic - USDA NOP - Search",
+   "grupo": null,
+   "titulo": "CUC USA - Organic USDA NOP: 6 negativas nuevas (ARS 47.107 en oct–nov por 6 clics fuera de tema)",
+   "detalle": "Con un CPC medio de ARS 8.481 en nov, cada clic fuera de tema pesa. En oct–nov entraron 6 clics por ARS 47.107 de búsquedas del registro del USDA («national organic integrity database»), del sitio de Regenerative Organic, de OMRI y de otras certificadoras. Seis negativas las cortan. La conversión de nov vino por «nop id», que no se toca.",
+   "prioridad": "media",
+   "evidencia": {
+    "ficha": "campana",
+    "campana": "CU United States - Organic - USDA NOP - Search",
+    "datos_hasta": "4 dic 2026 (estructura); métricas 1 oct – 30 nov 2026",
+    "unidad": "CUC USA",
+    "acciones": [
+     "negativas"
+    ],
+    "resumen": "Seis negativas de campaña para dejar de pagar clics de ARS 7.851 en promedio en búsquedas que no son de quien quiere certificarse.",
+    "por_que": "Nov 2026: 42 clics, ARS 356.216, 1 conversión. Oct: 52 clics, ARS 452.389, 0 conversiones. Solo el 32% del gasto de nov tiene término de búsqueda visible, así que lo que se ve es una muestra. Las 6 negativas cubren ARS 47.107 y 6 clics visibles de oct–nov.",
+    "ya_hecho": "La tarjeta anterior de esta campaña está hecha (13 de 17 ítems aplicados): «qcs», «qai», «onecert», «one cert» y «mister specialties» ya son negativas. Estas seis son búsquedas nuevas.",
+    "pasos": [
+     {
+      "accion": "negativas",
+      "titulo": "Sumar 6 negativas de campaña",
+      "donde": "CU United States - Organic - USDA NOP - Search › toda la campaña",
+      "detalle": "Todas con clic pagado en octubre o noviembre.",
+      "items": [
+       {
+        "accion": "agregar",
+        "tipo": "negativa",
+        "texto": "integrity database",
+        "concordancia": "frase",
+        "destino": "Toda la campaña",
+        "motivo": "Oct–nov 2026: «national organic integrity database» (ARS 11.564, 1 clic); en total 4 búsquedas, ARS 11.564 y 1 clic. Es la base pública del USDA: quien la busca quiere consultar un certificado.",
+        "prioritario": true
+       },
+       {
+        "accion": "agregar",
+        "tipo": "negativa",
+        "texto": "regenorganic",
+        "concordancia": "amplia",
+        "destino": "Toda la campaña",
+        "motivo": "Oct–nov 2026: «regenorganic org» (ARS 11.341, 1 clic). Es el sitio de Regenerative Organic Certified.",
+        "prioritario": true
+       },
+       {
+        "accion": "agregar",
+        "tipo": "negativa",
+        "texto": "omri",
+        "concordancia": "amplia",
+        "destino": "Toda la campaña",
+        "motivo": "Oct–nov 2026: «omri certification requirements» (ARS 8.458, 1 clic); en total 5 búsquedas, ARS 8.458 y 1 clic. OMRI lista insumos, no certifica operaciones.",
+        "prioritario": true
+       },
+       {
+        "accion": "agregar",
+        "tipo": "negativa",
+        "texto": "nics",
+        "concordancia": "amplia",
+        "destino": "Toda la campaña",
+        "motivo": "Oct–nov 2026: «nics certified organic» (ARS 7.684, 1 clic). Otra certificadora.",
+        "prioritario": true
+       },
+       {
+        "accion": "agregar",
+        "tipo": "negativa",
+        "texto": "ceres",
+        "concordancia": "amplia",
+        "destino": "Toda la campaña",
+        "motivo": "Oct–nov 2026: «ceres organic certification» (ARS 5.667, 1 clic); en total 3 búsquedas, ARS 5.667 y 1 clic. Otra certificadora.",
+        "prioritario": true
+       },
+       {
+        "accion": "agregar",
+        "tipo": "negativa",
+        "texto": "iso",
+        "concordancia": "amplia",
+        "destino": "Toda la campaña",
+        "motivo": "Oct–nov 2026: «iso 33407» (ARS 2.393, 1 clic). Una norma ISO, sin relación con el orgánico.",
+        "prioritario": true
+       }
+      ]
+     }
+    ],
+    "negativas": [
+     {
+      "texto": "integrity database",
+      "concordancia": "frase",
+      "nivel": "campaña",
+      "grupo": null,
+      "motivo": "Oct–nov 2026: «national organic integrity database» (ARS 11.564, 1 clic)."
+     },
+     {
+      "texto": "regenorganic",
+      "concordancia": "amplia",
+      "nivel": "campaña",
+      "grupo": null,
+      "motivo": "Oct–nov 2026: «regenorganic org» (ARS 11.341, 1 clic)."
+     },
+     {
+      "texto": "omri",
+      "concordancia": "amplia",
+      "nivel": "campaña",
+      "grupo": null,
+      "motivo": "Oct–nov 2026: «omri certification requirements» (ARS 8.458, 1 clic)."
+     },
+     {
+      "texto": "nics",
+      "concordancia": "amplia",
+      "nivel": "campaña",
+      "grupo": null,
+      "motivo": "Oct–nov 2026: «nics certified organic» (ARS 7.684, 1 clic)."
+     },
+     {
+      "texto": "ceres",
+      "concordancia": "amplia",
+      "nivel": "campaña",
+      "grupo": null,
+      "motivo": "Oct–nov 2026: «ceres organic certification» (ARS 5.667, 1 clic)."
+     },
+     {
+      "texto": "iso",
+      "concordancia": "amplia",
+      "nivel": "campaña",
+      "grupo": null,
+      "motivo": "Oct–nov 2026: «iso 33407» (ARS 2.393, 1 clic)."
+     }
+    ],
+    "negativas_decision": "Sí: 6 de campaña. No se negativiza «nop id» (dio la conversión de nov) ni «how to get organic certified» (es quien quiere certificarse)."
+   }
+  },
+  {
+   "clave": "PS:SEM:campana:ps-argentina-bioenergia-biocombustibles-search@2026-12",
+   "marca": "PS",
+   "campana": "PS Argentina - Bioenergia / Biocombustibles - Search",
+   "grupo": null,
+   "titulo": "PS Argentina - Bioenergía: «bioenergia sostenible» (frase) se lleva el 100% del gasto (ARS 123.444 en oct–nov); pausarla y sumar 9 negativas",
+   "detalle": "Toda la campaña es una sola keyword: «bioenergia sostenible» en frase gastó ARS 69.337 en oct y ARS 54.107 en nov, sin conversiones, y lo que trae es «energia biomasa», «biogas», «plantas de biogás en argentina». Es lo que el equipo anticipó al descartar la pausa en noviembre («pausar quien se esté llevando todo el presupuesto»). Los otros tres grupos (Biocombustibles, ISCC RED, Trazabilidad) no tuvieron ni un clic.",
+   "prioridad": "alta",
+   "evidencia": {
+    "ficha": "campana",
+    "campana": "PS Argentina - Bioenergia / Biocombustibles - Search",
+    "datos_hasta": "4 dic 2026 (estructura); métricas 1 oct – 30 nov 2026",
+    "unidad": "Argentina",
+    "acciones": [
+     "pausa",
+     "negativas",
+     "revisar"
+    ],
+    "resumen": "Pausar la keyword que se lleva todo y cortar biogás y energía; después, decidir qué hacer con una campaña que casi no va a tener búsquedas.",
+    "por_que": "Oct 2026: 47 clics, ARS 69.337. Nov 2026: 43 clics, ARS 54.107. 0 conversiones. El 100% por «bioenergia sostenible» (frase). Las 9 negativas cubren ARS 58.934 y 42 clics visibles de oct–nov (solo el 53% del gasto tiene término visible). De las 30 keywords activas, 26 figuran con «poco volumen de búsquedas»: al pausar esta, la campaña va a gastar muy poco.",
+    "ya_hecho": "La tarjeta de septiembre que proponía pausar Bioenergía y CeSu se descartó en noviembre: no se pausa, se segmenta o se pausa lo que se lleve todo el presupuesto. En la campaña no hubo cambios de keywords ni de negativas; el 19 nov se editó la configuración.",
+    "pasos": [
+     {
+      "accion": "pausa",
+      "titulo": "Pausar «bioenergia sostenible» en frase",
+      "donde": "PS Argentina - Bioenergia / Biocombustibles - Search › grupo «Bioenergia»",
+      "detalle": "La exacta del mismo texto queda activa: no gastó en oct ni nov.",
+      "items": [
+       {
+        "accion": "pausar",
+        "tipo": "keyword",
+        "texto": "bioenergia sostenible",
+        "concordancia": "frase",
+        "destino": "Grupo «Bioenergia»",
+        "motivo": "Oct: ARS 69.337 y 47 clics; nov: ARS 54.107 y 43 clics. Es el 100% del gasto de la campaña.",
+        "prioritario": true
+       }
+      ]
+     },
+     {
+      "accion": "negativas",
+      "titulo": "Sumar 9 negativas de campaña",
+      "donde": "PS Argentina - Bioenergia / Biocombustibles - Search › toda la campaña",
+      "detalle": "Para que esas búsquedas no vuelvan por la exacta ni por los otros grupos. No se negativiza «biomasa»: «certificacion biomasa» y «trazabilidad biomasa» son keywords de la campaña.",
+      "items": [
+       {
+        "accion": "agregar",
+        "tipo": "negativa",
+        "texto": "energia",
+        "concordancia": "amplia",
+        "destino": "Toda la campaña",
+        "motivo": "Oct–nov 2026: «energia biomasa» (ARS 8.481, 8 clics); «biomasa energia» (ARS 2.025, 2 clics); en total 38 búsquedas, ARS 14.567 y 14 clics. «Energía de biomasa» es la búsqueda de quien estudia o compra energía, no de quien necesita demostrar sostenibilidad de un biocombustible.",
+        "prioritario": true
+       },
+       {
+        "accion": "agregar",
+        "tipo": "negativa",
+        "texto": "energía",
+        "concordancia": "amplia",
+        "destino": "Toda la campaña",
+        "motivo": "Oct–nov 2026: «energía biomasa» (ARS 6.507, 5 clics); «energía de biomasa» (ARS 3.300, 3 clics); en total 26 búsquedas, ARS 14.976 y 13 clics. La misma, con tilde: la negativa sin tilde no la cubre.",
+        "prioritario": true
+       },
+       {
+        "accion": "agregar",
+        "tipo": "negativa",
+        "texto": "biogas",
+        "concordancia": "amplia",
+        "destino": "Toda la campaña",
+        "motivo": "Oct–nov 2026: «biogas» (ARS 8.131, 4 clics); «biomasa y biogas» (ARS 3.438, 1 clic); en total 59 búsquedas, ARS 13.940 y 8 clics. Biogás: plantas, beneficios, ventajas.",
+        "prioritario": true
+       },
+       {
+        "accion": "agregar",
+        "tipo": "negativa",
+        "texto": "biogás",
+        "concordancia": "amplia",
+        "destino": "Toda la campaña",
+        "motivo": "Oct–nov 2026: «plantas de biogás en argentina» (ARS 4.518, 2 clics); «biomasa y biogás» (ARS 2.479, 1 clic); en total 18 búsquedas, ARS 9.719 y 5 clics. La misma, con tilde.",
+        "prioritario": true
+       },
+       {
+        "accion": "agregar",
+        "tipo": "negativa",
+        "texto": "planta",
+        "concordancia": "amplia",
+        "destino": "Toda la campaña",
+        "motivo": "Oct–nov 2026: «planta de biomasa» (ARS 1.536, 1 clic); en total 8 búsquedas, ARS 1.536 y 1 clic. Plantas de biomasa."
+       },
+       {
+        "accion": "agregar",
+        "tipo": "negativa",
+        "texto": "plantas",
+        "concordancia": "amplia",
+        "destino": "Toda la campaña",
+        "motivo": "Oct–nov 2026: «plantas de biogás en argentina» (ARS 4.518, 2 clics); en total 6 búsquedas, ARS 4.518 y 2 clics. Plantas de biogás.",
+        "prioritario": true
+       },
+       {
+        "accion": "agregar",
+        "tipo": "negativa",
+        "texto": "biodigestor",
+        "concordancia": "amplia",
+        "destino": "Toda la campaña",
+        "motivo": "Oct–nov 2026: «biodigestor energético» (ARS 2.956, 1 clic); en total 13 búsquedas, ARS 2.956 y 1 clic. Equipamiento.",
+        "prioritario": true
+       },
+       {
+        "accion": "agregar",
+        "tipo": "negativa",
+        "texto": "enerfree",
+        "concordancia": "amplia",
+        "destino": "Toda la campaña",
+        "motivo": "Oct–nov 2026: «enerfree» (ARS 1.780, 1 clic). Es una empresa."
+       },
+       {
+        "accion": "agregar",
+        "tipo": "negativa",
+        "texto": "biodes",
+        "concordancia": "amplia",
+        "destino": "Toda la campaña",
+        "motivo": "Oct–nov 2026: «biodes» (ARS 1.828, 1 clic). Es una empresa."
+       }
+      ]
+     },
+     {
+      "accion": "revisar",
+      "titulo": "A los 14 días: decidir el destino de la campaña",
+      "donde": "PS Argentina - Bioenergia / Biocombustibles - Search › la campaña",
+      "detalle": "Con la frase pausada quedan keywords muy específicas («ISCC mass balance», «certificacion ISCC biocombustibles», «RED II biocombustibles») que casi no tienen búsquedas en Argentina.",
+      "items": [
+       {
+        "accion": "decidir",
+        "tipo": "texto",
+        "texto": "¿La campaña tuvo impresiones en los 14 días siguientes a la pausa?",
+        "destino": "La campaña",
+        "motivo": "Si no llega a 100 impresiones: pausar la campaña y pasar su presupuesto (ARS 2.268 por día) a otra de Peterson. Si las tiene: dejarla y mirar los términos de búsqueda. Qué unidad de Peterson toma esa decisión no sale de estos datos."
+       }
+      ]
+     }
+    ],
+    "negativas": [
+     {
+      "texto": "energia",
+      "concordancia": "amplia",
+      "nivel": "campaña",
+      "grupo": null,
+      "motivo": "Oct–nov 2026: «energia biomasa» (ARS 8.481, 8 clics)."
+     },
+     {
+      "texto": "energía",
+      "concordancia": "amplia",
+      "nivel": "campaña",
+      "grupo": null,
+      "motivo": "Oct–nov 2026: «energía biomasa» (ARS 6.507, 5 clics)."
+     },
+     {
+      "texto": "biogas",
+      "concordancia": "amplia",
+      "nivel": "campaña",
+      "grupo": null,
+      "motivo": "Oct–nov 2026: «biogas» (ARS 8.131, 4 clics)."
+     },
+     {
+      "texto": "biogás",
+      "concordancia": "amplia",
+      "nivel": "campaña",
+      "grupo": null,
+      "motivo": "Oct–nov 2026: «plantas de biogás en argentina» (ARS 4.518, 2 clics)."
+     },
+     {
+      "texto": "planta",
+      "concordancia": "amplia",
+      "nivel": "campaña",
+      "grupo": null,
+      "motivo": "Oct–nov 2026: «planta de biomasa» (ARS 1.536, 1 clic)."
+     },
+     {
+      "texto": "plantas",
+      "concordancia": "amplia",
+      "nivel": "campaña",
+      "grupo": null,
+      "motivo": "Oct–nov 2026: «plantas de biogás en argentina» (ARS 4.518, 2 clics)."
+     },
+     {
+      "texto": "biodigestor",
+      "concordancia": "amplia",
+      "nivel": "campaña",
+      "grupo": null,
+      "motivo": "Oct–nov 2026: «biodigestor energético» (ARS 2.956, 1 clic)."
+     },
+     {
+      "texto": "enerfree",
+      "concordancia": "amplia",
+      "nivel": "campaña",
+      "grupo": null,
+      "motivo": "Oct–nov 2026: «enerfree» (ARS 1.780, 1 clic)."
+     },
+     {
+      "texto": "biodes",
+      "concordancia": "amplia",
+      "nivel": "campaña",
+      "grupo": null,
+      "motivo": "Oct–nov 2026: «biodes» (ARS 1.828, 1 clic)."
+     }
+    ],
+    "negativas_decision": "Sí: 9 de campaña. «biomasa» no, porque la campaña compra «certificacion biomasa», «trazabilidad biomasa» y «cadena de custodia biomasa»."
+   }
+  },
+  {
+   "clave": "PS:SEM:campana:ps-argentina-cesu-preparacion-para-certificaciones-search@2026-12",
+   "marca": "PS",
+   "campana": "PS Argentina - CeSu - Preparacion para certificaciones - Search",
+   "grupo": null,
+   "titulo": "PS Argentina - CeSu: «auditoria interna certificaciones» se lleva el 95% (ARS 79.770 en oct–nov); pausarla y sumar 6 negativas",
+   "detalle": "La keyword «auditoria interna certificaciones» (frase y exacta) gastó ARS 79.770 de los ARS 84.145 de oct–nov, sin conversiones, a ARS 3.799 por clic. Lo que trae: «auditor interno certificado», «certificación cia auditoría», «auditoria interna diplomado», «cursos auditor interno iso 9001». Es gente que busca formarse como auditor interno, no empresas que se preparan para certificar.",
+   "prioridad": "alta",
+   "evidencia": {
+    "ficha": "campana",
+    "campana": "PS Argentina - CeSu - Preparacion para certificaciones - Search",
+    "datos_hasta": "4 dic 2026 (estructura); métricas 1 oct – 30 nov 2026",
+    "unidad": "Argentina",
+    "acciones": [
+     "pausa",
+     "negativas",
+     "revisar"
+    ],
+    "resumen": "Pausar la keyword de auditoría interna y cortar cursos y credenciales de auditor; después, decidir el destino de la campaña.",
+    "por_que": "Oct 2026: 15 clics, ARS 53.695. Nov 2026: 7 clics, ARS 30.450. 0 conversiones. «auditoria interna certificaciones»: frase ARS 49.320 en oct y ARS 26.076 en nov; exacta ARS 4.375 en oct. Las 6 negativas cubren ARS 33.717 y 8 clics visibles de oct–nov. De las 39 keywords activas, 36 figuran con «poco volumen de búsquedas»: sin esta, la campaña va a gastar muy poco.",
+    "ya_hecho": "La tarjeta de septiembre que proponía pausar Bioenergía y CeSu se descartó en noviembre: no se pausa, se segmenta o se pausa lo que se lleve todo el presupuesto. Sin cambios de keywords ni de negativas; el 19 nov se editó la configuración.",
+    "pasos": [
+     {
+      "accion": "pausa",
+      "titulo": "Pausar «auditoria interna certificaciones» en frase y en exacta",
+      "donde": "PS Argentina - CeSu - Preparacion para certificaciones - Search › grupo «Gap analysis»",
+      "detalle": "Las otras tres keywords del grupo («gap analysis certificaciones», «revision documental certificacion», «diagnostico para certificacion») quedan activas.",
+      "items": [
+       {
+        "accion": "pausar",
+        "tipo": "keyword",
+        "texto": "auditoria interna certificaciones",
+        "concordancia": "frase",
+        "destino": "Grupo «Gap analysis»",
+        "motivo": "Oct: ARS 49.320 y 14 clics; nov: ARS 26.076 y 6 clics.",
+        "prioritario": true
+       },
+       {
+        "accion": "pausar",
+        "tipo": "keyword",
+        "texto": "auditoria interna certificaciones",
+        "concordancia": "exacta",
+        "destino": "Grupo «Gap analysis»",
+        "motivo": "Oct: ARS 4.375 por 1 clic; por variantes cercanas toma las mismas búsquedas.",
+        "prioritario": true
+       }
+      ]
+     },
+     {
+      "accion": "negativas",
+      "titulo": "Sumar 6 negativas de campaña",
+      "donde": "PS Argentina - CeSu - Preparacion para certificaciones - Search › toda la campaña",
+      "detalle": "Para que no vuelvan por «preparacion para certificaciones» ni por los otros grupos.",
+      "items": [
+       {
+        "accion": "agregar",
+        "tipo": "negativa",
+        "texto": "auditor interno",
+        "concordancia": "frase",
+        "destino": "Toda la campaña",
+        "motivo": "Oct–nov 2026: «auditor interno certificado» (ARS 8.879, 2 clics); «cursos auditor interno iso 9001» (ARS 3.571, 1 clic); en total 35 búsquedas, ARS 15.986 y 4 clics. Es quien busca formarse o certificarse como auditor interno, no una empresa que se prepara para una certificación.",
+        "prioritario": true
+       },
+       {
+        "accion": "agregar",
+        "tipo": "negativa",
+        "texto": "diplomado",
+        "concordancia": "amplia",
+        "destino": "Toda la campaña",
+        "motivo": "Oct–nov 2026: «auditoria interna diplomado» (ARS 4.398, 1 clic). Formación.",
+        "prioritario": true
+       },
+       {
+        "accion": "agregar",
+        "tipo": "negativa",
+        "texto": "sena",
+        "concordancia": "amplia",
+        "destino": "Toda la campaña",
+        "motivo": "Oct–nov 2026: «auditoria interna de calidad ntc iso 9001 sena» (ARS 4.445, 1 clic). Cursos del SENA (Colombia).",
+        "prioritario": true
+       },
+       {
+        "accion": "agregar",
+        "tipo": "negativa",
+        "texto": "cia",
+        "concordancia": "amplia",
+        "destino": "Toda la campaña",
+        "motivo": "Oct–nov 2026: «certificación cia auditoría» (ARS 4.491, 1 clic); en total 6 búsquedas, ARS 4.491 y 1 clic. «Certificación CIA» es una credencial personal de auditor interno.",
+        "prioritario": true
+       },
+       {
+        "accion": "agregar",
+        "tipo": "negativa",
+        "texto": "coso",
+        "concordancia": "amplia",
+        "destino": "Toda la campaña",
+        "motivo": "Oct–nov 2026: «certificado coso» (ARS 4.396, 1 clic). Marco de control interno contable, sin relación.",
+        "prioritario": true
+       },
+       {
+        "accion": "agregar",
+        "tipo": "negativa",
+        "texto": "cursos",
+        "concordancia": "amplia",
+        "destino": "Toda la campaña",
+        "motivo": "Oct–nov 2026: «cursos auditor interno iso 9001» (ARS 3.571, 1 clic). «curso» ya es negativa, pero no cubre el plural.",
+        "prioritario": true
+       }
+      ]
+     },
+     {
+      "accion": "revisar",
+      "titulo": "A los 14 días: decidir el destino de la campaña",
+      "donde": "PS Argentina - CeSu - Preparacion para certificaciones - Search › la campaña",
+      "detalle": "Quedan keywords muy específicas («preparacion auditoria ISCC», «consultoria 2BSvs», «preparacion FSA») con pocas búsquedas en Argentina.",
+      "items": [
+       {
+        "accion": "decidir",
+        "tipo": "texto",
+        "texto": "¿La campaña tuvo impresiones en los 14 días siguientes a la pausa?",
+        "destino": "La campaña",
+        "motivo": "Si no llega a 100 impresiones: pausar la campaña y pasar su presupuesto (ARS 2.268 por día) a otra de Peterson. Si las tiene: dejarla y mirar los términos de búsqueda."
+       }
+      ]
+     }
+    ],
+    "negativas": [
+     {
+      "texto": "auditor interno",
+      "concordancia": "frase",
+      "nivel": "campaña",
+      "grupo": null,
+      "motivo": "Oct–nov 2026: «auditor interno certificado» (ARS 8.879, 2 clics)."
+     },
+     {
+      "texto": "diplomado",
+      "concordancia": "amplia",
+      "nivel": "campaña",
+      "grupo": null,
+      "motivo": "Oct–nov 2026: «auditoria interna diplomado» (ARS 4.398, 1 clic)."
+     },
+     {
+      "texto": "sena",
+      "concordancia": "amplia",
+      "nivel": "campaña",
+      "grupo": null,
+      "motivo": "Oct–nov 2026: «auditoria interna de calidad ntc iso 9001 sena» (ARS 4.445, 1 clic)."
+     },
+     {
+      "texto": "cia",
+      "concordancia": "amplia",
+      "nivel": "campaña",
+      "grupo": null,
+      "motivo": "Oct–nov 2026: «certificación cia auditoría» (ARS 4.491, 1 clic)."
+     },
+     {
+      "texto": "coso",
+      "concordancia": "amplia",
+      "nivel": "campaña",
+      "grupo": null,
+      "motivo": "Oct–nov 2026: «certificado coso» (ARS 4.396, 1 clic)."
+     },
+     {
+      "texto": "cursos",
+      "concordancia": "amplia",
+      "nivel": "campaña",
+      "grupo": null,
+      "motivo": "Oct–nov 2026: «cursos auditor interno iso 9001» (ARS 3.571, 1 clic)."
+     }
+    ],
+    "negativas_decision": "Sí: 6 de campaña, todas de formación o credenciales de auditor. No se negativiza «9001» ni «iram»: solo aparecen dentro de búsquedas que «auditor interno» o «sena» ya cortan."
+   }
+  }
+ ],
+ "ajustes": [
+  {
+   "clave": "CU:SEM:anuncio:cu-espana-bioenergia:iscc",
+   "titulo": "CU España - Bioenergia: abrir el grupo ISCC PLUS y cambiar «iscc certificate» (calidad 1, 80% del gasto de nov) por exactas",
+   "detalle": "El anuncio id 817970230787 volvió a estar aprobado y la campaña publica: ese paso quedó resuelto. Sigue pendiente todo lo demás. La amplia «iscc certificate» (nivel de calidad 1) se llevó ARS 45.954 de los ARS 57.636 de noviembre (80%), sin conversiones. Separar ISCC PLUS en su grupo con su página, reemplazar la amplia por exactas, sumar las negativas de navegación y sacar «prepara tu certificación» del anuncio.",
+   "evidencia": {
+    "resumen": "Separar ISCC EU de ISCC PLUS, cada uno con su página, y dejar de comprar «iscc certificate» en amplia.",
+    "por_que": "Nov 2026: 35 clics, ARS 57.636, 0 conversiones; «iscc certificate» (amplia, nivel de calidad 1) ARS 45.954 y 27 clics (80%). 1 sep – 20 oct 2026: 55 clics, ARS 109.750 y 2 conversiones (las dos por la keyword «iscc plus»); «iscc certificate» ARS 66.186 sin conversiones. Todas las búsquedas van a la página de ISCC EU, pero en orgánico la página de ISCC PLUS tiene 3.813 impresiones y la de ISCC EU 1.460 (Search Console, 3 mar – 14 sep 2026).",
+    "ya_hecho": "Al 4 dic 2026 no se aplicó nada de keywords, negativas ni anuncio. Lo único que cambió es que el anuncio volvió a figurar aprobado.",
+    "pasos": [
+     {
+      "accion": "revisar",
+      "titulo": "Resuelto: el anuncio volvió a estar aprobado",
+      "donde": "CU España - Bioenergia - Search › grupo «ISCC» · anuncio id 817970230787",
+      "detalle": "En la estructura del 4 dic 2026 el anuncio id 817970230787 figura aprobado y la campaña publicó en noviembre. No hay nada que hacer en este paso: seguir con el 2."
+     },
+     {
+      "donde": "CU España - Bioenergia - Search › grupo nuevo «ISCC PLUS»",
+      "items": [
+       {
+        "tipo": "grupo",
+        "texto": "ISCC PLUS",
+        "accion": "crear",
+        "motivo": "URL final: https://espana.controlunion.com/programa-de-certificacion/iscc-plus/ (bioplásticos, residuos plásticos, químicos, alimentos y piensos). En Search Console tiene 3.813 impresiones del 3 mar al 14 sep 2026, contra 1.460 de la página de ISCC EU.",
+        "destino": "La campaña",
+        "prioritario": true
+       },
+       {
+        "tipo": "keyword",
+        "texto": "iscc plus",
+        "accion": "agregar",
+        "motivo": "«iscc plus»: 41 impresiones, 5 clics, ARS 11.721 en el período; en orgánico 444 impresiones desde España, posición 7,6.",
+        "destino": "Grupo «ISCC PLUS»",
+        "prioritario": true,
+        "concordancia": "exacta"
+       },
+       {
+        "tipo": "keyword",
+        "texto": "iscc plus",
+        "accion": "agregar",
+        "motivo": "Cubre «iscc plus certificacion» (9), «iscc plus certification» (4) e «iscc plus mass balance». Reemplaza a la amplia, que hizo las 2 conversiones de la campaña (103 impresiones, 8 clics, ARS 19.355).",
+        "destino": "Grupo «ISCC PLUS»",
+        "prioritario": true,
+        "concordancia": "frase"
+       },
+       {
+        "tipo": "keyword",
+        "texto": "certificacion iscc plus",
+        "accion": "agregar",
+        "motivo": "«certificación iscc plus»: 5 impresiones pagas; 34 orgánicas en posición 3,7.",
+        "destino": "Grupo «ISCC PLUS»",
+        "prioritario": true,
+        "concordancia": "exacta"
+       },
+       {
+        "tipo": "keyword",
+        "texto": "iscc plus",
+        "accion": "pausar",
+        "motivo": "Se reemplaza por la exacta y la frase del grupo nuevo (una keyword no se mueve de grupo: se crea la nueva y se pausa la vieja).",
+        "destino": "Grupo «ISCC»",
+        "prioritario": true,
+        "concordancia": "amplia"
+       },
+       {
+        "tipo": "keyword",
+        "texto": "iscc plus certificacion",
+        "accion": "pausar",
+        "motivo": "35 impresiones, 0 clics: pasa a cubrirla la frase del grupo nuevo.",
+        "destino": "Grupo «ISCC»",
+        "prioritario": true,
+        "concordancia": "exacta"
+       },
+       {
+        "tipo": "keyword",
+        "texto": "iscc plus certificacion",
+        "accion": "pausar",
+        "motivo": "0 impresiones: la cubre la frase del grupo nuevo.",
+        "destino": "Grupo «ISCC»",
+        "prioritario": true,
+        "concordancia": "frase"
+       },
+       {
+        "tipo": "titulo",
+        "texto": "Certificación ISCC PLUS",
+        "accion": "agregar",
+        "motivo": "Repite la búsqueda («iscc plus», ARS 11.721).",
+        "destino": "Anuncio nuevo · grupo «ISCC PLUS»",
+        "prioritario": true
+       },
+       {
+        "tipo": "titulo",
+        "texto": "Certificado ISCC PLUS",
+        "accion": "agregar",
+        "motivo": "Variante con «certificado».",
+        "destino": "Anuncio nuevo · grupo «ISCC PLUS»",
+        "prioritario": true
+       },
+       {
+        "tipo": "titulo",
+        "texto": "Certificamos ISCC PLUS",
+        "accion": "agregar",
+        "motivo": "El verbo de Control Union.",
+        "destino": "Anuncio nuevo · grupo «ISCC PLUS»",
+        "opcional": true
+       },
+       {
+        "tipo": "titulo",
+        "texto": "ISCC PLUS Balance de Masas",
+        "accion": "agregar",
+        "motivo": "«iscc plus mass balance» en términos pagos.",
+        "destino": "Anuncio nuevo · grupo «ISCC PLUS»",
+        "opcional": true
+       },
+       {
+        "tipo": "titulo",
+        "texto": "ISCC PLUS Plásticos y Químicos",
+        "accion": "agregar",
+        "motivo": "Los mercados que nombra la página; «envase iscc plus» tiene 64 impresiones orgánicas.",
+        "destino": "Anuncio nuevo · grupo «ISCC PLUS»",
+        "opcional": true
+       },
+       {
+        "tipo": "titulo",
+        "texto": "Organismo Certificador",
+        "accion": "agregar",
+        "motivo": "Dice qué es Control Union.",
+        "destino": "Anuncio nuevo · grupo «ISCC PLUS»",
+        "opcional": true
+       },
+       {
+        "tipo": "titulo",
+        "texto": "Control Union España",
+        "accion": "agregar",
+        "motivo": "Marca.",
+        "destino": "Anuncio nuevo · grupo «ISCC PLUS»",
+        "opcional": true
+       },
+       {
+        "tipo": "descripcion",
+        "texto": "Certificamos ISCC PLUS para bioplásticos, residuos plásticos y químicos circulares.",
+        "accion": "agregar",
+        "motivo": "Alcance tal como lo describe la página de ISCC PLUS.",
+        "destino": "Anuncio nuevo · grupo «ISCC PLUS»",
+        "prioritario": true
+       },
+       {
+        "tipo": "descripcion",
+        "texto": "ISCC PLUS con balance de masas: trazabilidad de la materia prima a tu producto.",
+        "accion": "agregar",
+        "motivo": "El argumento técnico por el que se pide.",
+        "destino": "Anuncio nuevo · grupo «ISCC PLUS»",
+        "prioritario": true
+       },
+       {
+        "tipo": "descripcion",
+        "texto": "Más de 100 años certificando. Presencia en más de 80 países.",
+        "accion": "agregar",
+        "motivo": "Respaldo.",
+        "destino": "Anuncio nuevo · grupo «ISCC PLUS»",
+        "opcional": true
+       }
+      ],
+      "accion": "estructura",
+      "titulo": "Crear el grupo «ISCC PLUS»",
+      "detalle": "ISCC PLUS tiene su página y es la que más se ve en orgánico; hoy sus búsquedas llegan a la página de ISCC EU. Las 2 conversiones de la campaña vinieron por la keyword «iscc plus». Crear el grupo con URL final https://espana.controlunion.com/programa-de-certificacion/iscc-plus/, cargarle las 3 keywords y el anuncio, y pausar en el grupo «ISCC» las 3 keywords de PLUS."
+     },
+     {
+      "donde": "CU España - Bioenergia - Search › grupo «ISCC»",
+      "items": [
+       {
+        "tipo": "keyword",
+        "texto": "iscc certificate",
+        "accion": "pausar",
+        "motivo": "Nivel de calidad 1. 352 impresiones, 33 clics, ARS 66.186 (60% de la campaña), 0 conversiones. Términos: «iscc» (18 clics, ARS 35.624), «iscc certificates» (6 clics, ARS 10.519), «iscc database» (ARS 3.782), «iscc system» (ARS 2.122), «iscc certification bodies» (ARS 1.839).",
+        "destino": "Grupo «ISCC»",
+        "prioritario": true,
+        "concordancia": "amplia"
+       },
+       {
+        "tipo": "keyword",
+        "texto": "iscc",
+        "accion": "agregar",
+        "motivo": "Era el término principal de la amplia (135 impresiones, 18 clics, ARS 35.624). En exacta se sigue comprando sin las variantes; en orgánico, 1.876 impresiones desde España, posición 7,2.",
+        "destino": "Grupo «ISCC»",
+        "prioritario": true,
+        "concordancia": "exacta"
+       },
+       {
+        "tipo": "keyword",
+        "texto": "certificado iscc",
+        "accion": "agregar",
+        "motivo": "26 impresiones y 1 clic (ARS 1.961) entrando por tres keywords; 78 orgánicas, posición 10,1.",
+        "destino": "Grupo «ISCC»",
+        "prioritario": true,
+        "concordancia": "exacta"
+       },
+       {
+        "tipo": "keyword",
+        "texto": "iscc eu",
+        "accion": "agregar",
+        "motivo": "«iscc eu»: 10 impresiones, 1 clic (ARS 1.850); 161 orgánicas, posición 8,3. Es la norma de la página de destino.",
+        "destino": "Grupo «ISCC»",
+        "opcional": true,
+        "concordancia": "exacta"
+       },
+       {
+        "tipo": "keyword",
+        "texto": "iscc certification",
+        "accion": "agregar",
+        "motivo": "4 impresiones, 1 clic (ARS 2.731).",
+        "destino": "Grupo «ISCC»",
+        "opcional": true,
+        "concordancia": "exacta"
+       }
+      ],
+      "accion": "pausa",
+      "titulo": "Cambiar «iscc certificate» (amplia, calidad 1) por exactas",
+      "detalle": "La amplia «iscc certificate» tiene nivel de calidad 1 y se lleva el 60% del gasto sin conversiones; trae sobre todo «iscc» a secas y búsquedas del registro de certificados. Se compran en exacta las búsquedas que valen."
+     },
+     {
+      "donde": "CU España - Bioenergia - Search › toda la campaña (9) y grupo «ISCC» (1)",
+      "items": [
+       {
+        "tipo": "negativa",
+        "texto": "que es",
+        "accion": "agregar",
+        "motivo": "«iscc que es» (11 impresiones), «que es iscc» (9).",
+        "destino": "Toda la campaña",
+        "prioritario": true,
+        "concordancia": "frase"
+       },
+       {
+        "tipo": "negativa",
+        "texto": "database",
+        "accion": "agregar",
+        "motivo": "«iscc database»: 1 clic, ARS 3.782. Buscan el registro de certificados de ISCC.",
+        "destino": "Toda la campaña",
+        "prioritario": true,
+        "concordancia": "amplia"
+       },
+       {
+        "tipo": "negativa",
+        "texto": "system",
+        "accion": "agregar",
+        "motivo": "«iscc system» (1 clic, ARS 2.122), «iscc system gmbh» (4), «www iscc system org»: es el dueño del esquema.",
+        "destino": "Toda la campaña",
+        "prioritario": true,
+        "concordancia": "amplia"
+       },
+       {
+        "tipo": "negativa",
+        "texto": "hub",
+        "accion": "agregar",
+        "motivo": "«iscc hub» (7 impresiones): plataforma de ISCC.",
+        "destino": "Toda la campaña",
+        "prioritario": true,
+        "concordancia": "amplia"
+       },
+       {
+        "tipo": "negativa",
+        "texto": "website",
+        "accion": "agregar",
+        "motivo": "«iscc website» (3 impresiones).",
+        "destino": "Toda la campaña",
+        "prioritario": true,
+        "concordancia": "amplia"
+       },
+       {
+        "tipo": "negativa",
+        "texto": "valid",
+        "accion": "agregar",
+        "motivo": "«iscc valid certificates» (3 impresiones): consulta de certificados vigentes.",
+        "destino": "Toda la campaña",
+        "prioritario": true,
+        "concordancia": "amplia"
+       },
+       {
+        "tipo": "negativa",
+        "texto": "training",
+        "accion": "agregar",
+        "motivo": "«iscc eu training» (2 impresiones): formación.",
+        "destino": "Toda la campaña",
+        "prioritario": true,
+        "concordancia": "amplia"
+       },
+       {
+        "tipo": "negativa",
+        "texto": "checklist",
+        "accion": "agregar",
+        "motivo": "«iscc checklist».",
+        "destino": "Toda la campaña",
+        "opcional": true,
+        "concordancia": "amplia"
+       },
+       {
+        "tipo": "negativa",
+        "texto": "guidance",
+        "accion": "agregar",
+        "motivo": "«iscc mass balance guidance».",
+        "destino": "Toda la campaña",
+        "opcional": true,
+        "concordancia": "amplia"
+       },
+       {
+        "tipo": "negativa",
+        "texto": "plus",
+        "accion": "agregar",
+        "motivo": "Para que ISCC PLUS vaya a su grupo y no a la página de ISCC EU.",
+        "destino": "Grupo «ISCC»",
+        "prioritario": true,
+        "concordancia": "amplia"
+       }
+      ],
+      "accion": "negativas",
+      "titulo": "Sumar 9 negativas de campaña y 1 de grupo",
+      "detalle": "Navegación al sitio de ISCC System y búsquedas de definición. La de grupo manda PLUS a su grupo."
+     },
+     {
+      "donde": "CU España - Bioenergia - Search › grupo «ISCC» · anuncio id 817970230787",
+      "items": [
+       {
+        "tipo": "titulo",
+        "texto": "Certificación ISCC EU",
+        "accion": "reemplazar",
+        "motivo": "Con ISCC PLUS en su grupo, este anuncio es de ISCC EU: «certificacion iscc eu» (exacta) 36 impresiones, 3 clics, ARS 7.136.",
+        "destino": "Anuncio id 817970230787 · grupo «ISCC»",
+        "reemplaza": "ISCC EU E ISCC Plus",
+        "prioritario": true
+       },
+       {
+        "tipo": "titulo",
+        "texto": "Certificado ISCC",
+        "accion": "agregar",
+        "motivo": "«certificado iscc»: 26 impresiones pagas y 78 orgánicas.",
+        "destino": "Anuncio id 817970230787 · grupo «ISCC»",
+        "prioritario": true
+       },
+       {
+        "tipo": "titulo",
+        "texto": "Certificamos ISCC EU",
+        "accion": "agregar",
+        "motivo": "El verbo de Control Union.",
+        "destino": "Anuncio id 817970230787 · grupo «ISCC»",
+        "opcional": true
+       },
+       {
+        "tipo": "titulo",
+        "texto": "Auditoría ISCC en España",
+        "accion": "agregar",
+        "motivo": "Norma más país.",
+        "destino": "Anuncio id 817970230787 · grupo «ISCC»",
+        "opcional": true
+       },
+       {
+        "tipo": "titulo",
+        "texto": "Organismo Certificador ISCC",
+        "accion": "agregar",
+        "motivo": "Dice qué es Control Union.",
+        "destino": "Anuncio id 817970230787 · grupo «ISCC»",
+        "opcional": true
+       },
+       {
+        "tipo": "titulo",
+        "texto": "Control Union España",
+        "accion": "agregar",
+        "motivo": "Marca.",
+        "destino": "Anuncio id 817970230787 · grupo «ISCC»",
+        "opcional": true
+       },
+       {
+        "tipo": "titulo",
+        "texto": "Cumplimiento RED III",
+        "accion": "agregar",
+        "motivo": "ISCC EU es el esquema voluntario de la directiva de renovables; confirmar con la unidad que el alcance acreditado cubre RED III antes de publicarlo.",
+        "destino": "Anuncio id 817970230787 · grupo «ISCC»",
+        "opcional": true
+       },
+       {
+        "tipo": "descripcion",
+        "texto": "Certificamos ISCC EU para biomasa, biocombustibles y materias primas sostenibles.",
+        "accion": "reemplazar",
+        "motivo": "«Prepara tu certificación» es vocabulario de Peterson; Control Union certifica.",
+        "destino": "Anuncio id 817970230787 · grupo «ISCC»",
+        "reemplaza": "Habla con un experto y prepara tu certificación ISCC EU o ISCC Plus.",
+        "prioritario": true
+       }
+      ],
+      "accion": "anuncio",
+      "titulo": "Ajustar el anuncio de ISCC (EU)",
+      "detalle": "Con PLUS en su grupo, este anuncio queda para ISCC EU. Se saca «prepara tu certificación» (vocabulario de Peterson). Queda con 13 títulos y 4 descripciones."
+     }
+    ],
+    "datos_hasta": "4 dic 2026 (estructura); métricas 1 sep – 30 nov 2026; Search Console 3 mar – 14 sep 2026"
+   },
+   "motivo": "El anuncio volvió a estar aprobado (estructura del 4 dic) y ese paso quedó resuelto. En nov «iscc certificate» subió al 80% del gasto (ARS 45.954 de ARS 57.636), sin conversiones; el resto de los pasos sigue sin aplicarse."
+  },
+  {
+   "clave": "CU:SEM:anuncio:cu-espana-plasticos:recyclass",
+   "titulo": "CU España - Plasticos: sacar «Prepara Tu Auditoría», «recibe orientación» y «acompaña» de los 2 anuncios y sumar las variantes de RecyClass",
+   "detalle": "Los dos anuncios figuran aprobados el 4 dic y la campaña publicó en noviembre (27 clics, ARS 48.895, sin conversiones; en octubre tuvo 1). Ya no es urgente; queda lo de fondo: los dos anuncios siguen con frases de acompañamiento, que no corresponden a un organismo certificador, y el de RecyClass no nombra las variantes que se buscan.",
+   "prioridad": "media",
+   "evidencia": {
+    "resumen": "Que los dos anuncios hablen como certificador y que el de RecyClass nombre contenido reciclado, reciclabilidad y proceso de reciclaje.",
+    "por_que": "Nov 2026: 27 clics, ARS 48.895, 0 conversiones. Oct 2026: 34 clics, ARS 67.316, 1 conversión. 1 sep – 20 oct 2026: 3 conversiones (2 en RecyClass por «recyclass certification», 1 en UNE 15343 por «une 15343»). En orgánico, las variantes de RecyClass suman 4.512 impresiones desde España (Search Console, 3 mar – 14 sep 2026).",
+    "ya_hecho": "Al 4 dic 2026 no se aplicó ningún cambio de texto ni las 2 negativas. Lo único que cambió es que el anuncio de UNE 15343 volvió a figurar aprobado.",
+    "pasos": [
+     {
+      "accion": "revisar",
+      "titulo": "Resuelto: el anuncio de UNE 15343 volvió a estar aprobado",
+      "donde": "CU España - Plasticos - Search › grupo «UNE 15343» · anuncio id 817970230784",
+      "detalle": "En la estructura del 4 dic 2026 los dos anuncios figuran aprobados y el de UNE 15343 gastó ARS 29.666 en noviembre. No hay nada que hacer en este paso: seguir con el 2."
+     },
+     {
+      "donde": "CU España - Plasticos - Search › grupo «RecyClass» · anuncio id 817970230781",
+      "items": [
+       {
+        "tipo": "titulo",
+        "texto": "Certificamos RecyClass",
+        "accion": "reemplazar",
+        "motivo": "«Prepara tu auditoría» es servicio de Peterson; Control Union certifica.",
+        "destino": "Anuncio id 817970230781 · grupo «RecyClass»",
+        "reemplaza": "Prepara Tu Auditoría",
+        "prioritario": true
+       },
+       {
+        "tipo": "titulo",
+        "texto": "RecyClass Contenido Reciclado",
+        "accion": "agregar",
+        "motivo": "«certificación recyclass de contenido reciclado»: 567 impresiones orgánicas desde España (posición 7,2).",
+        "destino": "Anuncio id 817970230781 · grupo «RecyClass»",
+        "prioritario": true
+       },
+       {
+        "tipo": "titulo",
+        "texto": "Reciclabilidad RecyClass",
+        "accion": "agregar",
+        "motivo": "«certificación de reciclabilidad recyclass»: 542 impresiones orgánicas (posición 7,9).",
+        "destino": "Anuncio id 817970230781 · grupo «RecyClass»",
+        "prioritario": true
+       },
+       {
+        "tipo": "titulo",
+        "texto": "RecyClass Proceso de Reciclaje",
+        "accion": "agregar",
+        "motivo": "«recyclass recycling process»: 2 clics, ARS 3.897; en orgánico «certificación recyclass de proceso de reciclaje», 428 impresiones.",
+        "destino": "Anuncio id 817970230781 · grupo «RecyClass»",
+        "opcional": true
+       },
+       {
+        "tipo": "titulo",
+        "texto": "Control Union España",
+        "accion": "agregar",
+        "motivo": "Marca.",
+        "destino": "Anuncio id 817970230781 · grupo «RecyClass»",
+        "opcional": true
+       },
+       {
+        "tipo": "descripcion",
+        "texto": "Certificamos RecyClass: reciclabilidad, contenido reciclado y proceso de reciclaje.",
+        "accion": "reemplazar",
+        "motivo": "«Recibe orientación» no es la voz de un organismo certificador; esta nombra los tres alcances que se buscan.",
+        "destino": "Anuncio id 817970230781 · grupo «RecyClass»",
+        "reemplaza": "Solicita información y recibe orientación para iniciar tu certificación.",
+        "prioritario": true
+       }
+      ],
+      "accion": "anuncio",
+      "titulo": "Ajustar el anuncio de RecyClass",
+      "detalle": "Es el que convierte (2 conversiones). Se saca «Prepara Tu Auditoría» y «recibe orientación», y se suman las tres variantes que la gente busca en orgánico. Queda con 11 títulos y 4 descripciones."
+     },
+     {
+      "donde": "CU España - Plasticos - Search › grupo «UNE 15343» · anuncio id 817970230784",
+      "items": [
+       {
+        "tipo": "descripcion",
+        "texto": "Certificamos la trazabilidad del plástico reciclado según UNE-EN 15343.",
+        "accion": "reemplazar",
+        "motivo": "«Acompaña… de principio a fin» es vocabulario de Peterson; Control Union certifica.",
+        "destino": "Anuncio id 817970230784 · grupo «UNE 15343»",
+        "reemplaza": "Control Union acompaña tu certificación UNE-EN 15343 de principio a fin.",
+        "prioritario": true
+       },
+       {
+        "tipo": "descripcion",
+        "texto": "Solicita tu presupuesto de certificación UNE-EN 15343 para plástico reciclado.",
+        "accion": "reemplazar",
+        "motivo": "Pedido concreto en lugar de «recibe orientación».",
+        "destino": "Anuncio id 817970230784 · grupo «UNE 15343»",
+        "opcional": true,
+        "reemplaza": "Solicita información y recibe orientación para iniciar tu proceso de certificación."
+       },
+       {
+        "tipo": "titulo",
+        "texto": "Certificamos UNE-EN 15343",
+        "accion": "agregar",
+        "motivo": "El verbo de Control Union.",
+        "destino": "Anuncio id 817970230784 · grupo «UNE 15343»",
+        "prioritario": true
+       },
+       {
+        "tipo": "titulo",
+        "texto": "Certificación EN 15343",
+        "accion": "agregar",
+        "motivo": "«en 15343»: 14 impresiones, 2 clics, ARS 3.243; en orgánico 63 desde España (posición 9,9).",
+        "destino": "Anuncio id 817970230784 · grupo «UNE 15343»",
+        "opcional": true
+       }
+      ],
+      "accion": "anuncio",
+      "titulo": "Corregir el anuncio de UNE 15343",
+      "detalle": "Dice «Control Union acompaña tu certificación… de principio a fin» (Peterson). Queda con 10 títulos y 4 descripciones."
+     },
+     {
+      "donde": "CU España - Plasticos - Search › toda la campaña",
+      "items": [
+       {
+        "tipo": "negativa",
+        "texto": "tool",
+        "accion": "agregar",
+        "motivo": "«recyclass online tool» (2 impresiones): herramienta gratuita de RecyClass.",
+        "destino": "Toda la campaña",
+        "opcional": true,
+        "concordancia": "amplia"
+       },
+       {
+        "tipo": "negativa",
+        "texto": "guidelines",
+        "accion": "agregar",
+        "motivo": "«recyclass guidelines» (1 impresión): guías de diseño.",
+        "destino": "Toda la campaña",
+        "opcional": true,
+        "concordancia": "amplia"
+       }
+      ],
+      "accion": "negativas",
+      "titulo": "Sumar 2 negativas de campaña",
+      "detalle": "Poco volumen: son búsquedas de herramientas y guías gratuitas de RecyClass."
+     }
+    ],
+    "datos_hasta": "4 dic 2026 (estructura); métricas 1 sep – 30 nov 2026; Search Console 3 mar – 14 sep 2026"
+   },
+   "motivo": "El anuncio de UNE 15343 volvió a estar aprobado (estructura del 4 dic) y la campaña publicó en nov (ARS 48.895, 27 clics): ese paso quedó resuelto y la prioridad baja de alta a media. Los cambios de texto siguen sin aplicarse."
+  },
+  {
+   "clave": "PS:SEM:anuncio:ps-argentina-suse-esg-reportes:reportes-esg",
+   "evidencia": {
+    "pasos": [
+     {
+      "donde": "PS Argentina - SuSe - ESG / Reportes - Search › toda la campaña",
+      "items": [
+       {
+        "tipo": "negativa",
+        "texto": "201",
+        "accion": "agregar",
+        "motivo": "«gri 201»: indicador puntual (ARS 1.554).",
+        "destino": "Toda la campaña",
+        "concordancia": "amplia"
+       },
+       {
+        "tipo": "negativa",
+        "texto": "204",
+        "accion": "agregar",
+        "motivo": "«gri 204» (ARS 2.036).",
+        "destino": "Toda la campaña",
+        "concordancia": "amplia"
+       },
+       {
+        "tipo": "negativa",
+        "texto": "404",
+        "accion": "agregar",
+        "motivo": "«gri 404 1» (ARS 2.171), «gri 404» (ARS 448).",
+        "destino": "Toda la campaña",
+        "concordancia": "amplia"
+       },
+       {
+        "tipo": "negativa",
+        "texto": "402",
+        "accion": "agregar",
+        "motivo": "«gri 402» (ARS 881).",
+        "destino": "Toda la campaña",
+        "concordancia": "amplia"
+       },
+       {
+        "tipo": "negativa",
+        "texto": "403",
+        "accion": "agregar",
+        "motivo": "«gri 403» (ARS 671).",
+        "destino": "Toda la campaña",
+        "concordancia": "amplia"
+       },
+       {
+        "tipo": "negativa",
+        "texto": "300",
+        "accion": "agregar",
+        "motivo": "«gri 300» (ARS 334).",
+        "destino": "Toda la campaña",
+        "concordancia": "amplia"
+       },
+       {
+        "tipo": "negativa",
+        "texto": "13",
+        "accion": "agregar",
+        "motivo": "«gri 13» (ARS 1.283).",
+        "destino": "Toda la campaña",
+        "concordancia": "amplia"
+       },
+       {
+        "tipo": "negativa",
+        "texto": "ejemplos",
+        "accion": "agregar",
+        "motivo": "«matriz de materialidad ejemplos» (ARS 2.525): la negativa actual es «ejemplo», en singular, y no cubre el plural.",
+        "destino": "Toda la campaña",
+        "concordancia": "amplia"
+       },
+       {
+        "tipo": "negativa",
+        "texto": "306",
+        "accion": "agregar",
+        "motivo": "Nuevo en nov 2026: «gri 306» (ARS 3.675, 1 clic).",
+        "destino": "Toda la campaña",
+        "prioritario": true,
+        "concordancia": "amplia"
+       },
+       {
+        "tipo": "negativa",
+        "texto": "302",
+        "accion": "agregar",
+        "motivo": "Nuevo en nov 2026: «gri 302» (ARS 1.404, 1 clic).",
+        "destino": "Toda la campaña",
+        "prioritario": true,
+        "concordancia": "amplia"
+       }
+      ],
+      "accion": "negativas",
+      "titulo": "Sumar 10 negativas de campaña"
+     },
+     {
+      "donde": "PS Argentina - SuSe - ESG / Reportes - Search › grupo «Reportes ESG» · anuncio id 817970221367",
+      "items": [
+       {
+        "tipo": "titulo",
+        "texto": "CSRD y Doble Materialidad",
+        "accion": "reemplazar",
+        "motivo": "«csrd» es la búsqueda con más impresiones (76) y el anuncio no la nombra.",
+        "destino": "Anuncio id 817970221367 · grupo «Reportes ESG»",
+        "reemplaza": "Datos ESG",
+        "prioritario": true
+       },
+       {
+        "tipo": "titulo",
+        "texto": "Reportes con Estándares GRI",
+        "accion": "reemplazar",
+        "motivo": "«estándares gri» (31 impresiones) y «reportes gri»: dicho como servicio.",
+        "destino": "Anuncio id 817970221367 · grupo «Reportes ESG»",
+        "reemplaza": "Impacto ESG",
+        "prioritario": true
+       },
+       {
+        "tipo": "descripcion",
+        "texto": "Co-desarrollamos tu reporte de sostenibilidad: estándares GRI, indicadores y materialidad.",
+        "accion": "reemplazar",
+        "motivo": "Voz de Peterson («co-desarrollamos») y las tres cosas que se buscan.",
+        "destino": "Anuncio id 817970221367 · grupo «Reportes ESG»",
+        "reemplaza": "Defina estrategia ESG, reportes y materialidad con soporte experto.",
+        "prioritario": true
+       },
+       {
+        "tipo": "descripcion",
+        "texto": "Doble materialidad y CSRD con una hoja de ruta clara. Te acompañamos en todo el proceso.",
+        "accion": "reemplazar",
+        "motivo": "Nombra CSRD, la búsqueda más frecuente, en el texto largo.",
+        "destino": "Anuncio id 817970221367 · grupo «Reportes ESG»",
+        "reemplaza": "Ordene datos, indicadores y prioridades para sostenibilidad corporativa.",
+        "prioritario": true
+       },
+       {
+        "tipo": "titulo",
+        "texto": "Indicadores GRI: Te Guiamos",
+        "accion": "reemplazar",
+        "motivo": "«indicadores gri»: 2 clics. Peterson acompaña.",
+        "destino": "Anuncio id 817970221367 · grupo «Reportes ESG»",
+        "opcional": true,
+        "reemplaza": "Plan ESG Empresa"
+       }
+      ],
+      "accion": "anuncio",
+      "titulo": "Cambiar 3 títulos y 2 descripciones",
+      "detalle": "Tiene 14 títulos de 15 y las 4 descripciones: cada propuesta reemplaza a una."
+     }
+    ]
+   },
+   "motivo": "Nov 2026: «reporte GRI» (frase) se llevó el 92% del gasto (ARS 39.186 de ARS 42.760) y trajo dos indicadores nuevos con clic, «gri 306» (ARS 3.675) y «gri 302» (ARS 1.404). Se suman «306» y «302» a las negativas del paso 1. Al 4 dic no se aplicó ninguno de los 13 ítems."
+  },
+  {
+   "clave": "PS:SEM:plan:argentina:agricultura-regenerativa-y-huella-de-carbono-sin-cambios",
+   "titulo": "Agricultura regenerativa: pasar a frase las dos amplias (83% del gasto de nov), sumar 26 negativas de marcas y directorios y reescribir el anuncio",
+   "evidencia": {
+    "pasos": [
+     {
+      "donde": "PS Argentina - SuSo - Agricultura regenerativa- Search › grupo «Regenerativa»",
+      "items": [
+       {
+        "tipo": "keyword",
+        "texto": "agricultura regenerativa argentina",
+        "accion": "agregar",
+        "motivo": "Reemplaza a la amplia: la búsqueda literal costó ARS 261 por un clic; lo caro fue lo que la amplia trajo alrededor.",
+        "destino": "Grupo «Regenerativa»",
+        "prioritario": true,
+        "concordancia": "frase"
+       },
+       {
+        "tipo": "keyword",
+        "texto": "agricultura regenerativa en argentina",
+        "accion": "agregar",
+        "motivo": "Reemplaza a la amplia de nivel de calidad 2. «agricultura regenerativa en argentina» literal: 3 clics, ARS 1.124.",
+        "destino": "Grupo «Regenerativa»",
+        "prioritario": true,
+        "concordancia": "frase"
+       },
+       {
+        "tipo": "keyword",
+        "texto": "agricultura regenerativa",
+        "accion": "agregar",
+        "motivo": "La búsqueda con más volumen del tema: 6 clics, ARS 2.729, 218 impresiones, hoy entrando por las amplias y por «Transicion».",
+        "destino": "Grupo «Regenerativa»",
+        "opcional": true,
+        "concordancia": "exacta"
+       },
+       {
+        "tipo": "keyword",
+        "texto": "agricultura regenerativa argentina",
+        "accion": "pausar",
+        "motivo": "187 clics y ARS 81.084; lo visible es en su mayoría agro en general y marcas.",
+        "destino": "Grupo «Regenerativa»",
+        "prioritario": true,
+        "concordancia": "amplia"
+       },
+       {
+        "tipo": "keyword",
+        "texto": "agricultura regenerativa en argentina",
+        "accion": "pausar",
+        "motivo": "21 clics y ARS 18.283 con nivel de calidad 2.",
+        "destino": "Grupo «Regenerativa»",
+        "prioritario": true,
+        "concordancia": "amplia"
+       }
+      ],
+      "accion": "keywords",
+      "titulo": "Cambiar las dos amplias por frase",
+      "detalle": "Google Ads no deja cambiar la concordancia: se agregan las frases y se pausan las amplias. Se agrega también la exacta de la búsqueda principal."
+     },
+     {
+      "donde": "PS Argentina - SuSo - Agricultura regenerativa- Search › toda la campaña",
+      "items": [
+       {
+        "tipo": "negativa",
+        "texto": "corteva",
+        "accion": "agregar",
+        "motivo": "«corteva argentina» ARS 2.599 por un clic; 49 impresiones con «corteva agriscience».",
+        "destino": "Toda la campaña",
+        "prioritario": true,
+        "concordancia": "amplia"
+       },
+       {
+        "tipo": "negativa",
+        "texto": "syngenta",
+        "accion": "agregar",
+        "motivo": "«syngenta», «syngenta argentina», «cropwise syngenta»: 3 clics, ARS 1.354.",
+        "destino": "Toda la campaña",
+        "prioritario": true,
+        "concordancia": "amplia"
+       },
+       {
+        "tipo": "negativa",
+        "texto": "bayer",
+        "accion": "agregar",
+        "motivo": "«agro bayer», «pro carbono bayer», «bayer agricultura regenerativa»: 2 clics, ARS 1.033.",
+        "destino": "Toda la campaña",
+        "prioritario": true,
+        "concordancia": "amplia"
+       },
+       {
+        "tipo": "negativa",
+        "texto": "argenbio",
+        "accion": "agregar",
+        "motivo": "«argenbio» y variantes: 5 clics, ARS 1.625.",
+        "destino": "Toda la campaña",
+        "prioritario": true,
+        "concordancia": "amplia"
+       },
+       {
+        "tipo": "negativa",
+        "texto": "inta",
+        "accion": "agregar",
+        "motivo": "«inta», «inta argentina»: 4 clics, ARS 1.820, 370 impresiones.",
+        "destino": "Toda la campaña",
+        "prioritario": true,
+        "concordancia": "amplia"
+       },
+       {
+        "tipo": "negativa",
+        "texto": "camelina",
+        "accion": "agregar",
+        "motivo": "«camelina», «camelina company»: 3 clics, ARS 1.897.",
+        "destino": "Toda la campaña",
+        "prioritario": true,
+        "concordancia": "amplia"
+       },
+       {
+        "tipo": "negativa",
+        "texto": "unibaio",
+        "accion": "agregar",
+        "motivo": "«unibaio startup»: 2 clics, ARS 1.096.",
+        "destino": "Toda la campaña",
+        "prioritario": true,
+        "concordancia": "amplia"
+       },
+       {
+        "tipo": "negativa",
+        "texto": "amaggi",
+        "accion": "agregar",
+        "motivo": "«amaggi argentina»: ARS 748 por un clic.",
+        "destino": "Toda la campaña",
+        "opcional": true,
+        "concordancia": "amplia"
+       },
+       {
+        "tipo": "negativa",
+        "texto": "ruuts",
+        "accion": "agregar",
+        "motivo": "«ruuts argentina»: ARS 550 por un clic.",
+        "destino": "Toda la campaña",
+        "opcional": true,
+        "concordancia": "amplia"
+       },
+       {
+        "tipo": "negativa",
+        "texto": "ovis",
+        "accion": "agregar",
+        "motivo": "«ovis 21» y variantes: 1 clic, ARS 412, 63 impresiones.",
+        "destino": "Toda la campaña",
+        "opcional": true,
+        "concordancia": "amplia"
+       },
+       {
+        "tipo": "negativa",
+        "texto": "basf",
+        "accion": "agregar",
+        "motivo": "«basf argentina» y variantes: 10 impresiones.",
+        "destino": "Toda la campaña",
+        "opcional": true,
+        "concordancia": "amplia"
+       },
+       {
+        "tipo": "negativa",
+        "texto": "adecoagro",
+        "accion": "agregar",
+        "motivo": "«adecoagro»: 35 impresiones.",
+        "destino": "Toda la campaña",
+        "opcional": true,
+        "concordancia": "amplia"
+       },
+       {
+        "tipo": "negativa",
+        "texto": "yara",
+        "accion": "agregar",
+        "motivo": "«yara argentina» y productos de Yara: 23 impresiones.",
+        "destino": "Toda la campaña",
+        "opcional": true,
+        "concordancia": "amplia"
+       },
+       {
+        "tipo": "negativa",
+        "texto": "rizobacter",
+        "accion": "agregar",
+        "motivo": "«rizobacter argentina»: 19 impresiones.",
+        "destino": "Toda la campaña",
+        "opcional": true,
+        "concordancia": "amplia"
+       },
+       {
+        "tipo": "negativa",
+        "texto": "agtech",
+        "accion": "agregar",
+        "motivo": "«agtech», «agtech argentina»: 33 impresiones.",
+        "destino": "Toda la campaña",
+        "opcional": true,
+        "concordancia": "amplia"
+       },
+       {
+        "tipo": "negativa",
+        "texto": "pools de siembra",
+        "accion": "agregar",
+        "motivo": "«pools de siembra en argentina»: ARS 2.498 por un clic.",
+        "destino": "Toda la campaña",
+        "prioritario": true,
+        "concordancia": "frase"
+       },
+       {
+        "tipo": "negativa",
+        "texto": "empresas agricolas",
+        "accion": "agregar",
+        "motivo": "«empresas agricolas en argentina»: ARS 2.353 por un clic. Buscan un directorio.",
+        "destino": "Toda la campaña",
+        "prioritario": true,
+        "concordancia": "frase"
+       },
+       {
+        "tipo": "negativa",
+        "texto": "empresas agropecuarias",
+        "accion": "agregar",
+        "motivo": "«empresas agropecuarias» y variantes: 6 clics, ARS 1.742.",
+        "destino": "Toda la campaña",
+        "prioritario": true,
+        "concordancia": "frase"
+       },
+       {
+        "tipo": "negativa",
+        "texto": "buenas practicas agricolas",
+        "accion": "agregar",
+        "motivo": "«buenas practicas agricolas»: 1 clic, ARS 445, 26 impresiones. Informativa.",
+        "destino": "Toda la campaña",
+        "opcional": true,
+        "concordancia": "frase"
+       },
+       {
+        "tipo": "negativa",
+        "texto": "buenas prácticas agrícolas",
+        "accion": "agregar",
+        "motivo": "La misma con tildes: 1 clic, ARS 473. La negativa sin tildes no la cubre.",
+        "destino": "Toda la campaña",
+        "opcional": true,
+        "concordancia": "frase"
+       },
+       {
+        "tipo": "negativa",
+        "texto": "libros",
+        "accion": "agregar",
+        "motivo": "«libros de agricultura regenerativa» (5 impresiones). Ya está «libro», que no cubre el plural.",
+        "destino": "Toda la campaña",
+        "opcional": true,
+        "concordancia": "amplia"
+       },
+       {
+        "tipo": "negativa",
+        "texto": "qué es",
+        "accion": "agregar",
+        "motivo": "«qué es la agricultura regenerativa» ARS 362; 72 impresiones con tilde. Ya está «que es», que no cubre la tilde.",
+        "destino": "Toda la campaña",
+        "opcional": true,
+        "concordancia": "frase"
+       },
+       {
+        "tipo": "negativa",
+        "texto": "koppert",
+        "accion": "agregar",
+        "motivo": "Nuevo en nov 2026: «koppert argentina» y variantes (ARS 2.148, 1 clic, 35 impr.). Empresa de control biológico.",
+        "destino": "Toda la campaña",
+        "concordancia": "amplia"
+       },
+       {
+        "tipo": "negativa",
+        "texto": "caligenia",
+        "accion": "agregar",
+        "motivo": "Nuevo en nov 2026: «caligenia» y variantes (ARS 1.088, 2 clics, 9 impr.). Empresa.",
+        "destino": "Toda la campaña",
+        "concordancia": "amplia"
+       },
+       {
+        "tipo": "negativa",
+        "texto": "agribio",
+        "accion": "agregar",
+        "motivo": "Nuevo en nov 2026: «agribio» (ARS 580, 1 clic, 8 impr.). Empresa.",
+        "destino": "Toda la campaña",
+        "concordancia": "amplia"
+       },
+       {
+        "tipo": "negativa",
+        "texto": "transgenicos",
+        "accion": "agregar",
+        "motivo": "Nuevo en nov 2026: «cultivos transgenicos» y variantes (ARS 576, 1 clic, 19 impr.). Cultivos transgénicos: otro tema.",
+        "destino": "Toda la campaña",
+        "concordancia": "amplia"
+       }
+      ],
+      "accion": "negativas",
+      "titulo": "Sumar 26 negativas de campaña",
+      "detalle": "Con las frases baja mucho el ruido, pero estas búsquedas también entran por «practicas agricolas regenerativas» (frase). Las negativas no cubren plurales ni tildes."
+     },
+     {
+      "donde": "PS Argentina - SuSo - Agricultura regenerativa- Search › grupo «Regenerativa» › anuncio id 817970221346",
+      "items": [
+       {
+        "tipo": "titulo",
+        "texto": "Hablemos de tu campo",
+        "accion": "reemplazar",
+        "motivo": "Pasa de «usted» a la voz de Peterson («nosotros», vos) que pide el manual para Argentina.",
+        "destino": "Anuncio id 817970221346 · grupo «Regenerativa»",
+        "reemplaza": "Hable Con Peterson",
+        "prioritario": true
+       },
+       {
+        "tipo": "titulo",
+        "texto": "Te acompañamos en el campo",
+        "accion": "reemplazar",
+        "motivo": "Dice el verbo de Peterson (acompañamos); «Cadena Agricola» no dice qué se ofrece y no lleva tilde.",
+        "destino": "Anuncio id 817970221346 · grupo «Regenerativa»",
+        "reemplaza": "Cadena Agricola",
+        "prioritario": true
+       },
+       {
+        "tipo": "titulo",
+        "texto": "Preparación para regenagri",
+        "accion": "reemplazar",
+        "motivo": "La landing tiene la sección «Regenagri y otros programas» y ofrece pre-evaluación. «Impacto Agricola» repite «Medicion De Impacto».",
+        "destino": "Anuncio id 817970221346 · grupo «Regenerativa»",
+        "opcional": true,
+        "reemplaza": "Impacto Agricola"
+       },
+       {
+        "tipo": "titulo",
+        "texto": "Transición regenerativa",
+        "accion": "reemplazar",
+        "motivo": "El mismo título con tildes.",
+        "destino": "Anuncio id 817970221346 · grupo «Regenerativa»",
+        "opcional": true,
+        "reemplaza": "Transicion Regenerativa"
+       },
+       {
+        "tipo": "titulo",
+        "texto": "Co-desarrollamos tu programa",
+        "accion": "agregar",
+        "motivo": "Ocupa el lugar libre (el anuncio tiene 14 títulos) con el otro verbo de Peterson.",
+        "destino": "Anuncio id 817970221346 · grupo «Regenerativa»",
+        "opcional": true
+       },
+       {
+        "tipo": "descripcion",
+        "texto": "Acompañamos tu transición regenerativa con datos de suelo, carbono e impacto.",
+        "accion": "reemplazar",
+        "motivo": "Mismo contenido en la voz de Peterson y con tildes.",
+        "destino": "Anuncio id 817970221346 · grupo «Regenerativa»",
+        "reemplaza": "Implemente programas regenerativos con foco en suelo, datos e impacto.",
+        "prioritario": true
+       },
+       {
+        "tipo": "descripcion",
+        "texto": "Hablemos de tu campo: co-desarrollamos el plan y medimos el impacto con vos.",
+        "accion": "reemplazar",
+        "motivo": "Llamado a la acción en vos y con el verbo de Peterson.",
+        "destino": "Anuncio id 817970221346 · grupo «Regenerativa»",
+        "reemplaza": "Hable con Peterson para definir alcance y plan de implementacion.",
+        "prioritario": true
+       },
+       {
+        "tipo": "descripcion",
+        "texto": "Te preparamos para regenagri y otros programas de agricultura regenerativa.",
+        "accion": "reemplazar",
+        "motivo": "Nombra lo que la landing ofrece (preparación para regenagri) en vez de una frase genérica.",
+        "destino": "Anuncio id 817970221346 · grupo «Regenerativa»",
+        "opcional": true,
+        "reemplaza": "Conecte sostenibilidad, abastecimiento y productividad en campo."
+       }
+      ],
+      "accion": "anuncio",
+      "titulo": "Reescribir el anuncio en la voz de Peterson",
+      "detalle": "4 títulos y 3 descripciones reemplazan a los que están en «usted» o sin tildes, y se suma 1 título (hay 14). Los otros tres grupos (Transicion id 817970221349, Carbono campo id 817970221355, Impacto id 817970221352) tienen el mismo anuncio: copiar los mismos cambios."
+     }
+    ]
+   },
+   "motivo": "Nov 2026: las dos amplias siguen activas y se llevaron el 83% del gasto (ARS 36.207 de ARS 43.576). Entraron marcas nuevas con clic: «koppert» ARS 2.148, «caligenia» ARS 1.088, «agribio» ARS 580, «transgenicos» ARS 576. Se suman 4 negativas al paso 2 (pasa de 22 a 26). Al 4 dic no se aplicó ninguno de los 35 ítems."
+  }
+ ],
+ "descartes": [],
+ "verificadas": [
+  {
+   "clave": "CU:SEM:anuncio:cu-argentina-agroexportacion:eudr-proceso",
+   "nota": "Estructura de Google Ads del 4 dic 2026: 13 de 14 ítems comprobables aplicados. No se ven: reemplazar descripcion «¿Exportás soja, carne o madera a la UE? Contanos qué exportás y te cotizamos.»."
+  },
+  {
+   "clave": "CU:SEM:anuncio:cu-argentina-biocombustible:iscc",
+   "nota": "Estructura de Google Ads del 4 dic 2026: 14 de 17 ítems comprobables aplicados. No se ven: agregar keyword «soja epa»; reemplazar titulo «Soja EPA para EE. UU.»; reemplazar titulo «Soja y biodiésel para la EPA»."
+  },
+  {
+   "clave": "CU:SEM:anuncio:cu-canada-globalg-a-p:globalg-a-p-cert",
+   "nota": "Estructura de Google Ads del 4 dic 2026: 22 de 24 ítems comprobables aplicados. No se ven: agregar negativa «organic»; reemplazar titulo «Global GAP Certification»."
+  },
+  {
+   "clave": "CU:SEM:anuncio:cu-portugal-biomasa:sure",
+   "nota": "Estructura de Google Ads del 4 dic 2026: 4 de 6 ítems comprobables aplicados. No se ven: agregar titulo «Organismo de Certificação»; agregar titulo «Control Union Portugal»."
+  },
+  {
+   "clave": "CU:SEM:anuncio:cu-portugal-forestal:pefc",
+   "nota": "Estructura de Google Ads del 4 dic 2026: 34 de 38 ítems comprobables aplicados. No se ven: agregar descripcion «Certificamos FSC de cadeia de custódia para madeira, papel e produtos florestais.»; agregar titulo «Certificamos FSC e PEFC»; agregar titulo «Certificado PEFC»; reemplazar titulo «Certificação PEFC em Portugal»."
+  },
+  {
+   "clave": "CU:SEM:anuncio:cu-portugal-plasticos:une-15343",
+   "nota": "Estructura de Google Ads del 4 dic 2026: 20 de 24 ítems comprobables aplicados. No se ven: agregar negativa «regulamento»; agregar titulo «Plástico Reciclado Certificado»; agregar titulo «Organismo de Certificação»; pausar keyword «recyclass»."
+  },
+  {
+   "clave": "CU:SEM:anuncio:cu-portugal-textile:gots",
+   "nota": "Estructura de Google Ads del 4 dic 2026: 16 de 19 ítems comprobables aplicados. No se ven: agregar keyword «gots»; agregar titulo «Certificado GOTS»; agregar titulo «Organismo de Certificação»."
+  },
+  {
+   "clave": "CU:SEM:anuncio:cu-united-states-organic-usda-nop:switch-get-certified",
+   "nota": "Estructura de Google Ads del 4 dic 2026: 13 de 17 ítems comprobables aplicados. No se ven: reemplazar titulo «Control Union USA»; reemplazar descripcion «USDA NOP-accredited organic certifier for farms, handlers and processors in the U.S.»; reemplazar titulo «NOP-Accredited Certifier»; reemplazar titulo «Organic Certification: Farms»."
+  },
+  {
+   "clave": "CU:SEM:campana:cu-argentina-agro-sostentible-search@2026-10",
+   "nota": "Estructura de Google Ads del 4 dic 2026: 3 de 4 ítems comprobables aplicados. No se ven: pausar keyword «certificacion fairtrade argentina»."
+  },
+  {
+   "clave": "CU:SEM:plan:argentina:cadena-de-custodia-y-agro-sostenible-no-publican",
+   "nota": "Estructura de Google Ads del 4 dic 2026: 9 de 9 ítems comprobables aplicados."
+  },
+  {
+   "clave": "CU:SEM:plan:argentina:ghg-compra-creditos-de-carbono",
+   "nota": "Estructura de Google Ads del 4 dic 2026: 9 de 9 ítems comprobables aplicados."
+  },
+  {
+   "clave": "CU:SEM:plan:canada:canadagap-y-globalg-a-p-sin-los-negativos",
+   "nota": "Estructura de Google Ads del 4 dic 2026: 24 de 29 ítems comprobables aplicados. No se ven: pausar keyword «canada gap certification»; pausar keyword «gap certification canada»; pausar keyword «canada gap audit»; reemplazar titulo «Canada GAP Certification»; reemplazar titulo «Control Union Canada»."
+  },
+  {
+   "clave": "CU:SEM:plan:portugal:fsc-entra-por-pefc-gmp-vacia-biomasa-desperto",
+   "nota": "Estructura de Google Ads del 4 dic 2026: 13 de 13 ítems comprobables aplicados."
+  },
+  {
+   "clave": "PCU:SEM:anuncio:pcu-argentina-iso-27001:compra",
+   "nota": "Estructura de Google Ads del 4 dic 2026: 21 de 23 ítems comprobables aplicados. No se ven: agregar negativa «auditor»; agregar titulo «Control Union Argentina»."
+  },
+  {
+   "clave": "PCU:SEM:plan:espana-y-argentina:la-exacta-iso-27001-sigue-sin-existir",
+   "nota": "Estructura de Google Ads del 4 dic 2026: 25 de 27 ítems comprobables aplicados. No se ven: agregar negativa «iso 27»; agregar titulo «Control Union España»."
+  },
+  {
+   "clave": "CU:SEM:plan:argentina:smeta-argentina-ya-existe-era-la-mejora-no5",
+   "nota": "«CU Argentina - Smeta - Search» existe como campaña propia, separada de Industria, y publica: nov 2026, 35 clics, ARS 72.564, 1 conversión (estructura del 4 dic 2026)."
+  },
+  {
+   "clave": "CU:SEO:argentina-controlunion-com:quick-wins",
+   "nota": "Páginas leídas en vivo el 5 dic 2026: 3 de 3 title, meta description y H1 propuestos están publicados tal cual. Redirecciones, enlaces internos y secciones nuevas no se comprobaron."
+  },
+  {
+   "clave": "CU:SEO:argentina-controlunion-com:smeta-y-visec",
+   "nota": "Páginas leídas en vivo el 5 dic 2026: 5 de 6 title, meta description y H1 propuestos están publicados tal cual. Redirecciones, enlaces internos y secciones nuevas no se comprobaron."
+  },
+  {
+   "clave": "CU:SEO:espana-controlunion-com:iscc",
+   "nota": "Páginas leídas en vivo el 5 dic 2026: 8 de 10 title, meta description y H1 propuestos están publicados tal cual. Redirecciones, enlaces internos y secciones nuevas no se comprobaron."
+  },
+  {
+   "clave": "CU:SEO:espana-controlunion-com:iso-45001",
+   "nota": "Páginas leídas en vivo el 5 dic 2026: 5 de 5 title, meta description y H1 propuestos están publicados tal cual. Redirecciones, enlaces internos y secciones nuevas no se comprobaron."
+  },
+  {
+   "clave": "CU:SEO:espana-controlunion-com:titulo-y-snippet",
+   "nota": "Páginas leídas en vivo el 5 dic 2026: 5 de 6 title, meta description y H1 propuestos están publicados tal cual. Redirecciones, enlaces internos y secciones nuevas no se comprobaron."
+  },
+  {
+   "clave": "CU:SEO:mexico-controlunion-com:fair-trade-y-obp",
+   "nota": "Páginas leídas en vivo el 5 dic 2026: 4 de 5 title, meta description y H1 propuestos están publicados tal cual. Redirecciones, enlaces internos y secciones nuevas no se comprobaron."
+  },
+  {
+   "clave": "CU:SEO:mexico-controlunion-com:grs",
+   "nota": "Páginas leídas en vivo el 5 dic 2026: 2 de 3 title, meta description y H1 propuestos están publicados tal cual. Redirecciones, enlaces internos y secciones nuevas no se comprobaron."
+  },
+  {
+   "clave": "CU:SEO:northamerica-controlunion-com:geografia",
+   "nota": "Páginas leídas en vivo el 5 dic 2026: 3 de 3 title, meta description y H1 propuestos están publicados tal cual. Redirecciones, enlaces internos y secciones nuevas no se comprobaron."
+  },
+  {
+   "clave": "CU:SEO:northamerica-controlunion-com:temo",
+   "nota": "Páginas leídas en vivo el 5 dic 2026: 2 de 3 title, meta description y H1 propuestos están publicados tal cual. Redirecciones, enlaces internos y secciones nuevas no se comprobaron."
+  },
+  {
+   "clave": "CU:SEO:portugal-controlunion-com:aquacultura",
+   "nota": "Páginas leídas en vivo el 5 dic 2026: 3 de 3 title, meta description y H1 propuestos están publicados tal cual. Redirecciones, enlaces internos y secciones nuevas no se comprobaron."
+  },
+  {
+   "clave": "CU:SEO:portugal-controlunion-com:iso-9001",
+   "nota": "Páginas leídas en vivo el 5 dic 2026: 3 de 3 title, meta description y H1 propuestos están publicados tal cual. Redirecciones, enlaces internos y secciones nuevas no se comprobaron."
+  },
+  {
+   "clave": "CU:SEO:portugal-controlunion-com:rainforest-alliance",
+   "nota": "Páginas leídas en vivo el 5 dic 2026: 2 de 2 title, meta description y H1 propuestos están publicados tal cual. Redirecciones, enlaces internos y secciones nuevas no se comprobaron."
+  },
+  {
+   "clave": "PS:SEO:americas-peterson-solutions-com:home-y-contacto",
+   "nota": "Páginas leídas en vivo el 5 dic 2026: 5 de 7 title, meta description y H1 propuestos están publicados tal cual. Redirecciones, enlaces internos y secciones nuevas no se comprobaron."
+  },
+  {
+   "clave": "PS:SEO:americas-peterson-solutions-com:tono",
+   "nota": "Páginas leídas en vivo el 5 dic 2026: 2 de 2 title, meta description y H1 propuestos están publicados tal cual. Redirecciones, enlaces internos y secciones nuevas no se comprobaron."
+  }
+ ]
+}
