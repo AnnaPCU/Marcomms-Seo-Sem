@@ -1,1708 +1,8 @@
 {
- "desde": "2026-11-05",
- "hasta": "2026-12-04",
- "generado": "2026-12-04T08:43:38",
+ "desde": "2026-11-08",
+ "hasta": "2026-12-07",
+ "generado": "2026-12-07T08:40:01",
  "filas": [
-  {
-   "evento_id": "customers/1606422184/changeEvents/1793972164025695~0~0",
-   "ads_id": "24057321062",
-   "campana": "CU Portugal - Forestal - Search",
-   "grupo": "FSC",
-   "fecha": "2026-11-06 10:36:04",
-   "recurso": "AD_GROUP",
-   "operacion": "UPDATE",
-   "origen": "GOOGLE_ADS_WEB_CLIENT",
-   "campos": "status",
-   "detalle": {
-    "estado_antes": "PAUSED",
-    "estado_despues": "ENABLED"
-   },
-   "resumen": "Grupo «FSC» activado"
-  },
-  {
-   "evento_id": "customers/1606422184/changeEvents/1793972384330820~0~0",
-   "ads_id": "24057321062",
-   "campana": "CU Portugal - Forestal - Search",
-   "grupo": "FSC",
-   "fecha": "2026-11-06 10:39:44",
-   "recurso": "AD_GROUP_CRITERION",
-   "operacion": "UPDATE",
-   "origen": "GOOGLE_ADS_WEB_CLIENT",
-   "campos": "status",
-   "detalle": {
-    "negativa": false,
-    "estado_antes": "PAUSED",
-    "estado_despues": "ENABLED",
-    "texto": "cadeia de custódia fsc",
-    "concordancia": "frase"
-   },
-   "resumen": "Keyword reactivada: «cadeia de custódia fsc» (frase) en «FSC»"
-  },
-  {
-   "evento_id": "customers/1606422184/changeEvents/1793972384330820~1~0",
-   "ads_id": "24057321062",
-   "campana": "CU Portugal - Forestal - Search",
-   "grupo": "FSC",
-   "fecha": "2026-11-06 10:39:44",
-   "recurso": "AD_GROUP_CRITERION",
-   "operacion": "UPDATE",
-   "origen": "GOOGLE_ADS_WEB_CLIENT",
-   "campos": "status",
-   "detalle": {
-    "negativa": false,
-    "estado_antes": "PAUSED",
-    "estado_despues": "ENABLED",
-    "texto": "fsc certificação",
-    "concordancia": "exacta"
-   },
-   "resumen": "Keyword reactivada: «fsc certificação» (exacta) en «FSC»"
-  },
-  {
-   "evento_id": "customers/1606422184/changeEvents/1793972384330820~2~0",
-   "ads_id": "24057321062",
-   "campana": "CU Portugal - Forestal - Search",
-   "grupo": "FSC",
-   "fecha": "2026-11-06 10:39:44",
-   "recurso": "AD_GROUP_CRITERION",
-   "operacion": "UPDATE",
-   "origen": "GOOGLE_ADS_WEB_CLIENT",
-   "campos": "status",
-   "detalle": {
-    "negativa": false,
-    "estado_antes": "PAUSED",
-    "estado_despues": "ENABLED",
-    "texto": "certificado fsc",
-    "concordancia": "exacta"
-   },
-   "resumen": "Keyword reactivada: «certificado fsc» (exacta) en «FSC»"
-  },
-  {
-   "evento_id": "customers/1606422184/changeEvents/1793972384330820~3~0",
-   "ads_id": "24057321062",
-   "campana": "CU Portugal - Forestal - Search",
-   "grupo": "FSC",
-   "fecha": "2026-11-06 10:39:44",
-   "recurso": "AD_GROUP_CRITERION",
-   "operacion": "UPDATE",
-   "origen": "GOOGLE_ADS_WEB_CLIENT",
-   "campos": "status",
-   "detalle": {
-    "negativa": false,
-    "estado_antes": "PAUSED",
-    "estado_despues": "ENABLED",
-    "texto": "auditoria fsc",
-    "concordancia": "frase"
-   },
-   "resumen": "Keyword reactivada: «auditoria fsc» (frase) en «FSC»"
-  },
-  {
-   "evento_id": "customers/1606422184/changeEvents/1793972384330820~4~0",
-   "ads_id": "24057321062",
-   "campana": "CU Portugal - Forestal - Search",
-   "grupo": "FSC",
-   "fecha": "2026-11-06 10:39:44",
-   "recurso": "AD_GROUP_CRITERION",
-   "operacion": "UPDATE",
-   "origen": "GOOGLE_ADS_WEB_CLIENT",
-   "campos": "status",
-   "detalle": {
-    "negativa": false,
-    "estado_antes": "PAUSED",
-    "estado_despues": "ENABLED",
-    "texto": "certificação fsc",
-    "concordancia": "exacta"
-   },
-   "resumen": "Keyword reactivada: «certificação fsc» (exacta) en «FSC»"
-  },
-  {
-   "evento_id": "customers/1606422184/changeEvents/1793972384330820~5~0",
-   "ads_id": "24057321062",
-   "campana": "CU Portugal - Forestal - Search",
-   "grupo": "FSC",
-   "fecha": "2026-11-06 10:39:44",
-   "recurso": "AD_GROUP_CRITERION",
-   "operacion": "UPDATE",
-   "origen": "GOOGLE_ADS_WEB_CLIENT",
-   "campos": "status",
-   "detalle": {
-    "negativa": false,
-    "estado_antes": "PAUSED",
-    "estado_despues": "ENABLED",
-    "texto": "certificação fsc",
-    "concordancia": "frase"
-   },
-   "resumen": "Keyword reactivada: «certificação fsc» (frase) en «FSC»"
-  },
-  {
-   "evento_id": "customers/1606422184/changeEvents/1793972384330820~6~0",
-   "ads_id": "24057321062",
-   "campana": "CU Portugal - Forestal - Search",
-   "grupo": "FSC",
-   "fecha": "2026-11-06 10:39:44",
-   "recurso": "AD_GROUP_CRITERION",
-   "operacion": "UPDATE",
-   "origen": "GOOGLE_ADS_WEB_CLIENT",
-   "campos": "status",
-   "detalle": {
-    "negativa": false,
-    "estado_antes": "PAUSED",
-    "estado_despues": "ENABLED",
-    "texto": "fsc portugal",
-    "concordancia": "exacta"
-   },
-   "resumen": "Keyword reactivada: «fsc portugal» (exacta) en «FSC»"
-  },
-  {
-   "evento_id": "customers/1606422184/changeEvents/1793972384330820~7~0",
-   "ads_id": "24057321062",
-   "campana": "CU Portugal - Forestal - Search",
-   "grupo": "FSC",
-   "fecha": "2026-11-06 10:39:44",
-   "recurso": "AD_GROUP_CRITERION",
-   "operacion": "UPDATE",
-   "origen": "GOOGLE_ADS_WEB_CLIENT",
-   "campos": "status",
-   "detalle": {
-    "negativa": false,
-    "estado_antes": "PAUSED",
-    "estado_despues": "ENABLED",
-    "texto": "fsc cadeia de custódia",
-    "concordancia": "frase"
-   },
-   "resumen": "Keyword reactivada: «fsc cadeia de custódia» (frase) en «FSC»"
-  },
-  {
-   "evento_id": "customers/1606422184/changeEvents/1793972418193373~0~0",
-   "ads_id": "24057321062",
-   "campana": "CU Portugal - Forestal - Search",
-   "grupo": "FSC",
-   "fecha": "2026-11-06 10:40:18",
-   "recurso": "AD_GROUP_AD",
-   "operacion": "UPDATE",
-   "origen": "GOOGLE_ADS_WEB_CLIENT",
-   "campos": "ad,status",
-   "detalle": {
-    "estado_antes": "PAUSED",
-    "estado_despues": "ENABLED",
-    "anuncio_id": "830652676254",
-    "titulos_agregados": [
-     "Certificação FSC",
-     "Certificação FSC em Portugal",
-     "Cadeia de Custódia FSC",
-     "Certificado FSC",
-     "Auditoria FSC",
-     "Gestão Florestal FSC",
-     "Organismo de Certificação",
-     "Control Union Portugal",
-     "Peça a Sua Auditoria FSC",
-     "Candidate-se à Certificação",
-     "Inicie a Sua Candidatura FSC",
-     "Prove a Origem da Madeira",
-     "Mais de 100 Anos a Certificar",
-     "Presença em Mais de 80 Países",
-     "Mais de 200 Programas"
-    ],
-    "descripciones_agregadas": [
-     "Certificamos FSC de cadeia de custódia para madeira e produtos florestais.",
-     "Diga-nos o seu produto e a sua cadeia: indicamos âmbito, requisitos e prazos.",
-     "Mais de 100 anos a certificar. Presença em mais de 80 países.",
-     "Preencha a candidatura FSC e planeamos consigo a auditoria de certificação."
-    ],
-    "urls_despues": [
-     "https://portugal.controlunion.com/programas-de-certificacao/fsc-forest-stewardship-council/"
-    ]
-   },
-   "resumen": "Anuncio activado en «FSC» (15 títulos)"
-  },
-  {
-   "evento_id": "customers/1606422184/changeEvents/1793972422084310~0~0",
-   "ads_id": "24057321062",
-   "campana": "CU Portugal - Forestal - Search",
-   "grupo": "FSC",
-   "fecha": "2026-11-06 10:40:22",
-   "recurso": "AD_GROUP_AD",
-   "operacion": "UPDATE",
-   "origen": "GOOGLE_ADS_WEB_CLIENT",
-   "campos": "ad,status",
-   "detalle": {
-    "estado_antes": "PAUSED",
-    "estado_despues": "ENABLED",
-    "anuncio_id": "830652676257",
-    "titulos_agregados": [
-     "Certificação FSC",
-     "Certificação FSC Portugal",
-     "Certificação Gestão Florestal",
-     "FSC Cadeia de Custódia",
-     "Auditoria de Certificação FSC",
-     "Certificamos FSC em Portugal",
-     "Auditamos a Sua Cadeia FSC",
-     "Organismo Certificador FSC",
-     "Para Produtos Florestais",
-     "Formulário de Candidatura FSC",
-     "Solicite a Auditoria FSC",
-     "Candidatura Online FSC",
-     "+100 Anos de Experiência",
-     "Presença em +80 Países",
-     "Mais de 274 Escritórios"
-    ],
-    "descripciones_agregadas": [
-     "Auditamos e certificamos gestão florestal e cadeia de custódia FSC em Portugal.",
-     "Solicite a auditoria FSC: preencha a candidatura online e definimos o âmbito consigo.",
-     "Organismo de certificação com mais de 100 anos e presença em mais de 80 países.",
-     "Certificação FSC para gestores florestais, fabricantes e fornecedores de madeira."
-    ],
-    "urls_despues": [
-     "https://portugal.controlunion.com/programas-de-certificacao/fsc-forest-stewardship-council/"
-    ]
-   },
-   "resumen": "Anuncio activado en «FSC» (15 títulos)"
-  },
-  {
-   "evento_id": "customers/1606422184/changeEvents/1793972913367519~0~0",
-   "ads_id": "24057321062",
-   "campana": "CU Portugal - Forestal - Search",
-   "grupo": "FSC",
-   "fecha": "2026-11-06 10:48:33",
-   "recurso": "AD_GROUP",
-   "operacion": "UPDATE",
-   "origen": "GOOGLE_ADS_WEB_CLIENT",
-   "campos": "status",
-   "detalle": {
-    "estado_antes": "PAUSED",
-    "estado_despues": "REMOVED"
-   },
-   "resumen": "Grupo «FSC» quitado"
-  },
-  {
-   "evento_id": "customers/1606422184/changeEvents/1793989355988146~0~0",
-   "ads_id": "24256799950",
-   "campana": "CU Argentina - GHG - Search",
-   "grupo": "GHG verificación",
-   "fecha": "2026-11-06 15:22:35",
-   "recurso": "AD_GROUP_CRITERION",
-   "operacion": "REMOVE",
-   "origen": "GOOGLE_ADS_WEB_CLIENT",
-   "campos": "adGroup,criterionId,keyword.matchType,keyword.text,negative,resourceName,status",
-   "detalle": {
-    "texto": "creditos de carbono",
-    "concordancia": "frase",
-    "negativa": false,
-    "estado_antes": "ENABLED"
-   },
-   "resumen": "Keyword quitada: «creditos de carbono» (frase) en «GHG verificación»"
-  },
-  {
-   "evento_id": "customers/1606422184/changeEvents/1793989355988146~0~1",
-   "ads_id": "24256799950",
-   "campana": "CU Argentina - GHG - Search",
-   "grupo": "GHG verificación",
-   "fecha": "2026-11-06 15:22:35",
-   "recurso": "AD_GROUP_CRITERION",
-   "operacion": "CREATE",
-   "origen": "GOOGLE_ADS_WEB_CLIENT",
-   "campos": "adGroup,criterionId,keyword.text,negative,resourceName,status",
-   "detalle": {
-    "texto": "certificacion creditos de carbono",
-    "concordancia": "exacta",
-    "negativa": false,
-    "estado_despues": "ENABLED"
-   },
-   "resumen": "Keyword agregada: «certificacion creditos de carbono» (exacta) en «GHG verificación»"
-  },
-  {
-   "evento_id": "customers/1606422184/changeEvents/1793989578805551~0~0",
-   "ads_id": "24256799950",
-   "campana": "CU Argentina - GHG - Search",
-   "grupo": null,
-   "fecha": "2026-11-06 15:26:18",
-   "recurso": "CAMPAIGN_CRITERION",
-   "operacion": "CREATE",
-   "origen": "GOOGLE_ADS_WEB_CLIENT",
-   "campos": "campaign,criterionId,keyword.matchType,keyword.text,negative,resourceName",
-   "detalle": {
-    "texto": "bonos",
-    "concordancia": "amplia",
-    "negativa": true
-   },
-   "resumen": "Negativa agregada: «bonos» (amplia) a la campaña"
-  },
-  {
-   "evento_id": "customers/1606422184/changeEvents/1793989578805551~0~1",
-   "ads_id": "24256799950",
-   "campana": "CU Argentina - GHG - Search",
-   "grupo": null,
-   "fecha": "2026-11-06 15:26:18",
-   "recurso": "CAMPAIGN_CRITERION",
-   "operacion": "CREATE",
-   "origen": "GOOGLE_ADS_WEB_CLIENT",
-   "campos": "campaign,criterionId,keyword.matchType,keyword.text,negative,resourceName",
-   "detalle": {
-    "texto": "bono",
-    "concordancia": "amplia",
-    "negativa": true
-   },
-   "resumen": "Negativa agregada: «bono» (amplia) a la campaña"
-  },
-  {
-   "evento_id": "customers/1606422184/changeEvents/1793989578805551~0~2",
-   "ads_id": "24256799950",
-   "campana": "CU Argentina - GHG - Search",
-   "grupo": null,
-   "fecha": "2026-11-06 15:26:18",
-   "recurso": "CAMPAIGN_CRITERION",
-   "operacion": "CREATE",
-   "origen": "GOOGLE_ADS_WEB_CLIENT",
-   "campos": "campaign,criterionId,keyword.matchType,keyword.text,negative,resourceName",
-   "detalle": {
-    "texto": "bolsa",
-    "concordancia": "amplia",
-    "negativa": true
-   },
-   "resumen": "Negativa agregada: «bolsa» (amplia) a la campaña"
-  },
-  {
-   "evento_id": "customers/1606422184/changeEvents/1793989578805551~0~3",
-   "ads_id": "24256799950",
-   "campana": "CU Argentina - GHG - Search",
-   "grupo": null,
-   "fecha": "2026-11-06 15:26:18",
-   "recurso": "CAMPAIGN_CRITERION",
-   "operacion": "CREATE",
-   "origen": "GOOGLE_ADS_WEB_CLIENT",
-   "campos": "campaign,criterionId,keyword.matchType,keyword.text,negative,resourceName",
-   "detalle": {
-    "texto": "como funciona",
-    "concordancia": "frase",
-    "negativa": true
-   },
-   "resumen": "Negativa agregada: «como funciona» (frase) a la campaña"
-  },
-  {
-   "evento_id": "customers/1606422184/changeEvents/1793989578805551~0~4",
-   "ads_id": "24256799950",
-   "campana": "CU Argentina - GHG - Search",
-   "grupo": null,
-   "fecha": "2026-11-06 15:26:18",
-   "recurso": "CAMPAIGN_CRITERION",
-   "operacion": "CREATE",
-   "origen": "GOOGLE_ADS_WEB_CLIENT",
-   "campos": "campaign,criterionId,keyword.matchType,keyword.text,negative,resourceName",
-   "detalle": {
-    "texto": "como funcionan",
-    "concordancia": "frase",
-    "negativa": true
-   },
-   "resumen": "Negativa agregada: «como funcionan» (frase) a la campaña"
-  },
-  {
-   "evento_id": "customers/1606422184/changeEvents/1793989578805551~0~5",
-   "ads_id": "24256799950",
-   "campana": "CU Argentina - GHG - Search",
-   "grupo": null,
-   "fecha": "2026-11-06 15:26:18",
-   "recurso": "CAMPAIGN_CRITERION",
-   "operacion": "CREATE",
-   "origen": "GOOGLE_ADS_WEB_CLIENT",
-   "campos": "campaign,criterionId,keyword.matchType,keyword.text,negative,resourceName",
-   "detalle": {
-    "texto": "qué son",
-    "concordancia": "frase",
-    "negativa": true
-   },
-   "resumen": "Negativa agregada: «qué son» (frase) a la campaña"
-  },
-  {
-   "evento_id": "customers/1606422184/changeEvents/1793989578805551~0~6",
-   "ads_id": "24256799950",
-   "campana": "CU Argentina - GHG - Search",
-   "grupo": null,
-   "fecha": "2026-11-06 15:26:18",
-   "recurso": "CAMPAIGN_CRITERION",
-   "operacion": "CREATE",
-   "origen": "GOOGLE_ADS_WEB_CLIENT",
-   "campos": "campaign,criterionId,keyword.matchType,keyword.text,negative,resourceName",
-   "detalle": {
-    "texto": "que son",
-    "concordancia": "frase",
-    "negativa": true
-   },
-   "resumen": "Negativa agregada: «que son» (frase) a la campaña"
-  },
-  {
-   "evento_id": "customers/1606422184/changeEvents/1793989608218109~0~0",
-   "ads_id": "24256799950",
-   "campana": "CU Argentina - GHG - Search",
-   "grupo": "GHG verificación",
-   "fecha": "2026-11-06 15:26:48",
-   "recurso": "AD",
-   "operacion": "UPDATE",
-   "origen": "GOOGLE_ADS_WEB_CLIENT",
-   "campos": "finalUrlSuffix,responsiveSearchAd.descriptions,responsiveSearchAd.headlines,trackingUrlTemplate",
-   "detalle": {
-    "descripciones_agregadas": [
-     "Organismo de certificación con más de 100 años y auditores propios en Argentina."
-    ],
-    "descripciones_quitadas": [
-     "Organismo de certificación acreditados por ANAB con más de 100 años en Argentina."
-    ]
-   },
-   "resumen": "Anuncio editado en «GHG verificación»: 1 descripciones nuevas"
-  },
-  {
-   "evento_id": "customers/1606422184/changeEvents/1793989683665279~0~0",
-   "ads_id": "24256799947",
-   "campana": "CU Argentina - Cadena de Custodia - Search",
-   "grupo": null,
-   "fecha": "2026-11-06 15:28:03",
-   "recurso": "CAMPAIGN_CRITERION",
-   "operacion": "CREATE",
-   "origen": "GOOGLE_ADS_WEB_CLIENT",
-   "campos": "campaign,criterionId,keyword.matchType,keyword.text,negative,resourceName",
-   "detalle": {
-    "texto": "org",
-    "concordancia": "amplia",
-    "negativa": true
-   },
-   "resumen": "Negativa agregada: «org» (amplia) a la campaña"
-  },
-  {
-   "evento_id": "customers/1606422184/changeEvents/1793989683665279~0~1",
-   "ads_id": "24256799947",
-   "campana": "CU Argentina - Cadena de Custodia - Search",
-   "grupo": null,
-   "fecha": "2026-11-06 15:28:03",
-   "recurso": "CAMPAIGN_CRITERION",
-   "operacion": "CREATE",
-   "origen": "GOOGLE_ADS_WEB_CLIENT",
-   "campos": "campaign,criterionId,keyword.matchType,keyword.text,negative,resourceName",
-   "detalle": {
-    "texto": "search",
-    "concordancia": "amplia",
-    "negativa": true
-   },
-   "resumen": "Negativa agregada: «search» (amplia) a la campaña"
-  },
-  {
-   "evento_id": "customers/1606422184/changeEvents/1793989683665279~0~2",
-   "ads_id": "24256799947",
-   "campana": "CU Argentina - Cadena de Custodia - Search",
-   "grupo": null,
-   "fecha": "2026-11-06 15:28:03",
-   "recurso": "CAMPAIGN_CRITERION",
-   "operacion": "CREATE",
-   "origen": "GOOGLE_ADS_WEB_CLIENT",
-   "campos": "campaign,criterionId,keyword.matchType,keyword.text,negative,resourceName",
-   "detalle": {
-    "texto": "buscador",
-    "concordancia": "amplia",
-    "negativa": true
-   },
-   "resumen": "Negativa agregada: «buscador» (amplia) a la campaña"
-  },
-  {
-   "evento_id": "customers/1606422184/changeEvents/1793989683665279~0~3",
-   "ads_id": "24256799947",
-   "campana": "CU Argentina - Cadena de Custodia - Search",
-   "grupo": null,
-   "fecha": "2026-11-06 15:28:03",
-   "recurso": "CAMPAIGN_CRITERION",
-   "operacion": "CREATE",
-   "origen": "GOOGLE_ADS_WEB_CLIENT",
-   "campos": "campaign,criterionId,keyword.matchType,keyword.text,negative,resourceName",
-   "detalle": {
-    "texto": "connect",
-    "concordancia": "amplia",
-    "negativa": true
-   },
-   "resumen": "Negativa agregada: «connect» (amplia) a la campaña"
-  },
-  {
-   "evento_id": "customers/1606422184/changeEvents/1793989683665279~0~4",
-   "ads_id": "24256799947",
-   "campana": "CU Argentina - Cadena de Custodia - Search",
-   "grupo": null,
-   "fecha": "2026-11-06 15:28:03",
-   "recurso": "CAMPAIGN_CRITERION",
-   "operacion": "CREATE",
-   "origen": "GOOGLE_ADS_WEB_CLIENT",
-   "campos": "campaign,criterionId,keyword.matchType,keyword.text,negative,resourceName",
-   "detalle": {
-    "texto": "document center",
-    "concordancia": "frase",
-    "negativa": true
-   },
-   "resumen": "Negativa agregada: «document center» (frase) a la campaña"
-  },
-  {
-   "evento_id": "customers/1606422184/changeEvents/1793989683665279~0~5",
-   "ads_id": "24256799947",
-   "campana": "CU Argentina - Cadena de Custodia - Search",
-   "grupo": null,
-   "fecha": "2026-11-06 15:28:03",
-   "recurso": "CAMPAIGN_CRITERION",
-   "operacion": "CREATE",
-   "origen": "GOOGLE_ADS_WEB_CLIENT",
-   "campos": "campaign,criterionId,keyword.matchType,keyword.text,negative,resourceName",
-   "detalle": {
-    "texto": "std",
-    "concordancia": "amplia",
-    "negativa": true
-   },
-   "resumen": "Negativa agregada: «std» (amplia) a la campaña"
-  },
-  {
-   "evento_id": "customers/1606422184/changeEvents/1793989683665279~0~6",
-   "ads_id": "24256799947",
-   "campana": "CU Argentina - Cadena de Custodia - Search",
-   "grupo": null,
-   "fecha": "2026-11-06 15:28:03",
-   "recurso": "CAMPAIGN_CRITERION",
-   "operacion": "CREATE",
-   "origen": "GOOGLE_ADS_WEB_CLIENT",
-   "campos": "campaign,criterionId,keyword.matchType,keyword.text,negative,resourceName",
-   "detalle": {
-    "texto": "bosques para todos",
-    "concordancia": "frase",
-    "negativa": true
-   },
-   "resumen": "Negativa agregada: «bosques para todos» (frase) a la campaña"
-  },
-  {
-   "evento_id": "customers/1606422184/changeEvents/1793989716981472~0~0",
-   "ads_id": "24256799947",
-   "campana": "CU Argentina - Cadena de Custodia - Search",
-   "grupo": "FSC compra",
-   "fecha": "2026-11-06 15:28:36",
-   "recurso": "AD_GROUP_CRITERION",
-   "operacion": "CREATE",
-   "origen": "GOOGLE_ADS_WEB_CLIENT",
-   "campos": "adGroup,criterionId,keyword.text,negative,resourceName,status",
-   "detalle": {
-    "texto": "certificacion fsc",
-    "concordancia": "exacta",
-    "negativa": false,
-    "estado_despues": "ENABLED"
-   },
-   "resumen": "Keyword agregada: «certificacion fsc» (exacta) en «FSC compra»"
-  },
-  {
-   "evento_id": "customers/1606422184/changeEvents/1793989716981472~0~1",
-   "ads_id": "24256799947",
-   "campana": "CU Argentina - Cadena de Custodia - Search",
-   "grupo": "FSC compra",
-   "fecha": "2026-11-06 15:28:36",
-   "recurso": "AD_GROUP_CRITERION",
-   "operacion": "CREATE",
-   "origen": "GOOGLE_ADS_WEB_CLIENT",
-   "campos": "adGroup,criterionId,keyword.text,negative,resourceName,status",
-   "detalle": {
-    "texto": "cadena de custodia fsc",
-    "concordancia": "exacta",
-    "negativa": false,
-    "estado_despues": "ENABLED"
-   },
-   "resumen": "Keyword agregada: «cadena de custodia fsc» (exacta) en «FSC compra»"
-  },
-  {
-   "evento_id": "customers/1606422184/changeEvents/1793989876462151~0~0",
-   "ads_id": "24251193083",
-   "campana": "CU Argentina - Agroexportación - Search",
-   "grupo": "EUDR proceso",
-   "fecha": "2026-11-06 15:31:16",
-   "recurso": "AD",
-   "operacion": "UPDATE",
-   "origen": "GOOGLE_ADS_WEB_CLIENT",
-   "campos": "finalUrlSuffix,responsiveSearchAd.descriptions,responsiveSearchAd.headlines,trackingUrlTemplate",
-   "detalle": {
-    "titulos_agregados": [
-     "Verificamos tu cadena EUDR",
-     "Debida diligencia verificada",
-     "Geolocalización verificada",
-     "Exportadores de soja y carne",
-     "Verificación EUDR Argentina"
-    ],
-    "titulos_quitados": [
-     "Qué exige EUDR",
-     "EUDR: due diligence",
-     "Geolocalización de lotes",
-     "Evaluación de riesgo EUDR",
-     "Certificación EUDR"
-    ],
-    "descripciones_agregadas": [
-     "Verificamos la debida diligencia EUDR de tu cadena: origen, geolocalización, trazabilidad.",
-     "Exportás soja, carne o madera a la UE? Contanos qué exportás y te cotizamos."
-    ],
-    "descripciones_quitadas": [
-     "Geolocalización, evaluación de riesgo y declaración de due diligence: qué pide EUDR.",
-     "Organismo de certificación con más de 100 años y presencia en 80+ países."
-    ]
-   },
-   "resumen": "Anuncio editado en «EUDR proceso»: +5 títulos, −5 títulos, 2 descripciones nuevas"
-  },
-  {
-   "evento_id": "customers/1606422184/changeEvents/1793989908924274~0~0",
-   "ads_id": "24251193083",
-   "campana": "CU Argentina - Agroexportación - Search",
-   "grupo": "EUDR proceso",
-   "fecha": "2026-11-06 15:31:48",
-   "recurso": "AD",
-   "operacion": "UPDATE",
-   "origen": "GOOGLE_ADS_WEB_CLIENT",
-   "campos": "finalUrlSuffix,responsiveSearchAd.descriptions,responsiveSearchAd.headlines,trackingUrlTemplate",
-   "detalle": {
-    "titulos_agregados": [
-     "Verificamos tu cadena EUDR"
-    ],
-    "titulos_quitados": [
-     "Certificación de origen"
-    ],
-    "descripciones_agregadas": [
-     "Verificamos que tu documentación y tus datos de origen cumplan el reglamento de la UE."
-    ],
-    "descripciones_quitadas": [
-     "Te explicamos qué documentación y qué datos de origen exige el reglamento de la UE."
-    ]
-   },
-   "resumen": "Anuncio editado en «EUDR proceso»: +1 títulos, −1 títulos, 1 descripciones nuevas"
-  },
-  {
-   "evento_id": "customers/1606422184/changeEvents/1793989930360457~0~0",
-   "ads_id": "24251193083",
-   "campana": "CU Argentina - Agroexportación - Search",
-   "grupo": "EUDR proceso",
-   "fecha": "2026-11-06 15:32:10",
-   "recurso": "AD_GROUP_CRITERION",
-   "operacion": "REMOVE",
-   "origen": "GOOGLE_ADS_WEB_CLIENT",
-   "campos": "adGroup,criterionId,finalUrls,keyword.matchType,keyword.text,negative,resourceName,status",
-   "detalle": {
-    "texto": "reglamento deforestacion union europea",
-    "concordancia": "frase",
-    "negativa": false,
-    "estado_antes": "ENABLED"
-   },
-   "resumen": "Keyword quitada: «reglamento deforestacion union europea» (frase) en «EUDR proceso»"
-  },
-  {
-   "evento_id": "customers/1606422184/changeEvents/1793989930360457~0~1",
-   "ads_id": "24251193083",
-   "campana": "CU Argentina - Agroexportación - Search",
-   "grupo": "EUDR proceso",
-   "fecha": "2026-11-06 15:32:10",
-   "recurso": "AD_GROUP_CRITERION",
-   "operacion": "CREATE",
-   "origen": "GOOGLE_ADS_WEB_CLIENT",
-   "campos": "adGroup,criterionId,finalUrls,keyword.text,negative,resourceName,status",
-   "detalle": {
-    "texto": "reglamento deforestacion union europea",
-    "concordancia": "exacta",
-    "negativa": false,
-    "estado_despues": "ENABLED",
-    "urls_despues": [
-     "https://argentina.controlunion.com/eudr-eu-deforestation-regulation/"
-    ]
-   },
-   "resumen": "Keyword agregada: «reglamento deforestacion union europea» (exacta) en «EUDR proceso»"
-  },
-  {
-   "evento_id": "customers/1606422184/changeEvents/1793989977096671~0~0",
-   "ads_id": "24251193083",
-   "campana": "CU Argentina - Agroexportación - Search",
-   "grupo": "EUDR proceso",
-   "fecha": "2026-11-06 15:32:57",
-   "recurso": "AD_GROUP_CRITERION",
-   "operacion": "CREATE",
-   "origen": "GOOGLE_ADS_WEB_CLIENT",
-   "campos": "adGroup,criterionId,keyword.text,negative,resourceName",
-   "detalle": {
-    "texto": "eudr",
-    "concordancia": "exacta",
-    "negativa": true
-   },
-   "resumen": "Negativa agregada: «eudr» (exacta) en «EUDR proceso»"
-  },
-  {
-   "evento_id": "customers/1606422184/changeEvents/1793990008070303~0~0",
-   "ads_id": "24251193083",
-   "campana": "CU Argentina - Agroexportación - Search",
-   "grupo": null,
-   "fecha": "2026-11-06 15:33:28",
-   "recurso": "CAMPAIGN_CRITERION",
-   "operacion": "CREATE",
-   "origen": "GOOGLE_ADS_WEB_CLIENT",
-   "campos": "campaign,criterionId,keyword.matchType,keyword.text,negative,resourceName",
-   "detalle": {
-    "texto": "faq",
-    "concordancia": "frase",
-    "negativa": true
-   },
-   "resumen": "Negativa agregada: «faq» (frase) a la campaña"
-  },
-  {
-   "evento_id": "customers/1606422184/changeEvents/1793990067105055~0~0",
-   "ads_id": "24256799938",
-   "campana": "CU Argentina - Biocombustible - Search",
-   "grupo": null,
-   "fecha": "2026-11-06 15:34:27",
-   "recurso": "CAMPAIGN_CRITERION",
-   "operacion": "CREATE",
-   "origen": "GOOGLE_ADS_WEB_CLIENT",
-   "campos": "campaign,criterionId,keyword.matchType,keyword.text,negative,resourceName",
-   "detalle": {
-    "texto": "certificates",
-    "concordancia": "frase",
-    "negativa": true
-   },
-   "resumen": "Negativa agregada: «certificates» (frase) a la campaña"
-  },
-  {
-   "evento_id": "customers/1606422184/changeEvents/1793990067105055~0~1",
-   "ads_id": "24256799938",
-   "campana": "CU Argentina - Biocombustible - Search",
-   "grupo": null,
-   "fecha": "2026-11-06 15:34:27",
-   "recurso": "CAMPAIGN_CRITERION",
-   "operacion": "CREATE",
-   "origen": "GOOGLE_ADS_WEB_CLIENT",
-   "campos": "campaign,criterionId,keyword.matchType,keyword.text,negative,resourceName",
-   "detalle": {
-    "texto": "iscc carbon",
-    "concordancia": "exacta",
-    "negativa": true
-   },
-   "resumen": "Negativa agregada: «iscc carbon» (exacta) a la campaña"
-  },
-  {
-   "evento_id": "customers/1606422184/changeEvents/1793990067105055~0~2",
-   "ads_id": "24256799938",
-   "campana": "CU Argentina - Biocombustible - Search",
-   "grupo": null,
-   "fecha": "2026-11-06 15:34:27",
-   "recurso": "CAMPAIGN_CRITERION",
-   "operacion": "CREATE",
-   "origen": "GOOGLE_ADS_WEB_CLIENT",
-   "campos": "campaign,criterionId,keyword.matchType,keyword.text,negative,resourceName",
-   "detalle": {
-    "texto": "hub",
-    "concordancia": "frase",
-    "negativa": true
-   },
-   "resumen": "Negativa agregada: «hub» (frase) a la campaña"
-  },
-  {
-   "evento_id": "customers/1606422184/changeEvents/1793990067105055~0~3",
-   "ads_id": "24256799938",
-   "campana": "CU Argentina - Biocombustible - Search",
-   "grupo": null,
-   "fecha": "2026-11-06 15:34:27",
-   "recurso": "CAMPAIGN_CRITERION",
-   "operacion": "CREATE",
-   "origen": "GOOGLE_ADS_WEB_CLIENT",
-   "campos": "campaign,criterionId,keyword.matchType,keyword.text,negative,resourceName",
-   "detalle": {
-    "texto": "client section",
-    "concordancia": "frase",
-    "negativa": true
-   },
-   "resumen": "Negativa agregada: «client section» (frase) a la campaña"
-  },
-  {
-   "evento_id": "customers/1606422184/changeEvents/1793990067105055~0~4",
-   "ads_id": "24256799938",
-   "campana": "CU Argentina - Biocombustible - Search",
-   "grupo": null,
-   "fecha": "2026-11-06 15:34:27",
-   "recurso": "CAMPAIGN_CRITERION",
-   "operacion": "CREATE",
-   "origen": "GOOGLE_ADS_WEB_CLIENT",
-   "campos": "campaign,criterionId,keyword.matchType,keyword.text,negative,resourceName",
-   "detalle": {
-    "texto": "logo",
-    "concordancia": "frase",
-    "negativa": true
-   },
-   "resumen": "Negativa agregada: «logo» (frase) a la campaña"
-  },
-  {
-   "evento_id": "customers/1606422184/changeEvents/1793990067105055~0~5",
-   "ads_id": "24256799938",
-   "campana": "CU Argentina - Biocombustible - Search",
-   "grupo": null,
-   "fecha": "2026-11-06 15:34:27",
-   "recurso": "CAMPAIGN_CRITERION",
-   "operacion": "CREATE",
-   "origen": "GOOGLE_ADS_WEB_CLIENT",
-   "campos": "campaign,criterionId,keyword.matchType,keyword.text,negative,resourceName",
-   "detalle": {
-    "texto": "material list",
-    "concordancia": "frase",
-    "negativa": true
-   },
-   "resumen": "Negativa agregada: «material list» (frase) a la campaña"
-  },
-  {
-   "evento_id": "customers/1606422184/changeEvents/1793990067105055~0~6",
-   "ads_id": "24256799938",
-   "campana": "CU Argentina - Biocombustible - Search",
-   "grupo": null,
-   "fecha": "2026-11-06 15:34:27",
-   "recurso": "CAMPAIGN_CRITERION",
-   "operacion": "CREATE",
-   "origen": "GOOGLE_ADS_WEB_CLIENT",
-   "campos": "campaign,criterionId,keyword.matchType,keyword.text,negative,resourceName",
-   "detalle": {
-    "texto": "list of materials",
-    "concordancia": "frase",
-    "negativa": true
-   },
-   "resumen": "Negativa agregada: «list of materials» (frase) a la campaña"
-  },
-  {
-   "evento_id": "customers/1606422184/changeEvents/1793990067105055~0~7",
-   "ads_id": "24256799938",
-   "campana": "CU Argentina - Biocombustible - Search",
-   "grupo": null,
-   "fecha": "2026-11-06 15:34:27",
-   "recurso": "CAMPAIGN_CRITERION",
-   "operacion": "CREATE",
-   "origen": "GOOGLE_ADS_WEB_CLIENT",
-   "campos": "campaign,criterionId,keyword.matchType,keyword.text,negative,resourceName",
-   "detalle": {
-    "texto": "que significa",
-    "concordancia": "frase",
-    "negativa": true
-   },
-   "resumen": "Negativa agregada: «que significa» (frase) a la campaña"
-  },
-  {
-   "evento_id": "customers/1606422184/changeEvents/1793990090132815~0~0",
-   "ads_id": "24256799938",
-   "campana": "CU Argentina - Biocombustible - Search",
-   "grupo": "ISCC EU compra",
-   "fecha": "2026-11-06 15:34:50",
-   "recurso": "AD_GROUP_CRITERION",
-   "operacion": "CREATE",
-   "origen": "GOOGLE_ADS_WEB_CLIENT",
-   "campos": "adGroup,criterionId,keyword.text,negative,resourceName",
-   "detalle": {
-    "texto": "plus",
-    "concordancia": "amplia",
-    "negativa": true
-   },
-   "resumen": "Negativa agregada: «plus» (amplia) en «ISCC EU compra»"
-  },
-  {
-   "evento_id": "customers/1606422184/changeEvents/1793990117579421~0~0",
-   "ads_id": "24256799938",
-   "campana": "CU Argentina - Biocombustible - Search",
-   "grupo": "ISCC EU compra",
-   "fecha": "2026-11-06 15:35:17",
-   "recurso": "AD_GROUP_CRITERION",
-   "operacion": "CREATE",
-   "origen": "GOOGLE_ADS_WEB_CLIENT",
-   "campos": "adGroup,criterionId,keyword.text,negative,resourceName,status",
-   "detalle": {
-    "texto": "certificacion iscc",
-    "concordancia": "exacta",
-    "negativa": false,
-    "estado_despues": "ENABLED"
-   },
-   "resumen": "Keyword agregada: «certificacion iscc» (exacta) en «ISCC EU compra»"
-  },
-  {
-   "evento_id": "customers/1606422184/changeEvents/1793990117579421~0~1",
-   "ads_id": "24256799938",
-   "campana": "CU Argentina - Biocombustible - Search",
-   "grupo": "ISCC EU compra",
-   "fecha": "2026-11-06 15:35:17",
-   "recurso": "AD_GROUP_CRITERION",
-   "operacion": "CREATE",
-   "origen": "GOOGLE_ADS_WEB_CLIENT",
-   "campos": "adGroup,criterionId,keyword.text,negative,resourceName,status",
-   "detalle": {
-    "texto": "certificado iscc",
-    "concordancia": "exacta",
-    "negativa": false,
-    "estado_despues": "ENABLED"
-   },
-   "resumen": "Keyword agregada: «certificado iscc» (exacta) en «ISCC EU compra»"
-  },
-  {
-   "evento_id": "customers/1606422184/changeEvents/1793990117579421~0~2",
-   "ads_id": "24256799938",
-   "campana": "CU Argentina - Biocombustible - Search",
-   "grupo": "ISCC EU compra",
-   "fecha": "2026-11-06 15:35:17",
-   "recurso": "AD_GROUP_CRITERION",
-   "operacion": "CREATE",
-   "origen": "GOOGLE_ADS_WEB_CLIENT",
-   "campos": "adGroup,criterionId,keyword.text,negative,resourceName,status",
-   "detalle": {
-    "texto": "iscc eu",
-    "concordancia": "exacta",
-    "negativa": false,
-    "estado_despues": "ENABLED"
-   },
-   "resumen": "Keyword agregada: «iscc eu» (exacta) en «ISCC EU compra»"
-  },
-  {
-   "evento_id": "customers/1606422184/changeEvents/1793990219165953~0~0",
-   "ads_id": "24256799938",
-   "campana": "CU Argentina - Biocombustible - Search",
-   "grupo": "RFS2 compra",
-   "fecha": "2026-11-06 15:36:59",
-   "recurso": "AD",
-   "operacion": "UPDATE",
-   "origen": "GOOGLE_ADS_WEB_CLIENT",
-   "campos": "finalUrlSuffix,responsiveSearchAd.descriptions,responsiveSearchAd.headlines,trackingUrlTemplate",
-   "detalle": {
-    "titulos_agregados": [
-     "Soja EPA para EE. UU",
-     "Verificación Soja EPA",
-     "Biodiésel al mercado de EE.UU"
-    ],
-    "titulos_quitados": [
-     "Certificación RFS2",
-     "Renewable Fuel Standard 2",
-     "Biodiésel al mercado de EE.UU."
-    ],
-    "descripciones_agregadas": [
-     "Verificamos soja EPA y biodiésel para exportar a EE. UU. bajo el RFS2 de la EPA."
-    ],
-    "descripciones_quitadas": [
-     "Auditores propios en Argentina con experiencia en plantas de biodiésel y aceiteras."
-    ]
-   },
-   "resumen": "Anuncio editado en «RFS2 compra»: +3 títulos, −3 títulos, 1 descripciones nuevas"
-  },
-  {
-   "evento_id": "customers/1606422184/changeEvents/1793990313813839~0~0",
-   "ads_id": "24256799941",
-   "campana": "CU Argentina - Agro sostentible - Search",
-   "grupo": null,
-   "fecha": "2026-11-06 15:38:33",
-   "recurso": "CAMPAIGN_CRITERION",
-   "operacion": "CREATE",
-   "origen": "GOOGLE_ADS_WEB_CLIENT",
-   "campos": "campaign,criterionId,keyword.matchType,keyword.text,negative,resourceName",
-   "detalle": {
-    "texto": "2bsvs",
-    "concordancia": "amplia",
-    "negativa": true
-   },
-   "resumen": "Negativa agregada: «2bsvs» (amplia) a la campaña"
-  },
-  {
-   "evento_id": "customers/1606422184/changeEvents/1793990313813839~0~1",
-   "ads_id": "24256799941",
-   "campana": "CU Argentina - Agro sostentible - Search",
-   "grupo": null,
-   "fecha": "2026-11-06 15:38:33",
-   "recurso": "CAMPAIGN_CRITERION",
-   "operacion": "CREATE",
-   "origen": "GOOGLE_ADS_WEB_CLIENT",
-   "campos": "campaign,criterionId,keyword.matchType,keyword.text,negative,resourceName",
-   "detalle": {
-    "texto": "logo",
-    "concordancia": "amplia",
-    "negativa": true
-   },
-   "resumen": "Negativa agregada: «logo» (amplia) a la campaña"
-  },
-  {
-   "evento_id": "customers/1606422184/changeEvents/1793990313813839~0~2",
-   "ads_id": "24256799941",
-   "campana": "CU Argentina - Agro sostentible - Search",
-   "grupo": null,
-   "fecha": "2026-11-06 15:38:33",
-   "recurso": "CAMPAIGN_CRITERION",
-   "operacion": "CREATE",
-   "origen": "GOOGLE_ADS_WEB_CLIENT",
-   "campos": "campaign,criterionId,keyword.matchType,keyword.text,negative,resourceName",
-   "detalle": {
-    "texto": "youtube",
-    "concordancia": "amplia",
-    "negativa": true
-   },
-   "resumen": "Negativa agregada: «youtube» (amplia) a la campaña"
-  },
-  {
-   "evento_id": "customers/1606422184/changeEvents/1793990811624079~0~0",
-   "ads_id": "24052475400",
-   "campana": "CU Canada - Canada Gap - Search",
-   "grupo": null,
-   "fecha": "2026-11-06 15:46:51",
-   "recurso": "CAMPAIGN_CRITERION",
-   "operacion": "CREATE",
-   "origen": "GOOGLE_ADS_WEB_CLIENT",
-   "campos": "campaign,criterionId,keyword.matchType,keyword.text,negative,resourceName",
-   "detalle": {
-    "texto": "cargill",
-    "concordancia": "amplia",
-    "negativa": true
-   },
-   "resumen": "Negativa agregada: «cargill» (amplia) a la campaña"
-  },
-  {
-   "evento_id": "customers/1606422184/changeEvents/1793990811624079~0~1",
-   "ads_id": "24052475400",
-   "campana": "CU Canada - Canada Gap - Search",
-   "grupo": null,
-   "fecha": "2026-11-06 15:46:51",
-   "recurso": "CAMPAIGN_CRITERION",
-   "operacion": "CREATE",
-   "origen": "GOOGLE_ADS_WEB_CLIENT",
-   "campos": "campaign,criterionId,keyword.matchType,keyword.text,negative,resourceName",
-   "detalle": {
-    "texto": "indocert",
-    "concordancia": "amplia",
-    "negativa": true
-   },
-   "resumen": "Negativa agregada: «indocert» (amplia) a la campaña"
-  },
-  {
-   "evento_id": "customers/1606422184/changeEvents/1793990811624079~0~2",
-   "ads_id": "24052475400",
-   "campana": "CU Canada - Canada Gap - Search",
-   "grupo": null,
-   "fecha": "2026-11-06 15:46:51",
-   "recurso": "CAMPAIGN_CRITERION",
-   "operacion": "CREATE",
-   "origen": "GOOGLE_ADS_WEB_CLIENT",
-   "campos": "campaign,criterionId,keyword.matchType,keyword.text,negative,resourceName",
-   "detalle": {
-    "texto": "consultant",
-    "concordancia": "amplia",
-    "negativa": true
-   },
-   "resumen": "Negativa agregada: «consultant» (amplia) a la campaña"
-  },
-  {
-   "evento_id": "customers/1606422184/changeEvents/1793990811624079~0~3",
-   "ads_id": "24052475400",
-   "campana": "CU Canada - Canada Gap - Search",
-   "grupo": null,
-   "fecha": "2026-11-06 15:46:51",
-   "recurso": "CAMPAIGN_CRITERION",
-   "operacion": "CREATE",
-   "origen": "GOOGLE_ADS_WEB_CLIENT",
-   "campos": "campaign,criterionId,keyword.matchType,keyword.text,negative,resourceName",
-   "detalle": {
-    "texto": "qsi",
-    "concordancia": "amplia",
-    "negativa": true
-   },
-   "resumen": "Negativa agregada: «qsi» (amplia) a la campaña"
-  },
-  {
-   "evento_id": "customers/1606422184/changeEvents/1793990811624079~0~4",
-   "ads_id": "24052475400",
-   "campana": "CU Canada - Canada Gap - Search",
-   "grupo": null,
-   "fecha": "2026-11-06 15:46:51",
-   "recurso": "CAMPAIGN_CRITERION",
-   "operacion": "CREATE",
-   "origen": "GOOGLE_ADS_WEB_CLIENT",
-   "campos": "campaign,criterionId,keyword.matchType,keyword.text,negative,resourceName",
-   "detalle": {
-    "texto": "supply chain management",
-    "concordancia": "frase",
-    "negativa": true
-   },
-   "resumen": "Negativa agregada: «supply chain management» (frase) a la campaña"
-  },
-  {
-   "evento_id": "customers/1606422184/changeEvents/1793990811624079~0~5",
-   "ads_id": "24052475400",
-   "campana": "CU Canada - Canada Gap - Search",
-   "grupo": null,
-   "fecha": "2026-11-06 15:46:51",
-   "recurso": "CAMPAIGN_CRITERION",
-   "operacion": "CREATE",
-   "origen": "GOOGLE_ADS_WEB_CLIENT",
-   "campos": "campaign,criterionId,keyword.matchType,keyword.text,negative,resourceName",
-   "detalle": {
-    "texto": "business",
-    "concordancia": "amplia",
-    "negativa": true
-   },
-   "resumen": "Negativa agregada: «business» (amplia) a la campaña"
-  },
-  {
-   "evento_id": "customers/1606422184/changeEvents/1793990811624079~0~6",
-   "ads_id": "24052475400",
-   "campana": "CU Canada - Canada Gap - Search",
-   "grupo": null,
-   "fecha": "2026-11-06 15:46:51",
-   "recurso": "CAMPAIGN_CRITERION",
-   "operacion": "CREATE",
-   "origen": "GOOGLE_ADS_WEB_CLIENT",
-   "campos": "campaign,criterionId,keyword.matchType,keyword.text,negative,resourceName",
-   "detalle": {
-    "texto": "haccp",
-    "concordancia": "amplia",
-    "negativa": true
-   },
-   "resumen": "Negativa agregada: «haccp» (amplia) a la campaña"
-  },
-  {
-   "evento_id": "customers/1606422184/changeEvents/1793990811624079~0~7",
-   "ads_id": "24052475400",
-   "campana": "CU Canada - Canada Gap - Search",
-   "grupo": null,
-   "fecha": "2026-11-06 15:46:51",
-   "recurso": "CAMPAIGN_CRITERION",
-   "operacion": "CREATE",
-   "origen": "GOOGLE_ADS_WEB_CLIENT",
-   "campos": "campaign,criterionId,keyword.matchType,keyword.text,negative,resourceName",
-   "detalle": {
-    "texto": "sqf",
-    "concordancia": "amplia",
-    "negativa": true
-   },
-   "resumen": "Negativa agregada: «sqf» (amplia) a la campaña"
-  },
-  {
-   "evento_id": "customers/1606422184/changeEvents/1793990811624079~0~8",
-   "ads_id": "24052475400",
-   "campana": "CU Canada - Canada Gap - Search",
-   "grupo": null,
-   "fecha": "2026-11-06 15:46:51",
-   "recurso": "CAMPAIGN_CRITERION",
-   "operacion": "CREATE",
-   "origen": "GOOGLE_ADS_WEB_CLIENT",
-   "campos": "campaign,criterionId,keyword.matchType,keyword.text,negative,resourceName",
-   "detalle": {
-    "texto": "brc",
-    "concordancia": "amplia",
-    "negativa": true
-   },
-   "resumen": "Negativa agregada: «brc» (amplia) a la campaña"
-  },
-  {
-   "evento_id": "customers/1606422184/changeEvents/1793990811624079~0~9",
-   "ads_id": "24052475400",
-   "campana": "CU Canada - Canada Gap - Search",
-   "grupo": null,
-   "fecha": "2026-11-06 15:46:51",
-   "recurso": "CAMPAIGN_CRITERION",
-   "operacion": "CREATE",
-   "origen": "GOOGLE_ADS_WEB_CLIENT",
-   "campos": "campaign,criterionId,keyword.matchType,keyword.text,negative,resourceName",
-   "detalle": {
-    "texto": "brcgs",
-    "concordancia": "amplia",
-    "negativa": true
-   },
-   "resumen": "Negativa agregada: «brcgs» (amplia) a la campaña"
-  },
-  {
-   "evento_id": "customers/1606422184/changeEvents/1793990811624079~0~10",
-   "ads_id": "24052475400",
-   "campana": "CU Canada - Canada Gap - Search",
-   "grupo": null,
-   "fecha": "2026-11-06 15:46:51",
-   "recurso": "CAMPAIGN_CRITERION",
-   "operacion": "CREATE",
-   "origen": "GOOGLE_ADS_WEB_CLIENT",
-   "campos": "campaign,criterionId,keyword.matchType,keyword.text,negative,resourceName",
-   "detalle": {
-    "texto": "steritech",
-    "concordancia": "amplia",
-    "negativa": true
-   },
-   "resumen": "Negativa agregada: «steritech» (amplia) a la campaña"
-  },
-  {
-   "evento_id": "customers/1606422184/changeEvents/1793990811624079~0~11",
-   "ads_id": "24052475400",
-   "campana": "CU Canada - Canada Gap - Search",
-   "grupo": null,
-   "fecha": "2026-11-06 15:46:51",
-   "recurso": "CAMPAIGN_CRITERION",
-   "operacion": "CREATE",
-   "origen": "GOOGLE_ADS_WEB_CLIENT",
-   "campos": "campaign,criterionId,keyword.matchType,keyword.text,negative,resourceName",
-   "detalle": {
-    "texto": "nsf",
-    "concordancia": "amplia",
-    "negativa": true
-   },
-   "resumen": "Negativa agregada: «nsf» (amplia) a la campaña"
-  },
-  {
-   "evento_id": "customers/1606422184/changeEvents/1793990811624079~0~12",
-   "ads_id": "24052475400",
-   "campana": "CU Canada - Canada Gap - Search",
-   "grupo": null,
-   "fecha": "2026-11-06 15:46:51",
-   "recurso": "CAMPAIGN_CRITERION",
-   "operacion": "CREATE",
-   "origen": "GOOGLE_ADS_WEB_CLIENT",
-   "campos": "campaign,criterionId,keyword.matchType,keyword.text,negative,resourceName",
-   "detalle": {
-    "texto": "forms",
-    "concordancia": "amplia",
-    "negativa": true
-   },
-   "resumen": "Negativa agregada: «forms» (amplia) a la campaña"
-  },
-  {
-   "evento_id": "customers/1606422184/changeEvents/1793991053909234~0~0",
-   "ads_id": "24052475400",
-   "campana": "CU Canada - Canada Gap - Search",
-   "grupo": "CanadaGAP cert",
-   "fecha": "2026-11-06 15:50:53",
-   "recurso": "AD_GROUP_CRITERION",
-   "operacion": "CREATE",
-   "origen": "GOOGLE_ADS_WEB_CLIENT",
-   "campos": "adGroup,criterionId,keyword.text,negative,resourceName,status",
-   "detalle": {
-    "texto": "canada gap",
-    "concordancia": "exacta",
-    "negativa": false,
-    "estado_despues": "ENABLED"
-   },
-   "resumen": "Keyword agregada: «canada gap» (exacta) en «CanadaGAP cert»"
-  },
-  {
-   "evento_id": "customers/1606422184/changeEvents/1793991053909234~0~1",
-   "ads_id": "24052475400",
-   "campana": "CU Canada - Canada Gap - Search",
-   "grupo": "CanadaGAP cert",
-   "fecha": "2026-11-06 15:50:53",
-   "recurso": "AD_GROUP_CRITERION",
-   "operacion": "CREATE",
-   "origen": "GOOGLE_ADS_WEB_CLIENT",
-   "campos": "adGroup,criterionId,keyword.text,negative,resourceName,status",
-   "detalle": {
-    "texto": "canadagap",
-    "concordancia": "exacta",
-    "negativa": false,
-    "estado_despues": "ENABLED"
-   },
-   "resumen": "Keyword agregada: «canadagap» (exacta) en «CanadaGAP cert»"
-  },
-  {
-   "evento_id": "customers/1606422184/changeEvents/1793991053909234~0~2",
-   "ads_id": "24052475400",
-   "campana": "CU Canada - Canada Gap - Search",
-   "grupo": "CanadaGAP cert",
-   "fecha": "2026-11-06 15:50:53",
-   "recurso": "AD_GROUP_CRITERION",
-   "operacion": "CREATE",
-   "origen": "GOOGLE_ADS_WEB_CLIENT",
-   "campos": "adGroup,criterionId,keyword.text,negative,resourceName,status",
-   "detalle": {
-    "texto": "canada gap",
-    "concordancia": "frase",
-    "negativa": false,
-    "estado_despues": "ENABLED"
-   },
-   "resumen": "Keyword agregada: «canada gap» (frase) en «CanadaGAP cert»"
-  },
-  {
-   "evento_id": "customers/1606422184/changeEvents/1793991072266680~0~0",
-   "ads_id": "24052475400",
-   "campana": "CU Canada - Canada Gap - Search",
-   "grupo": "CanadaGAP cert",
-   "fecha": "2026-11-06 15:51:12",
-   "recurso": "AD_GROUP_CRITERION",
-   "operacion": "UPDATE",
-   "origen": "GOOGLE_ADS_WEB_CLIENT",
-   "campos": "status",
-   "detalle": {
-    "negativa": false,
-    "estado_antes": "ENABLED",
-    "estado_despues": "PAUSED",
-    "texto": "canada gap consultant",
-    "concordancia": "amplia"
-   },
-   "resumen": "Keyword pausada: «canada gap consultant» (amplia) en «CanadaGAP cert»"
-  },
-  {
-   "evento_id": "customers/1606422184/changeEvents/1793991309074942~0~0",
-   "ads_id": "24052475400",
-   "campana": "CU Canada - Canada Gap - Search",
-   "grupo": "CanadaGAP cert",
-   "fecha": "2026-11-06 15:55:09",
-   "recurso": "AD",
-   "operacion": "UPDATE",
-   "origen": "GOOGLE_ADS_WEB_CLIENT",
-   "campos": "finalUrlSuffix,responsiveSearchAd.descriptions,responsiveSearchAd.headlines,trackingUrlTemplate",
-   "detalle": {
-    "titulos_agregados": [
-     "Fresh Produce Food Safety",
-     "CanadaGAP for Packers",
-     "Request a CanadaGAP Audit"
-    ],
-    "titulos_quitados": [
-     "Don't Risk It, Get Certified",
-     "Packing House Support",
-     "Contact Our Experts"
-    ],
-    "descripciones_agregadas": [
-     "We certify CanadaGAP for fruit and vegetable growers, packers and brokers.",
-     "CanadaGAP audits for farms, packing, storage, wholesale and brokerage.",
-     "Tell us your operation and crops. We confirm scope and audit dates."
-    ],
-    "descripciones_quitadas": [
-     "Certification to fit your needs by the CanadianGAP certification program.",
-     "Prepare producers, packers, handlers and brokers for audit requirements.",
-     "Contact Control Union to discuss CanadaGAP certification support."
-    ]
-   },
-   "resumen": "Anuncio editado en «CanadaGAP cert»: +3 títulos, −3 títulos, 3 descripciones nuevas"
-  },
-  {
-   "evento_id": "customers/1606422184/changeEvents/1793991414386656~0~0",
-   "ads_id": "24052475409",
-   "campana": "CU Canada - GLOBALG.A.P. - Search",
-   "grupo": "GLOBALG.A.P cert",
-   "fecha": "2026-11-06 15:56:54",
-   "recurso": "AD_GROUP_CRITERION",
-   "operacion": "UPDATE",
-   "origen": "GOOGLE_ADS_WEB_CLIENT",
-   "campos": "status",
-   "detalle": {
-    "negativa": false,
-    "estado_antes": "ENABLED",
-    "estado_despues": "PAUSED",
-    "texto": "global gap",
-    "concordancia": "amplia"
-   },
-   "resumen": "Keyword pausada: «global gap» (amplia) en «GLOBALG.A.P cert»"
-  },
-  {
-   "evento_id": "customers/1606422184/changeEvents/1793991421026821~0~0",
-   "ads_id": "24052475409",
-   "campana": "CU Canada - GLOBALG.A.P. - Search",
-   "grupo": "GLOBALG.A.P cert",
-   "fecha": "2026-11-06 15:57:01",
-   "recurso": "AD_GROUP_CRITERION",
-   "operacion": "UPDATE",
-   "origen": "GOOGLE_ADS_WEB_CLIENT",
-   "campos": "status",
-   "detalle": {
-    "negativa": false,
-    "estado_antes": "ENABLED",
-    "estado_despues": "PAUSED",
-    "texto": "global g a p",
-    "concordancia": "amplia"
-   },
-   "resumen": "Keyword pausada: «global g a p» (amplia) en «GLOBALG.A.P cert»"
-  },
-  {
-   "evento_id": "customers/1606422184/changeEvents/1793991427056791~0~0",
-   "ads_id": "24052475409",
-   "campana": "CU Canada - GLOBALG.A.P. - Search",
-   "grupo": "GLOBALG.A.P cert",
-   "fecha": "2026-11-06 15:57:07",
-   "recurso": "AD_GROUP_CRITERION",
-   "operacion": "UPDATE",
-   "origen": "GOOGLE_ADS_WEB_CLIENT",
-   "campos": "status",
-   "detalle": {
-    "negativa": false,
-    "estado_antes": "ENABLED",
-    "estado_despues": "PAUSED",
-    "texto": "globalgap",
-    "concordancia": "amplia"
-   },
-   "resumen": "Keyword pausada: «globalgap» (amplia) en «GLOBALG.A.P cert»"
-  },
-  {
-   "evento_id": "customers/1606422184/changeEvents/1793991446055468~0~0",
-   "ads_id": "24052475409",
-   "campana": "CU Canada - GLOBALG.A.P. - Search",
-   "grupo": "GLOBALG.A.P cert",
-   "fecha": "2026-11-06 15:57:26",
-   "recurso": "AD_GROUP_CRITERION",
-   "operacion": "CREATE",
-   "origen": "GOOGLE_ADS_WEB_CLIENT",
-   "campos": "adGroup,criterionId,keyword.text,negative,resourceName,status",
-   "detalle": {
-    "texto": "global gap",
-    "concordancia": "exacta",
-    "negativa": false,
-    "estado_despues": "ENABLED"
-   },
-   "resumen": "Keyword agregada: «global gap» (exacta) en «GLOBALG.A.P cert»"
-  },
-  {
-   "evento_id": "customers/1606422184/changeEvents/1793991446055468~0~1",
-   "ads_id": "24052475409",
-   "campana": "CU Canada - GLOBALG.A.P. - Search",
-   "grupo": "GLOBALG.A.P cert",
-   "fecha": "2026-11-06 15:57:26",
-   "recurso": "AD_GROUP_CRITERION",
-   "operacion": "CREATE",
-   "origen": "GOOGLE_ADS_WEB_CLIENT",
-   "campos": "adGroup,criterionId,keyword.text,negative,resourceName,status",
-   "detalle": {
-    "texto": "global gap",
-    "concordancia": "frase",
-    "negativa": false,
-    "estado_despues": "ENABLED"
-   },
-   "resumen": "Keyword agregada: «global gap» (frase) en «GLOBALG.A.P cert»"
-  },
-  {
-   "evento_id": "customers/1606422184/changeEvents/1793991446055468~0~2",
-   "ads_id": "24052475409",
-   "campana": "CU Canada - GLOBALG.A.P. - Search",
-   "grupo": "GLOBALG.A.P cert",
-   "fecha": "2026-11-06 15:57:26",
-   "recurso": "AD_GROUP_CRITERION",
-   "operacion": "CREATE",
-   "origen": "GOOGLE_ADS_WEB_CLIENT",
-   "campos": "adGroup,criterionId,keyword.text,negative,resourceName,status",
-   "detalle": {
-    "texto": "global g a p",
-    "concordancia": "frase",
-    "negativa": false,
-    "estado_despues": "ENABLED"
-   },
-   "resumen": "Keyword agregada: «global g a p» (frase) en «GLOBALG.A.P cert»"
-  },
-  {
-   "evento_id": "customers/1606422184/changeEvents/1793991580552543~0~0",
-   "ads_id": "24052475409",
-   "campana": "CU Canada - GLOBALG.A.P. - Search",
-   "grupo": null,
-   "fecha": "2026-11-06 15:59:40",
-   "recurso": "CAMPAIGN_CRITERION",
-   "operacion": "CREATE",
-   "origen": "GOOGLE_ADS_WEB_CLIENT",
-   "campos": "campaign,criterionId,keyword.matchType,keyword.text,negative,resourceName",
-   "detalle": {
-    "texto": "haccp",
-    "concordancia": "amplia",
-    "negativa": true
-   },
-   "resumen": "Negativa agregada: «haccp» (amplia) a la campaña"
-  },
-  {
-   "evento_id": "customers/1606422184/changeEvents/1793991580552543~0~1",
-   "ads_id": "24052475409",
-   "campana": "CU Canada - GLOBALG.A.P. - Search",
-   "grupo": null,
-   "fecha": "2026-11-06 15:59:40",
-   "recurso": "CAMPAIGN_CRITERION",
-   "operacion": "CREATE",
-   "origen": "GOOGLE_ADS_WEB_CLIENT",
-   "campos": "campaign,criterionId,keyword.matchType,keyword.text,negative,resourceName",
-   "detalle": {
-    "texto": "consultant",
-    "concordancia": "amplia",
-    "negativa": true
-   },
-   "resumen": "Negativa agregada: «consultant» (amplia) a la campaña"
-  },
-  {
-   "evento_id": "customers/1606422184/changeEvents/1793991580552543~0~2",
-   "ads_id": "24052475409",
-   "campana": "CU Canada - GLOBALG.A.P. - Search",
-   "grupo": null,
-   "fecha": "2026-11-06 15:59:40",
-   "recurso": "CAMPAIGN_CRITERION",
-   "operacion": "CREATE",
-   "origen": "GOOGLE_ADS_WEB_CLIENT",
-   "campos": "campaign,criterionId,keyword.matchType,keyword.text,negative,resourceName",
-   "detalle": {
-    "texto": "fao",
-    "concordancia": "amplia",
-    "negativa": true
-   },
-   "resumen": "Negativa agregada: «fao» (amplia) a la campaña"
-  },
-  {
-   "evento_id": "customers/1606422184/changeEvents/1793991580552543~0~3",
-   "ads_id": "24052475409",
-   "campana": "CU Canada - GLOBALG.A.P. - Search",
-   "grupo": null,
-   "fecha": "2026-11-06 15:59:40",
-   "recurso": "CAMPAIGN_CRITERION",
-   "operacion": "CREATE",
-   "origen": "GOOGLE_ADS_WEB_CLIENT",
-   "campos": "campaign,criterionId,keyword.matchType,keyword.text,negative,resourceName",
-   "detalle": {
-    "texto": "regenerative",
-    "concordancia": "amplia",
-    "negativa": true
-   },
-   "resumen": "Negativa agregada: «regenerative» (amplia) a la campaña"
-  },
-  {
-   "evento_id": "customers/1606422184/changeEvents/1793991580552543~0~4",
-   "ads_id": "24052475409",
-   "campana": "CU Canada - GLOBALG.A.P. - Search",
-   "grupo": null,
-   "fecha": "2026-11-06 15:59:40",
-   "recurso": "CAMPAIGN_CRITERION",
-   "operacion": "CREATE",
-   "origen": "GOOGLE_ADS_WEB_CLIENT",
-   "campos": "campaign,criterionId,keyword.matchType,keyword.text,negative,resourceName",
-   "detalle": {
-    "texto": "labels",
-    "concordancia": "amplia",
-    "negativa": true
-   },
-   "resumen": "Negativa agregada: «labels» (amplia) a la campaña"
-  },
-  {
-   "evento_id": "customers/1606422184/changeEvents/1793991580552543~0~5",
-   "ads_id": "24052475409",
-   "campana": "CU Canada - GLOBALG.A.P. - Search",
-   "grupo": null,
-   "fecha": "2026-11-06 15:59:40",
-   "recurso": "CAMPAIGN_CRITERION",
-   "operacion": "CREATE",
-   "origen": "GOOGLE_ADS_WEB_CLIENT",
-   "campos": "campaign,criterionId,keyword.matchType,keyword.text,negative,resourceName",
-   "detalle": {
-    "texto": "fda",
-    "concordancia": "amplia",
-    "negativa": true
-   },
-   "resumen": "Negativa agregada: «fda» (amplia) a la campaña"
-  },
-  {
-   "evento_id": "customers/1606422184/changeEvents/1793991580552543~0~6",
-   "ads_id": "24052475409",
-   "campana": "CU Canada - GLOBALG.A.P. - Search",
-   "grupo": null,
-   "fecha": "2026-11-06 15:59:40",
-   "recurso": "CAMPAIGN_CRITERION",
-   "operacion": "CREATE",
-   "origen": "GOOGLE_ADS_WEB_CLIENT",
-   "campos": "campaign,criterionId,keyword.matchType,keyword.text,negative,resourceName",
-   "detalle": {
-    "texto": "codex",
-    "concordancia": "amplia",
-    "negativa": true
-   },
-   "resumen": "Negativa agregada: «codex» (amplia) a la campaña"
-  },
-  {
-   "evento_id": "customers/1606422184/changeEvents/1793991580552543~0~7",
-   "ads_id": "24052475409",
-   "campana": "CU Canada - GLOBALG.A.P. - Search",
-   "grupo": null,
-   "fecha": "2026-11-06 15:59:40",
-   "recurso": "CAMPAIGN_CRITERION",
-   "operacion": "CREATE",
-   "origen": "GOOGLE_ADS_WEB_CLIENT",
-   "campos": "campaign,criterionId,keyword.matchType,keyword.text,negative,resourceName",
-   "detalle": {
-    "texto": "gfsi",
-    "concordancia": "amplia",
-    "negativa": true
-   },
-   "resumen": "Negativa agregada: «gfsi» (amplia) a la campaña"
-  },
-  {
-   "evento_id": "customers/1606422184/changeEvents/1793991580552543~0~8",
-   "ads_id": "24052475409",
-   "campana": "CU Canada - GLOBALG.A.P. - Search",
-   "grupo": null,
-   "fecha": "2026-11-06 15:59:40",
-   "recurso": "CAMPAIGN_CRITERION",
-   "operacion": "CREATE",
-   "origen": "GOOGLE_ADS_WEB_CLIENT",
-   "campos": "campaign,criterionId,keyword.matchType,keyword.text,negative,resourceName",
-   "detalle": {
-    "texto": "sqf",
-    "concordancia": "amplia",
-    "negativa": true
-   },
-   "resumen": "Negativa agregada: «sqf» (amplia) a la campaña"
-  },
-  {
-   "evento_id": "customers/1606422184/changeEvents/1793991580552543~0~9",
-   "ads_id": "24052475409",
-   "campana": "CU Canada - GLOBALG.A.P. - Search",
-   "grupo": null,
-   "fecha": "2026-11-06 15:59:40",
-   "recurso": "CAMPAIGN_CRITERION",
-   "operacion": "CREATE",
-   "origen": "GOOGLE_ADS_WEB_CLIENT",
-   "campos": "campaign,criterionId,keyword.matchType,keyword.text,negative,resourceName",
-   "detalle": {
-    "texto": "brc",
-    "concordancia": "amplia",
-    "negativa": true
-   },
-   "resumen": "Negativa agregada: «brc» (amplia) a la campaña"
-  },
-  {
-   "evento_id": "customers/1606422184/changeEvents/1793991580552543~0~10",
-   "ads_id": "24052475409",
-   "campana": "CU Canada - GLOBALG.A.P. - Search",
-   "grupo": null,
-   "fecha": "2026-11-06 15:59:40",
-   "recurso": "CAMPAIGN_CRITERION",
-   "operacion": "CREATE",
-   "origen": "GOOGLE_ADS_WEB_CLIENT",
-   "campos": "campaign,criterionId,keyword.matchType,keyword.text,negative,resourceName",
-   "detalle": {
-    "texto": "brcgs",
-    "concordancia": "amplia",
-    "negativa": true
-   },
-   "resumen": "Negativa agregada: «brcgs» (amplia) a la campaña"
-  },
-  {
-   "evento_id": "customers/1606422184/changeEvents/1793991580552543~0~11",
-   "ads_id": "24052475409",
-   "campana": "CU Canada - GLOBALG.A.P. - Search",
-   "grupo": null,
-   "fecha": "2026-11-06 15:59:40",
-   "recurso": "CAMPAIGN_CRITERION",
-   "operacion": "CREATE",
-   "origen": "GOOGLE_ADS_WEB_CLIENT",
-   "campos": "campaign,criterionId,keyword.matchType,keyword.text,negative,resourceName",
-   "detalle": {
-    "texto": "database",
-    "concordancia": "amplia",
-    "negativa": true
-   },
-   "resumen": "Negativa agregada: «database» (amplia) a la campaña"
-  },
-  {
-   "evento_id": "customers/1606422184/changeEvents/1793991681644360~0~0",
-   "ads_id": "24052475409",
-   "campana": "CU Canada - GLOBALG.A.P. - Search",
-   "grupo": "GLOBALG.A.P cert",
-   "fecha": "2026-11-06 16:01:21",
-   "recurso": "AD",
-   "operacion": "UPDATE",
-   "origen": "GOOGLE_ADS_WEB_CLIENT",
-   "campos": "finalUrlSuffix,responsiveSearchAd.descriptions,responsiveSearchAd.headlines,trackingUrlTemplate",
-   "detalle": {
-    "titulos_agregados": [
-     "GLOBALG.A.P. IFA Audit",
-     "Request a Global GAP Audit",
-     "Global GAP Audit in Canada",
-     "Control Union Canada"
-    ],
-    "titulos_quitados": [
-     "Don't Risk It, Get Certified",
-     "Contact Our Experts",
-     "Market Access Support",
-     "Improve Farm Compliance"
-    ],
-    "descripciones_agregadas": [
-     "Tell us your farm and crops. We confirm scope, requirements and audit dates.",
-     "We certify GLOBALG.A.P. IFA and chain of custody for farms and handlers in Canada."
-    ],
-    "descripciones_quitadas": [
-     "Support food safety, traceability and farm assurance certification needs.",
-     "Prepare for GLOBALG.A.P. audits with a practical certification partner."
-    ]
-   },
-   "resumen": "Anuncio editado en «GLOBALG.A.P cert»: +4 títulos, −4 títulos, 2 descripciones nuevas"
-  },
   {
    "evento_id": "customers/1606422184/changeEvents/1794323414910729~0~0",
    "ads_id": "24164538908",
@@ -4517,6 +2817,1098 @@
     "estado_despues": "PAUSED"
    },
    "resumen": "Configuración de la campaña editada"
+  },
+  {
+   "evento_id": "customers/1606422184/changeEvents/1796399723442191~0~2",
+   "ads_id": "24409220059",
+   "campana": "CU Argentina - Smeta - Search",
+   "grupo": "SMETA compra",
+   "fecha": "2026-12-04 12:55:23",
+   "recurso": "AD_GROUP_ASSET",
+   "operacion": "CREATE",
+   "origen": "GOOGLE_ADS_API",
+   "campos": "adGroup,asset,fieldType,resourceName",
+   "detalle": {},
+   "resumen": "ad_group_asset create"
+  },
+  {
+   "evento_id": "customers/1606422184/changeEvents/1796399723442191~0~3",
+   "ads_id": "24409220059",
+   "campana": "CU Argentina - Smeta - Search",
+   "grupo": "SMETA compra",
+   "fecha": "2026-12-04 12:55:23",
+   "recurso": "AD_GROUP_ASSET",
+   "operacion": "CREATE",
+   "origen": "GOOGLE_ADS_API",
+   "campos": "adGroup,asset,fieldType,resourceName",
+   "detalle": {},
+   "resumen": "ad_group_asset create"
+  },
+  {
+   "evento_id": "customers/1606422184/changeEvents/1796419043636591~0~10",
+   "ads_id": "24256799941",
+   "campana": "CU Argentina - Agro sostentible - Search",
+   "grupo": "FTUSA",
+   "fecha": "2026-12-04 18:17:23",
+   "recurso": "AD_GROUP_ASSET",
+   "operacion": "CREATE",
+   "origen": "GOOGLE_ADS_API",
+   "campos": "adGroup,asset,fieldType,resourceName",
+   "detalle": {},
+   "resumen": "ad_group_asset create"
+  },
+  {
+   "evento_id": "customers/1606422184/changeEvents/1796419043636591~0~11",
+   "ads_id": "24256799941",
+   "campana": "CU Argentina - Agro sostentible - Search",
+   "grupo": "FTUSA",
+   "fecha": "2026-12-04 18:17:23",
+   "recurso": "AD_GROUP_ASSET",
+   "operacion": "CREATE",
+   "origen": "GOOGLE_ADS_API",
+   "campos": "adGroup,asset,fieldType,resourceName",
+   "detalle": {},
+   "resumen": "ad_group_asset create"
+  },
+  {
+   "evento_id": "customers/1606422184/changeEvents/1796419043636591~0~12",
+   "ads_id": "24251193083",
+   "campana": "CU Argentina - Agroexportación - Search",
+   "grupo": "EUDR compra",
+   "fecha": "2026-12-04 18:17:23",
+   "recurso": "AD_GROUP_ASSET",
+   "operacion": "CREATE",
+   "origen": "GOOGLE_ADS_API",
+   "campos": "adGroup,asset,fieldType,resourceName",
+   "detalle": {},
+   "resumen": "ad_group_asset create"
+  },
+  {
+   "evento_id": "customers/1606422184/changeEvents/1796419043636591~0~13",
+   "ads_id": "24251193083",
+   "campana": "CU Argentina - Agroexportación - Search",
+   "grupo": "EUDR compra",
+   "fecha": "2026-12-04 18:17:23",
+   "recurso": "AD_GROUP_ASSET",
+   "operacion": "CREATE",
+   "origen": "GOOGLE_ADS_API",
+   "campos": "adGroup,asset,fieldType,resourceName",
+   "detalle": {},
+   "resumen": "ad_group_asset create"
+  },
+  {
+   "evento_id": "customers/1606422184/changeEvents/1796419043636591~0~14",
+   "ads_id": "24251193083",
+   "campana": "CU Argentina - Agroexportación - Search",
+   "grupo": "EUDR proceso",
+   "fecha": "2026-12-04 18:17:23",
+   "recurso": "AD_GROUP_ASSET",
+   "operacion": "CREATE",
+   "origen": "GOOGLE_ADS_API",
+   "campos": "adGroup,asset,fieldType,resourceName",
+   "detalle": {},
+   "resumen": "ad_group_asset create"
+  },
+  {
+   "evento_id": "customers/1606422184/changeEvents/1796419043636591~0~15",
+   "ads_id": "24251193083",
+   "campana": "CU Argentina - Agroexportación - Search",
+   "grupo": "EUDR proceso",
+   "fecha": "2026-12-04 18:17:23",
+   "recurso": "AD_GROUP_ASSET",
+   "operacion": "CREATE",
+   "origen": "GOOGLE_ADS_API",
+   "campos": "adGroup,asset,fieldType,resourceName",
+   "detalle": {},
+   "resumen": "ad_group_asset create"
+  },
+  {
+   "evento_id": "customers/1606422184/changeEvents/1796419043636591~0~16",
+   "ads_id": "24256799938",
+   "campana": "CU Argentina - Biocombustible - Search",
+   "grupo": "2BS compra",
+   "fecha": "2026-12-04 18:17:23",
+   "recurso": "AD_GROUP_ASSET",
+   "operacion": "CREATE",
+   "origen": "GOOGLE_ADS_API",
+   "campos": "adGroup,asset,fieldType,resourceName",
+   "detalle": {},
+   "resumen": "ad_group_asset create"
+  },
+  {
+   "evento_id": "customers/1606422184/changeEvents/1796419043636591~0~17",
+   "ads_id": "24256799938",
+   "campana": "CU Argentina - Biocombustible - Search",
+   "grupo": "2BS compra",
+   "fecha": "2026-12-04 18:17:23",
+   "recurso": "AD_GROUP_ASSET",
+   "operacion": "CREATE",
+   "origen": "GOOGLE_ADS_API",
+   "campos": "adGroup,asset,fieldType,resourceName",
+   "detalle": {},
+   "resumen": "ad_group_asset create"
+  },
+  {
+   "evento_id": "customers/1606422184/changeEvents/1796419043636591~0~18",
+   "ads_id": "24256799938",
+   "campana": "CU Argentina - Biocombustible - Search",
+   "grupo": "RFS2 compra",
+   "fecha": "2026-12-04 18:17:23",
+   "recurso": "AD_GROUP_ASSET",
+   "operacion": "CREATE",
+   "origen": "GOOGLE_ADS_API",
+   "campos": "adGroup,asset,fieldType,resourceName",
+   "detalle": {},
+   "resumen": "ad_group_asset create"
+  },
+  {
+   "evento_id": "customers/1606422184/changeEvents/1796419043636591~0~19",
+   "ads_id": "24256799938",
+   "campana": "CU Argentina - Biocombustible - Search",
+   "grupo": "RFS2 compra",
+   "fecha": "2026-12-04 18:17:23",
+   "recurso": "AD_GROUP_ASSET",
+   "operacion": "CREATE",
+   "origen": "GOOGLE_ADS_API",
+   "campos": "adGroup,asset,fieldType,resourceName",
+   "detalle": {},
+   "resumen": "ad_group_asset create"
+  },
+  {
+   "evento_id": "customers/1606422184/changeEvents/1796419043636591~0~20",
+   "ads_id": "24256799947",
+   "campana": "CU Argentina - Cadena de Custodia - Search",
+   "grupo": "FSC compra",
+   "fecha": "2026-12-04 18:17:23",
+   "recurso": "AD_GROUP_ASSET",
+   "operacion": "CREATE",
+   "origen": "GOOGLE_ADS_API",
+   "campos": "adGroup,asset,fieldType,resourceName",
+   "detalle": {},
+   "resumen": "ad_group_asset create"
+  },
+  {
+   "evento_id": "customers/1606422184/changeEvents/1796419043636591~0~21",
+   "ads_id": "24256799947",
+   "campana": "CU Argentina - Cadena de Custodia - Search",
+   "grupo": "FSC compra",
+   "fecha": "2026-12-04 18:17:23",
+   "recurso": "AD_GROUP_ASSET",
+   "operacion": "CREATE",
+   "origen": "GOOGLE_ADS_API",
+   "campos": "adGroup,asset,fieldType,resourceName",
+   "detalle": {},
+   "resumen": "ad_group_asset create"
+  },
+  {
+   "evento_id": "customers/1606422184/changeEvents/1796419043636591~0~22",
+   "ads_id": "24256799947",
+   "campana": "CU Argentina - Cadena de Custodia - Search",
+   "grupo": "FSC sector",
+   "fecha": "2026-12-04 18:17:23",
+   "recurso": "AD_GROUP_ASSET",
+   "operacion": "CREATE",
+   "origen": "GOOGLE_ADS_API",
+   "campos": "adGroup,asset,fieldType,resourceName",
+   "detalle": {},
+   "resumen": "ad_group_asset create"
+  },
+  {
+   "evento_id": "customers/1606422184/changeEvents/1796419043636591~0~23",
+   "ads_id": "24256799947",
+   "campana": "CU Argentina - Cadena de Custodia - Search",
+   "grupo": "FSC sector",
+   "fecha": "2026-12-04 18:17:23",
+   "recurso": "AD_GROUP_ASSET",
+   "operacion": "CREATE",
+   "origen": "GOOGLE_ADS_API",
+   "campos": "adGroup,asset,fieldType,resourceName",
+   "detalle": {},
+   "resumen": "ad_group_asset create"
+  },
+  {
+   "evento_id": "customers/1606422184/changeEvents/1796419044561023~0~8",
+   "ads_id": "24256799941",
+   "campana": "CU Argentina - Agro sostentible - Search",
+   "grupo": "FTUSA",
+   "fecha": "2026-12-04 18:17:24",
+   "recurso": "AD_GROUP_ASSET",
+   "operacion": "CREATE",
+   "origen": "GOOGLE_ADS_API",
+   "campos": "adGroup,asset,fieldType,resourceName",
+   "detalle": {},
+   "resumen": "ad_group_asset create"
+  },
+  {
+   "evento_id": "customers/1606422184/changeEvents/1796419044561023~0~9",
+   "ads_id": "24256799941",
+   "campana": "CU Argentina - Agro sostentible - Search",
+   "grupo": "FTUSA",
+   "fecha": "2026-12-04 18:17:24",
+   "recurso": "AD_GROUP_ASSET",
+   "operacion": "CREATE",
+   "origen": "GOOGLE_ADS_API",
+   "campos": "adGroup,asset,fieldType,resourceName",
+   "detalle": {},
+   "resumen": "ad_group_asset create"
+  },
+  {
+   "evento_id": "customers/1606422184/changeEvents/1796419044561023~0~10",
+   "ads_id": "24256799941",
+   "campana": "CU Argentina - Agro sostentible - Search",
+   "grupo": "RTRS COC",
+   "fecha": "2026-12-04 18:17:24",
+   "recurso": "AD_GROUP_ASSET",
+   "operacion": "CREATE",
+   "origen": "GOOGLE_ADS_API",
+   "campos": "adGroup,asset,fieldType,resourceName",
+   "detalle": {},
+   "resumen": "ad_group_asset create"
+  },
+  {
+   "evento_id": "customers/1606422184/changeEvents/1796419044561023~0~11",
+   "ads_id": "24256799941",
+   "campana": "CU Argentina - Agro sostentible - Search",
+   "grupo": "RTRS COC",
+   "fecha": "2026-12-04 18:17:24",
+   "recurso": "AD_GROUP_ASSET",
+   "operacion": "CREATE",
+   "origen": "GOOGLE_ADS_API",
+   "campos": "adGroup,asset,fieldType,resourceName",
+   "detalle": {},
+   "resumen": "ad_group_asset create"
+  },
+  {
+   "evento_id": "customers/1606422184/changeEvents/1796419044561023~0~12",
+   "ads_id": "24251193083",
+   "campana": "CU Argentina - Agroexportación - Search",
+   "grupo": "EUDR compra",
+   "fecha": "2026-12-04 18:17:24",
+   "recurso": "AD_GROUP_ASSET",
+   "operacion": "CREATE",
+   "origen": "GOOGLE_ADS_API",
+   "campos": "adGroup,asset,fieldType,resourceName",
+   "detalle": {},
+   "resumen": "ad_group_asset create"
+  },
+  {
+   "evento_id": "customers/1606422184/changeEvents/1796419044561023~0~13",
+   "ads_id": "24251193083",
+   "campana": "CU Argentina - Agroexportación - Search",
+   "grupo": "EUDR compra",
+   "fecha": "2026-12-04 18:17:24",
+   "recurso": "AD_GROUP_ASSET",
+   "operacion": "CREATE",
+   "origen": "GOOGLE_ADS_API",
+   "campos": "adGroup,asset,fieldType,resourceName",
+   "detalle": {},
+   "resumen": "ad_group_asset create"
+  },
+  {
+   "evento_id": "customers/1606422184/changeEvents/1796419044561023~0~14",
+   "ads_id": "24251193083",
+   "campana": "CU Argentina - Agroexportación - Search",
+   "grupo": "EUDR proceso",
+   "fecha": "2026-12-04 18:17:24",
+   "recurso": "AD_GROUP_ASSET",
+   "operacion": "CREATE",
+   "origen": "GOOGLE_ADS_API",
+   "campos": "adGroup,asset,fieldType,resourceName",
+   "detalle": {},
+   "resumen": "ad_group_asset create"
+  },
+  {
+   "evento_id": "customers/1606422184/changeEvents/1796419044561023~0~15",
+   "ads_id": "24251193083",
+   "campana": "CU Argentina - Agroexportación - Search",
+   "grupo": "EUDR proceso",
+   "fecha": "2026-12-04 18:17:24",
+   "recurso": "AD_GROUP_ASSET",
+   "operacion": "CREATE",
+   "origen": "GOOGLE_ADS_API",
+   "campos": "adGroup,asset,fieldType,resourceName",
+   "detalle": {},
+   "resumen": "ad_group_asset create"
+  },
+  {
+   "evento_id": "customers/1606422184/changeEvents/1796419044561023~0~16",
+   "ads_id": "24256799944",
+   "campana": "CU Argentina - Industria - Search",
+   "grupo": "FSSC compra",
+   "fecha": "2026-12-04 18:17:24",
+   "recurso": "AD_GROUP_ASSET",
+   "operacion": "CREATE",
+   "origen": "GOOGLE_ADS_API",
+   "campos": "adGroup,asset,fieldType,resourceName",
+   "detalle": {},
+   "resumen": "ad_group_asset create"
+  },
+  {
+   "evento_id": "customers/1606422184/changeEvents/1796419044561023~0~17",
+   "ads_id": "24256799944",
+   "campana": "CU Argentina - Industria - Search",
+   "grupo": "FSSC compra",
+   "fecha": "2026-12-04 18:17:24",
+   "recurso": "AD_GROUP_ASSET",
+   "operacion": "CREATE",
+   "origen": "GOOGLE_ADS_API",
+   "campos": "adGroup,asset,fieldType,resourceName",
+   "detalle": {},
+   "resumen": "ad_group_asset create"
+  },
+  {
+   "evento_id": "customers/1606422184/changeEvents/1796419044561023~0~18",
+   "ads_id": "24256799944",
+   "campana": "CU Argentina - Industria - Search",
+   "grupo": "FSSC proceso",
+   "fecha": "2026-12-04 18:17:24",
+   "recurso": "AD_GROUP_ASSET",
+   "operacion": "CREATE",
+   "origen": "GOOGLE_ADS_API",
+   "campos": "adGroup,asset,fieldType,resourceName",
+   "detalle": {},
+   "resumen": "ad_group_asset create"
+  },
+  {
+   "evento_id": "customers/1606422184/changeEvents/1796419044561023~0~19",
+   "ads_id": "24256799944",
+   "campana": "CU Argentina - Industria - Search",
+   "grupo": "FSSC proceso",
+   "fecha": "2026-12-04 18:17:24",
+   "recurso": "AD_GROUP_ASSET",
+   "operacion": "CREATE",
+   "origen": "GOOGLE_ADS_API",
+   "campos": "adGroup,asset,fieldType,resourceName",
+   "detalle": {},
+   "resumen": "ad_group_asset create"
+  },
+  {
+   "evento_id": "customers/1606422184/changeEvents/1796419044561023~0~20",
+   "ads_id": "24409220059",
+   "campana": "CU Argentina - Smeta - Search",
+   "grupo": "SMETA proceso",
+   "fecha": "2026-12-04 18:17:24",
+   "recurso": "AD_GROUP_ASSET",
+   "operacion": "CREATE",
+   "origen": "GOOGLE_ADS_API",
+   "campos": "adGroup,asset,fieldType,resourceName",
+   "detalle": {},
+   "resumen": "ad_group_asset create"
+  },
+  {
+   "evento_id": "customers/1606422184/changeEvents/1796419044561023~0~21",
+   "ads_id": "24409220059",
+   "campana": "CU Argentina - Smeta - Search",
+   "grupo": "SMETA proceso",
+   "fecha": "2026-12-04 18:17:24",
+   "recurso": "AD_GROUP_ASSET",
+   "operacion": "CREATE",
+   "origen": "GOOGLE_ADS_API",
+   "campos": "adGroup,asset,fieldType,resourceName",
+   "detalle": {},
+   "resumen": "ad_group_asset create"
+  },
+  {
+   "evento_id": "customers/1606422184/changeEvents/1796419045696367~0~10",
+   "ads_id": "24256799941",
+   "campana": "CU Argentina - Agro sostentible - Search",
+   "grupo": "Regenagri",
+   "fecha": "2026-12-04 18:17:25",
+   "recurso": "AD_GROUP_ASSET",
+   "operacion": "CREATE",
+   "origen": "GOOGLE_ADS_API",
+   "campos": "adGroup,asset,fieldType,resourceName",
+   "detalle": {},
+   "resumen": "ad_group_asset create"
+  },
+  {
+   "evento_id": "customers/1606422184/changeEvents/1796419045696367~0~11",
+   "ads_id": "24256799941",
+   "campana": "CU Argentina - Agro sostentible - Search",
+   "grupo": "Regenagri",
+   "fecha": "2026-12-04 18:17:25",
+   "recurso": "AD_GROUP_ASSET",
+   "operacion": "CREATE",
+   "origen": "GOOGLE_ADS_API",
+   "campos": "adGroup,asset,fieldType,resourceName",
+   "detalle": {},
+   "resumen": "ad_group_asset create"
+  },
+  {
+   "evento_id": "customers/1606422184/changeEvents/1796419045696367~0~12",
+   "ads_id": "24251193083",
+   "campana": "CU Argentina - Agroexportación - Search",
+   "grupo": "EUDR compra",
+   "fecha": "2026-12-04 18:17:25",
+   "recurso": "AD_GROUP_ASSET",
+   "operacion": "CREATE",
+   "origen": "GOOGLE_ADS_API",
+   "campos": "adGroup,asset,fieldType,resourceName",
+   "detalle": {},
+   "resumen": "ad_group_asset create"
+  },
+  {
+   "evento_id": "customers/1606422184/changeEvents/1796419045696367~0~13",
+   "ads_id": "24251193083",
+   "campana": "CU Argentina - Agroexportación - Search",
+   "grupo": "EUDR compra",
+   "fecha": "2026-12-04 18:17:25",
+   "recurso": "AD_GROUP_ASSET",
+   "operacion": "CREATE",
+   "origen": "GOOGLE_ADS_API",
+   "campos": "adGroup,asset,fieldType,resourceName",
+   "detalle": {},
+   "resumen": "ad_group_asset create"
+  },
+  {
+   "evento_id": "customers/1606422184/changeEvents/1796419045696367~0~14",
+   "ads_id": "24251193083",
+   "campana": "CU Argentina - Agroexportación - Search",
+   "grupo": "EUDR compra",
+   "fecha": "2026-12-04 18:17:25",
+   "recurso": "AD_GROUP_ASSET",
+   "operacion": "CREATE",
+   "origen": "GOOGLE_ADS_API",
+   "campos": "adGroup,asset,fieldType,resourceName",
+   "detalle": {},
+   "resumen": "ad_group_asset create"
+  },
+  {
+   "evento_id": "customers/1606422184/changeEvents/1796419045696367~0~15",
+   "ads_id": "24251193083",
+   "campana": "CU Argentina - Agroexportación - Search",
+   "grupo": "EUDR compra",
+   "fecha": "2026-12-04 18:17:25",
+   "recurso": "AD_GROUP_ASSET",
+   "operacion": "CREATE",
+   "origen": "GOOGLE_ADS_API",
+   "campos": "adGroup,asset,fieldType,resourceName",
+   "detalle": {},
+   "resumen": "ad_group_asset create"
+  },
+  {
+   "evento_id": "customers/1606422184/changeEvents/1796419045696367~0~16",
+   "ads_id": "24251193083",
+   "campana": "CU Argentina - Agroexportación - Search",
+   "grupo": "EUDR compra",
+   "fecha": "2026-12-04 18:17:25",
+   "recurso": "AD_GROUP_ASSET",
+   "operacion": "CREATE",
+   "origen": "GOOGLE_ADS_API",
+   "campos": "adGroup,asset,fieldType,resourceName",
+   "detalle": {},
+   "resumen": "ad_group_asset create"
+  },
+  {
+   "evento_id": "customers/1606422184/changeEvents/1796419045696367~0~17",
+   "ads_id": "24251193083",
+   "campana": "CU Argentina - Agroexportación - Search",
+   "grupo": "EUDR compra",
+   "fecha": "2026-12-04 18:17:25",
+   "recurso": "AD_GROUP_ASSET",
+   "operacion": "CREATE",
+   "origen": "GOOGLE_ADS_API",
+   "campos": "adGroup,asset,fieldType,resourceName",
+   "detalle": {},
+   "resumen": "ad_group_asset create"
+  },
+  {
+   "evento_id": "customers/1606422184/changeEvents/1796419045696367~0~18",
+   "ads_id": "24251193083",
+   "campana": "CU Argentina - Agroexportación - Search",
+   "grupo": "EUDR proceso",
+   "fecha": "2026-12-04 18:17:25",
+   "recurso": "AD_GROUP_ASSET",
+   "operacion": "CREATE",
+   "origen": "GOOGLE_ADS_API",
+   "campos": "adGroup,asset,fieldType,resourceName",
+   "detalle": {},
+   "resumen": "ad_group_asset create"
+  },
+  {
+   "evento_id": "customers/1606422184/changeEvents/1796419045696367~0~19",
+   "ads_id": "24251193083",
+   "campana": "CU Argentina - Agroexportación - Search",
+   "grupo": "EUDR proceso",
+   "fecha": "2026-12-04 18:17:25",
+   "recurso": "AD_GROUP_ASSET",
+   "operacion": "CREATE",
+   "origen": "GOOGLE_ADS_API",
+   "campos": "adGroup,asset,fieldType,resourceName",
+   "detalle": {},
+   "resumen": "ad_group_asset create"
+  },
+  {
+   "evento_id": "customers/1606422184/changeEvents/1796419045696367~0~20",
+   "ads_id": "24251193083",
+   "campana": "CU Argentina - Agroexportación - Search",
+   "grupo": "EUDR proceso",
+   "fecha": "2026-12-04 18:17:25",
+   "recurso": "AD_GROUP_ASSET",
+   "operacion": "CREATE",
+   "origen": "GOOGLE_ADS_API",
+   "campos": "adGroup,asset,fieldType,resourceName",
+   "detalle": {},
+   "resumen": "ad_group_asset create"
+  },
+  {
+   "evento_id": "customers/1606422184/changeEvents/1796419045696367~0~21",
+   "ads_id": "24251193083",
+   "campana": "CU Argentina - Agroexportación - Search",
+   "grupo": "EUDR proceso",
+   "fecha": "2026-12-04 18:17:25",
+   "recurso": "AD_GROUP_ASSET",
+   "operacion": "CREATE",
+   "origen": "GOOGLE_ADS_API",
+   "campos": "adGroup,asset,fieldType,resourceName",
+   "detalle": {},
+   "resumen": "ad_group_asset create"
+  },
+  {
+   "evento_id": "customers/1606422184/changeEvents/1796419045696367~0~22",
+   "ads_id": "24251193083",
+   "campana": "CU Argentina - Agroexportación - Search",
+   "grupo": "EUDR proceso",
+   "fecha": "2026-12-04 18:17:25",
+   "recurso": "AD_GROUP_ASSET",
+   "operacion": "CREATE",
+   "origen": "GOOGLE_ADS_API",
+   "campos": "adGroup,asset,fieldType,resourceName",
+   "detalle": {},
+   "resumen": "ad_group_asset create"
+  },
+  {
+   "evento_id": "customers/1606422184/changeEvents/1796419045696367~0~23",
+   "ads_id": "24251193083",
+   "campana": "CU Argentina - Agroexportación - Search",
+   "grupo": "EUDR proceso",
+   "fecha": "2026-12-04 18:17:25",
+   "recurso": "AD_GROUP_ASSET",
+   "operacion": "CREATE",
+   "origen": "GOOGLE_ADS_API",
+   "campos": "adGroup,asset,fieldType,resourceName",
+   "detalle": {},
+   "resumen": "ad_group_asset create"
+  },
+  {
+   "evento_id": "customers/1606422184/changeEvents/1796419045696367~0~24",
+   "ads_id": "24256799947",
+   "campana": "CU Argentina - Cadena de Custodia - Search",
+   "grupo": "FSC compra",
+   "fecha": "2026-12-04 18:17:25",
+   "recurso": "AD_GROUP_ASSET",
+   "operacion": "CREATE",
+   "origen": "GOOGLE_ADS_API",
+   "campos": "adGroup,asset,fieldType,resourceName",
+   "detalle": {},
+   "resumen": "ad_group_asset create"
+  },
+  {
+   "evento_id": "customers/1606422184/changeEvents/1796419045696367~0~25",
+   "ads_id": "24256799947",
+   "campana": "CU Argentina - Cadena de Custodia - Search",
+   "grupo": "FSC compra",
+   "fecha": "2026-12-04 18:17:25",
+   "recurso": "AD_GROUP_ASSET",
+   "operacion": "CREATE",
+   "origen": "GOOGLE_ADS_API",
+   "campos": "adGroup,asset,fieldType,resourceName",
+   "detalle": {},
+   "resumen": "ad_group_asset create"
+  },
+  {
+   "evento_id": "customers/1606422184/changeEvents/1796419045696367~0~26",
+   "ads_id": "24256799947",
+   "campana": "CU Argentina - Cadena de Custodia - Search",
+   "grupo": "FSC sector",
+   "fecha": "2026-12-04 18:17:25",
+   "recurso": "AD_GROUP_ASSET",
+   "operacion": "CREATE",
+   "origen": "GOOGLE_ADS_API",
+   "campos": "adGroup,asset,fieldType,resourceName",
+   "detalle": {},
+   "resumen": "ad_group_asset create"
+  },
+  {
+   "evento_id": "customers/1606422184/changeEvents/1796419045696367~0~27",
+   "ads_id": "24256799947",
+   "campana": "CU Argentina - Cadena de Custodia - Search",
+   "grupo": "FSC sector",
+   "fecha": "2026-12-04 18:17:25",
+   "recurso": "AD_GROUP_ASSET",
+   "operacion": "CREATE",
+   "origen": "GOOGLE_ADS_API",
+   "campos": "adGroup,asset,fieldType,resourceName",
+   "detalle": {},
+   "resumen": "ad_group_asset create"
+  },
+  {
+   "evento_id": "customers/1606422184/changeEvents/1796419046832495~0~10",
+   "ads_id": "24251193083",
+   "campana": "CU Argentina - Agroexportación - Search",
+   "grupo": "GGAP compra",
+   "fecha": "2026-12-04 18:17:26",
+   "recurso": "AD_GROUP_ASSET",
+   "operacion": "CREATE",
+   "origen": "GOOGLE_ADS_API",
+   "campos": "adGroup,asset,fieldType,resourceName",
+   "detalle": {},
+   "resumen": "ad_group_asset create"
+  },
+  {
+   "evento_id": "customers/1606422184/changeEvents/1796419046832495~0~11",
+   "ads_id": "24251193083",
+   "campana": "CU Argentina - Agroexportación - Search",
+   "grupo": "GGAP compra",
+   "fecha": "2026-12-04 18:17:26",
+   "recurso": "AD_GROUP_ASSET",
+   "operacion": "CREATE",
+   "origen": "GOOGLE_ADS_API",
+   "campos": "adGroup,asset,fieldType,resourceName",
+   "detalle": {},
+   "resumen": "ad_group_asset create"
+  },
+  {
+   "evento_id": "customers/1606422184/changeEvents/1796419046832495~0~12",
+   "ads_id": "24251193083",
+   "campana": "CU Argentina - Agroexportación - Search",
+   "grupo": "Organico compra",
+   "fecha": "2026-12-04 18:17:26",
+   "recurso": "AD_GROUP_ASSET",
+   "operacion": "CREATE",
+   "origen": "GOOGLE_ADS_API",
+   "campos": "adGroup,asset,fieldType,resourceName",
+   "detalle": {},
+   "resumen": "ad_group_asset create"
+  },
+  {
+   "evento_id": "customers/1606422184/changeEvents/1796419046832495~0~13",
+   "ads_id": "24251193083",
+   "campana": "CU Argentina - Agroexportación - Search",
+   "grupo": "Organico compra",
+   "fecha": "2026-12-04 18:17:26",
+   "recurso": "AD_GROUP_ASSET",
+   "operacion": "CREATE",
+   "origen": "GOOGLE_ADS_API",
+   "campos": "adGroup,asset,fieldType,resourceName",
+   "detalle": {},
+   "resumen": "ad_group_asset create"
+  },
+  {
+   "evento_id": "customers/1606422184/changeEvents/1796419046832495~0~14",
+   "ads_id": "24256799947",
+   "campana": "CU Argentina - Cadena de Custodia - Search",
+   "grupo": "RSPO compra",
+   "fecha": "2026-12-04 18:17:26",
+   "recurso": "AD_GROUP_ASSET",
+   "operacion": "CREATE",
+   "origen": "GOOGLE_ADS_API",
+   "campos": "adGroup,asset,fieldType,resourceName",
+   "detalle": {},
+   "resumen": "ad_group_asset create"
+  },
+  {
+   "evento_id": "customers/1606422184/changeEvents/1796419046832495~0~15",
+   "ads_id": "24256799947",
+   "campana": "CU Argentina - Cadena de Custodia - Search",
+   "grupo": "RSPO compra",
+   "fecha": "2026-12-04 18:17:26",
+   "recurso": "AD_GROUP_ASSET",
+   "operacion": "CREATE",
+   "origen": "GOOGLE_ADS_API",
+   "campos": "adGroup,asset,fieldType,resourceName",
+   "detalle": {},
+   "resumen": "ad_group_asset create"
+  },
+  {
+   "evento_id": "customers/1606422184/changeEvents/1796419046832495~0~16",
+   "ads_id": "24256799947",
+   "campana": "CU Argentina - Cadena de Custodia - Search",
+   "grupo": "RSPO compra",
+   "fecha": "2026-12-04 18:17:26",
+   "recurso": "AD_GROUP_ASSET",
+   "operacion": "CREATE",
+   "origen": "GOOGLE_ADS_API",
+   "campos": "adGroup,asset,fieldType,resourceName",
+   "detalle": {},
+   "resumen": "ad_group_asset create"
+  },
+  {
+   "evento_id": "customers/1606422184/changeEvents/1796419046832495~0~17",
+   "ads_id": "24256799947",
+   "campana": "CU Argentina - Cadena de Custodia - Search",
+   "grupo": "RSPO compra",
+   "fecha": "2026-12-04 18:17:26",
+   "recurso": "AD_GROUP_ASSET",
+   "operacion": "CREATE",
+   "origen": "GOOGLE_ADS_API",
+   "campos": "adGroup,asset,fieldType,resourceName",
+   "detalle": {},
+   "resumen": "ad_group_asset create"
+  },
+  {
+   "evento_id": "customers/1606422184/changeEvents/1796419046832495~0~18",
+   "ads_id": "24256799944",
+   "campana": "CU Argentina - Industria - Search",
+   "grupo": "FSSC compra",
+   "fecha": "2026-12-04 18:17:26",
+   "recurso": "AD_GROUP_ASSET",
+   "operacion": "CREATE",
+   "origen": "GOOGLE_ADS_API",
+   "campos": "adGroup,asset,fieldType,resourceName",
+   "detalle": {},
+   "resumen": "ad_group_asset create"
+  },
+  {
+   "evento_id": "customers/1606422184/changeEvents/1796419046832495~0~19",
+   "ads_id": "24256799944",
+   "campana": "CU Argentina - Industria - Search",
+   "grupo": "FSSC compra",
+   "fecha": "2026-12-04 18:17:26",
+   "recurso": "AD_GROUP_ASSET",
+   "operacion": "CREATE",
+   "origen": "GOOGLE_ADS_API",
+   "campos": "adGroup,asset,fieldType,resourceName",
+   "detalle": {},
+   "resumen": "ad_group_asset create"
+  },
+  {
+   "evento_id": "customers/1606422184/changeEvents/1796419046832495~0~20",
+   "ads_id": "24256799944",
+   "campana": "CU Argentina - Industria - Search",
+   "grupo": "FSSC proceso",
+   "fecha": "2026-12-04 18:17:26",
+   "recurso": "AD_GROUP_ASSET",
+   "operacion": "CREATE",
+   "origen": "GOOGLE_ADS_API",
+   "campos": "adGroup,asset,fieldType,resourceName",
+   "detalle": {},
+   "resumen": "ad_group_asset create"
+  },
+  {
+   "evento_id": "customers/1606422184/changeEvents/1796419046832495~0~21",
+   "ads_id": "24256799944",
+   "campana": "CU Argentina - Industria - Search",
+   "grupo": "FSSC proceso",
+   "fecha": "2026-12-04 18:17:26",
+   "recurso": "AD_GROUP_ASSET",
+   "operacion": "CREATE",
+   "origen": "GOOGLE_ADS_API",
+   "campos": "adGroup,asset,fieldType,resourceName",
+   "detalle": {},
+   "resumen": "ad_group_asset create"
+  },
+  {
+   "evento_id": "customers/1606422184/changeEvents/1796419048033631~0~10",
+   "ads_id": "24256799938",
+   "campana": "CU Argentina - Biocombustible - Search",
+   "grupo": "2BS compra",
+   "fecha": "2026-12-04 18:17:28",
+   "recurso": "AD_GROUP_ASSET",
+   "operacion": "CREATE",
+   "origen": "GOOGLE_ADS_API",
+   "campos": "adGroup,asset,fieldType,resourceName",
+   "detalle": {},
+   "resumen": "ad_group_asset create"
+  },
+  {
+   "evento_id": "customers/1606422184/changeEvents/1796419048033631~0~11",
+   "ads_id": "24256799938",
+   "campana": "CU Argentina - Biocombustible - Search",
+   "grupo": "2BS compra",
+   "fecha": "2026-12-04 18:17:28",
+   "recurso": "AD_GROUP_ASSET",
+   "operacion": "CREATE",
+   "origen": "GOOGLE_ADS_API",
+   "campos": "adGroup,asset,fieldType,resourceName",
+   "detalle": {},
+   "resumen": "ad_group_asset create"
+  },
+  {
+   "evento_id": "customers/1606422184/changeEvents/1796419048033631~0~12",
+   "ads_id": "24256799938",
+   "campana": "CU Argentina - Biocombustible - Search",
+   "grupo": "ISCC CORSIA compra",
+   "fecha": "2026-12-04 18:17:28",
+   "recurso": "AD_GROUP_ASSET",
+   "operacion": "CREATE",
+   "origen": "GOOGLE_ADS_API",
+   "campos": "adGroup,asset,fieldType,resourceName",
+   "detalle": {},
+   "resumen": "ad_group_asset create"
+  },
+  {
+   "evento_id": "customers/1606422184/changeEvents/1796419048033631~0~13",
+   "ads_id": "24256799938",
+   "campana": "CU Argentina - Biocombustible - Search",
+   "grupo": "ISCC CORSIA compra",
+   "fecha": "2026-12-04 18:17:28",
+   "recurso": "AD_GROUP_ASSET",
+   "operacion": "CREATE",
+   "origen": "GOOGLE_ADS_API",
+   "campos": "adGroup,asset,fieldType,resourceName",
+   "detalle": {},
+   "resumen": "ad_group_asset create"
+  },
+  {
+   "evento_id": "customers/1606422184/changeEvents/1796419048033631~0~14",
+   "ads_id": "24256799938",
+   "campana": "CU Argentina - Biocombustible - Search",
+   "grupo": "ISCC EU compra",
+   "fecha": "2026-12-04 18:17:28",
+   "recurso": "AD_GROUP_ASSET",
+   "operacion": "CREATE",
+   "origen": "GOOGLE_ADS_API",
+   "campos": "adGroup,asset,fieldType,resourceName",
+   "detalle": {},
+   "resumen": "ad_group_asset create"
+  },
+  {
+   "evento_id": "customers/1606422184/changeEvents/1796419048033631~0~15",
+   "ads_id": "24256799938",
+   "campana": "CU Argentina - Biocombustible - Search",
+   "grupo": "ISCC EU compra",
+   "fecha": "2026-12-04 18:17:28",
+   "recurso": "AD_GROUP_ASSET",
+   "operacion": "CREATE",
+   "origen": "GOOGLE_ADS_API",
+   "campos": "adGroup,asset,fieldType,resourceName",
+   "detalle": {},
+   "resumen": "ad_group_asset create"
+  },
+  {
+   "evento_id": "customers/1606422184/changeEvents/1796419048033631~0~16",
+   "ads_id": "24256799938",
+   "campana": "CU Argentina - Biocombustible - Search",
+   "grupo": "ISCC sector",
+   "fecha": "2026-12-04 18:17:28",
+   "recurso": "AD_GROUP_ASSET",
+   "operacion": "CREATE",
+   "origen": "GOOGLE_ADS_API",
+   "campos": "adGroup,asset,fieldType,resourceName",
+   "detalle": {},
+   "resumen": "ad_group_asset create"
+  },
+  {
+   "evento_id": "customers/1606422184/changeEvents/1796419048033631~0~17",
+   "ads_id": "24256799938",
+   "campana": "CU Argentina - Biocombustible - Search",
+   "grupo": "ISCC sector",
+   "fecha": "2026-12-04 18:17:28",
+   "recurso": "AD_GROUP_ASSET",
+   "operacion": "CREATE",
+   "origen": "GOOGLE_ADS_API",
+   "campos": "adGroup,asset,fieldType,resourceName",
+   "detalle": {},
+   "resumen": "ad_group_asset create"
+  },
+  {
+   "evento_id": "customers/1606422184/changeEvents/1796419048033631~0~18",
+   "ads_id": "24256799950",
+   "campana": "CU Argentina - GHG - Search",
+   "grupo": "GHG verificación",
+   "fecha": "2026-12-04 18:17:28",
+   "recurso": "AD_GROUP_ASSET",
+   "operacion": "CREATE",
+   "origen": "GOOGLE_ADS_API",
+   "campos": "adGroup,asset,fieldType,resourceName",
+   "detalle": {},
+   "resumen": "ad_group_asset create"
+  },
+  {
+   "evento_id": "customers/1606422184/changeEvents/1796419048033631~0~19",
+   "ads_id": "24256799950",
+   "campana": "CU Argentina - GHG - Search",
+   "grupo": "GHG verificación",
+   "fecha": "2026-12-04 18:17:28",
+   "recurso": "AD_GROUP_ASSET",
+   "operacion": "CREATE",
+   "origen": "GOOGLE_ADS_API",
+   "campos": "adGroup,asset,fieldType,resourceName",
+   "detalle": {},
+   "resumen": "ad_group_asset create"
+  },
+  {
+   "evento_id": "customers/1606422184/changeEvents/1796419048033631~0~20",
+   "ads_id": "24256799950",
+   "campana": "CU Argentina - GHG - Search",
+   "grupo": "GHG verificación",
+   "fecha": "2026-12-04 18:17:28",
+   "recurso": "AD_GROUP_ASSET",
+   "operacion": "CREATE",
+   "origen": "GOOGLE_ADS_API",
+   "campos": "adGroup,asset,fieldType,resourceName",
+   "detalle": {},
+   "resumen": "ad_group_asset create"
+  },
+  {
+   "evento_id": "customers/1606422184/changeEvents/1796419048033631~0~21",
+   "ads_id": "24256799950",
+   "campana": "CU Argentina - GHG - Search",
+   "grupo": "GHG verificación",
+   "fecha": "2026-12-04 18:17:28",
+   "recurso": "AD_GROUP_ASSET",
+   "operacion": "CREATE",
+   "origen": "GOOGLE_ADS_API",
+   "campos": "adGroup,asset,fieldType,resourceName",
+   "detalle": {},
+   "resumen": "ad_group_asset create"
+  },
+  {
+   "evento_id": "customers/1606422184/changeEvents/1796419048977215~0~6",
+   "ads_id": "24256799941",
+   "campana": "CU Argentina - Agro sostentible - Search",
+   "grupo": "RTRS producción",
+   "fecha": "2026-12-04 18:17:28",
+   "recurso": "AD_GROUP_ASSET",
+   "operacion": "CREATE",
+   "origen": "GOOGLE_ADS_API",
+   "campos": "adGroup,asset,fieldType,resourceName",
+   "detalle": {},
+   "resumen": "ad_group_asset create"
+  },
+  {
+   "evento_id": "customers/1606422184/changeEvents/1796419048977215~0~7",
+   "ads_id": "24256799941",
+   "campana": "CU Argentina - Agro sostentible - Search",
+   "grupo": "RTRS producción",
+   "fecha": "2026-12-04 18:17:28",
+   "recurso": "AD_GROUP_ASSET",
+   "operacion": "CREATE",
+   "origen": "GOOGLE_ADS_API",
+   "campos": "adGroup,asset,fieldType,resourceName",
+   "detalle": {},
+   "resumen": "ad_group_asset create"
+  },
+  {
+   "evento_id": "customers/1606422184/changeEvents/1796419048977215~0~8",
+   "ads_id": "24256799941",
+   "campana": "CU Argentina - Agro sostentible - Search",
+   "grupo": "RTRS producción",
+   "fecha": "2026-12-04 18:17:28",
+   "recurso": "AD_GROUP_ASSET",
+   "operacion": "CREATE",
+   "origen": "GOOGLE_ADS_API",
+   "campos": "adGroup,asset,fieldType,resourceName",
+   "detalle": {},
+   "resumen": "ad_group_asset create"
+  },
+  {
+   "evento_id": "customers/1606422184/changeEvents/1796419048977215~0~9",
+   "ads_id": "24256799941",
+   "campana": "CU Argentina - Agro sostentible - Search",
+   "grupo": "RTRS producción",
+   "fecha": "2026-12-04 18:17:28",
+   "recurso": "AD_GROUP_ASSET",
+   "operacion": "CREATE",
+   "origen": "GOOGLE_ADS_API",
+   "campos": "adGroup,asset,fieldType,resourceName",
+   "detalle": {},
+   "resumen": "ad_group_asset create"
+  },
+  {
+   "evento_id": "customers/1606422184/changeEvents/1796419048977215~0~10",
+   "ads_id": "24251193083",
+   "campana": "CU Argentina - Agroexportación - Search",
+   "grupo": "EUDR compra",
+   "fecha": "2026-12-04 18:17:28",
+   "recurso": "AD_GROUP_ASSET",
+   "operacion": "CREATE",
+   "origen": "GOOGLE_ADS_API",
+   "campos": "adGroup,asset,fieldType,resourceName",
+   "detalle": {},
+   "resumen": "ad_group_asset create"
+  },
+  {
+   "evento_id": "customers/1606422184/changeEvents/1796419048977215~0~11",
+   "ads_id": "24251193083",
+   "campana": "CU Argentina - Agroexportación - Search",
+   "grupo": "EUDR compra",
+   "fecha": "2026-12-04 18:17:28",
+   "recurso": "AD_GROUP_ASSET",
+   "operacion": "CREATE",
+   "origen": "GOOGLE_ADS_API",
+   "campos": "adGroup,asset,fieldType,resourceName",
+   "detalle": {},
+   "resumen": "ad_group_asset create"
+  },
+  {
+   "evento_id": "customers/1606422184/changeEvents/1796419048977215~0~12",
+   "ads_id": "24251193083",
+   "campana": "CU Argentina - Agroexportación - Search",
+   "grupo": "EUDR compra",
+   "fecha": "2026-12-04 18:17:28",
+   "recurso": "AD_GROUP_ASSET",
+   "operacion": "CREATE",
+   "origen": "GOOGLE_ADS_API",
+   "campos": "adGroup,asset,fieldType,resourceName",
+   "detalle": {},
+   "resumen": "ad_group_asset create"
+  },
+  {
+   "evento_id": "customers/1606422184/changeEvents/1796419048977215~0~13",
+   "ads_id": "24251193083",
+   "campana": "CU Argentina - Agroexportación - Search",
+   "grupo": "EUDR compra",
+   "fecha": "2026-12-04 18:17:28",
+   "recurso": "AD_GROUP_ASSET",
+   "operacion": "CREATE",
+   "origen": "GOOGLE_ADS_API",
+   "campos": "adGroup,asset,fieldType,resourceName",
+   "detalle": {},
+   "resumen": "ad_group_asset create"
+  },
+  {
+   "evento_id": "customers/1606422184/changeEvents/1796419048977215~0~14",
+   "ads_id": "24251193083",
+   "campana": "CU Argentina - Agroexportación - Search",
+   "grupo": "EUDR proceso",
+   "fecha": "2026-12-04 18:17:28",
+   "recurso": "AD_GROUP_ASSET",
+   "operacion": "CREATE",
+   "origen": "GOOGLE_ADS_API",
+   "campos": "adGroup,asset,fieldType,resourceName",
+   "detalle": {},
+   "resumen": "ad_group_asset create"
+  },
+  {
+   "evento_id": "customers/1606422184/changeEvents/1796419048977215~0~15",
+   "ads_id": "24251193083",
+   "campana": "CU Argentina - Agroexportación - Search",
+   "grupo": "EUDR proceso",
+   "fecha": "2026-12-04 18:17:28",
+   "recurso": "AD_GROUP_ASSET",
+   "operacion": "CREATE",
+   "origen": "GOOGLE_ADS_API",
+   "campos": "adGroup,asset,fieldType,resourceName",
+   "detalle": {},
+   "resumen": "ad_group_asset create"
+  },
+  {
+   "evento_id": "customers/1606422184/changeEvents/1796419048977215~0~16",
+   "ads_id": "24251193083",
+   "campana": "CU Argentina - Agroexportación - Search",
+   "grupo": "EUDR proceso",
+   "fecha": "2026-12-04 18:17:28",
+   "recurso": "AD_GROUP_ASSET",
+   "operacion": "CREATE",
+   "origen": "GOOGLE_ADS_API",
+   "campos": "adGroup,asset,fieldType,resourceName",
+   "detalle": {},
+   "resumen": "ad_group_asset create"
+  },
+  {
+   "evento_id": "customers/1606422184/changeEvents/1796419048977215~0~17",
+   "ads_id": "24251193083",
+   "campana": "CU Argentina - Agroexportación - Search",
+   "grupo": "EUDR proceso",
+   "fecha": "2026-12-04 18:17:28",
+   "recurso": "AD_GROUP_ASSET",
+   "operacion": "CREATE",
+   "origen": "GOOGLE_ADS_API",
+   "campos": "adGroup,asset,fieldType,resourceName",
+   "detalle": {},
+   "resumen": "ad_group_asset create"
   }
  ]
 }

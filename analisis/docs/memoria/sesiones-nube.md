@@ -84,3 +84,12 @@ verificadas; detalle en `informe/revision_sem_2026-12.md`). Lecciones:
 - Cada cifra de una tarjeta se calculó con un script desde los CSV, con `assert` sobre lo que se afirma. Así apareció
   que Forestry de Canadá sí tuvo una conversión en agosto y que sumar negativas por separado contaba dos veces un
   mismo término.
+
+**Semanal (7 dic 2026, programada):** anduvo de punta a punta con el conector (gasto del 1 al 6 dic, 199 filas;
+255 cambios en la ventana de 30 días, de los que solo faltaban 84 en la base). Lecciones:
+- Para saber qué cambios mandar alcanza con una consulta: el md5 de la rutina sobre `cambios_ads` con
+  `fecha >= <inicio de la ventana>` contra el mismo md5 local de los eventos hasta la última `fecha` de la base. Si
+  coincide, se mandan solo los eventos posteriores, recortando el JSON del `cambios.sql` (misma sentencia, menos filas).
+- `ads_cambios.py` no traduce los eventos `AD_GROUP_ASSET`: quedan con el resumen crudo «ad_group_asset create». El
+  4 dic 2026 hubo 84 de esos, con origen `GOOGLE_ADS_API`, en siete campañas de CU Argentina. Falta darles un resumen
+  legible (y agruparlos) para la vista «Impacto».
