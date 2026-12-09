@@ -38,6 +38,11 @@ sys.path.insert(0, HERE)
 # repo (/home/user/marcomms-reports con permiso de push, /home/user/annapcu/marcomms-reports si es solo lectura)
 CLONES = [os.path.join(ROOT, "..", "_repos", "paid-entrega"), os.path.join(ROOT, "..", "..", "marcomms-reports"),
           os.path.join(ROOT, "..", "..", "annapcu", "marcomms-reports")]
+# el entorno de nube clona cada repo con el nombre de GitHub (MarComms-Reports); add_repo, en minúsculas: se busca sin
+# distinguir mayúsculas al lado de este repo
+_PADRE = os.path.normpath(os.path.join(ROOT, "..", ".."))
+CLONES += [os.path.join(_PADRE, n) for n in (os.listdir(_PADRE) if os.path.isdir(_PADRE) else [])
+           if n.lower() == "marcomms-reports" and os.path.join(_PADRE, n) not in CLONES]
 REPO_DEF = os.path.normpath(next((c for c in CLONES if os.path.isdir(os.path.join(c, ".git"))), CLONES[0]))
 PREFIJOS_GOOGLE = ("CU España", "CU Portugal", "CU Canada", "PS Argentina", "CU United States", "CU Argentina",
                    "PCU - España", "PCU - Argentina")
