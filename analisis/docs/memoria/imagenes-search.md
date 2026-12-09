@@ -22,7 +22,7 @@ la extracción masiva desde la landing de cada anuncio.
 - Antes de esa prueba la cuenta no tenía ninguna imagen vinculada a campañas ni grupos.
 - Al 9 dic 2026 las 84 están ELIGIBLE (aprobadas) y sirviendo: 303 impresiones y 11 clics del 5 al 9 dic. En la
   interfaz no aparecen dentro del anuncio (el RSA solo tiene títulos y descripciones): son recursos del grupo que Google
-  combina al publicar; se ven en Recursos con nivel «Grupo de anuncios». Además Google generó por su cuenta 32 imágenes
+  combina al publicar; se ven en Recursos con nivel «Grupo de anuncios». Además Google generó por su cuenta 28 imágenes
   (source AUTOMATICALLY_CREATED, recursos automáticos) en campañas de CU España, Portugal, Canadá, PCU España y PS
   Argentina, y 4 en CU Argentina; no pasaron por nuestro filtro. Se controlan en la configuración de recursos
   automáticos de cada campaña.
