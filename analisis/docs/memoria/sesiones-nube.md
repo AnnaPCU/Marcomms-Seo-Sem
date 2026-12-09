@@ -103,3 +103,8 @@ nombre de GitHub (`/home/user/MarComms-Reports`) y `entrega_paid.py` buscaba sol
 distinguir mayúsculas. Probado con `--mes 2026-11 --forzar` sin `--push`: validó todo con el tooling de Reports (44
 campañas, ARS 3.065.478,54). El push a `main` de Reports desde una sesión del entorno no se probó (noviembre ya estaba
 entregado): la primera vez real es la tarea del 3 ene 2027.
+
+**Red del entorno (9 dic 2026):** se sumaron `brasil.`, `chile.` y `peru.controlunion.com` e
+`iberia.peterson-solutions.com` (Anna lo aprobó; responden 200). Ya están permitidos los 10 sitios de Search Console.
+Para un sitio nuevo: pedir el host exacto con `update_environment` (aparece un aviso de aprobación) o agregarlo a mano en
+claude.ai/code → entorno «SEO-SEM» → Edit → Network access → Allowed domains.
