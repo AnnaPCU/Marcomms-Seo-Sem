@@ -20,6 +20,12 @@ la extracción masiva desde la landing de cada anuncio.
   a la espera de su decisión: «PCU - Argentina» ISO 27001 (8 vínculos), CU España, Portugal, Canadá y Estados Unidos
   (212) y Peterson Solutions (186).
 - Antes de esa prueba la cuenta no tenía ninguna imagen vinculada a campañas ni grupos.
+- Al 9 dic 2026 las 84 están ELIGIBLE (aprobadas) y sirviendo: 303 impresiones y 11 clics del 5 al 9 dic. En la
+  interfaz no aparecen dentro del anuncio (el RSA solo tiene títulos y descripciones): son recursos del grupo que Google
+  combina al publicar; se ven en Recursos con nivel «Grupo de anuncios». Además Google generó por su cuenta 32 imágenes
+  (source AUTOMATICALLY_CREATED, recursos automáticos) en campañas de CU España, Portugal, Canadá, PCU España y PS
+  Argentina, y 4 en CU Argentina; no pasaron por nuestro filtro. Se controlan en la configuración de recursos
+  automáticos de cada campaña.
 - Hallazgos de paso: el anuncio 824719684493 (CU Argentina - Biocombustible, grupo «ISCC plus compra») apunta a una
   página que da 404. El de Regenagri (CU Argentina, 824719684514) y los 8 de PCU España ISO 27001 redirigen (301) a la
   versión en inglés; las versiones en español existen: `/programa-de-certificacion/regenagri/` en argentina y
