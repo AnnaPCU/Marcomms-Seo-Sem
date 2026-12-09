@@ -88,8 +88,10 @@ Contrato: `docs/ENTREGA_PAID_DESDE_SEO_SEM.md` del repo AnnaPCU/MarComms-Reports
 `analisis/docs/memoria/entrega-paid-marcomms-reports.md`.
 
 1. Reglas comunes, «Al empezar». Si fallan Google Ads o Meta, no entregues nada.
-2. Agregá AnnaPCU/MarComms-Reports a la sesión con permiso de push (herramienta `add_repo`, `access: "push"`) y
-   clonalo donde indique (normalmente `/home/user/marcomms-reports`). `entrega_paid.py` encuentra ese clon solo.
+2. Desde el 9 dic 2026 AnnaPCU/MarComms-Reports está en los repositorios del entorno «SEO-SEM»: la sesión arranca con
+   el clon al lado de este repo (`/home/user/MarComms-Reports`) y `entrega_paid.py` lo encuentra solo, con cualquier
+   mayúscula. Si no está, agregalo con `add_repo` (`access: "push"`) si la sesión tiene esa herramienta; si no, terminá
+   con «Falta AnnaPCU/MarComms-Reports en los repositorios del entorno SEO-SEM».
 3. Desde `analisis/scripts/`: `python3 entrega_paid.py` (mes anterior, valida con el tooling de allá y **no** sube).
    Si dice «Nada nuevo para entregar» o algo no valida, terminá con el resumen.
 4. Si validó todo: `python3 entrega_paid.py --push`. Esta tarea está autorizada a pushear a `main` de MarComms-Reports

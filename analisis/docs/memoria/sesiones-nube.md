@@ -56,7 +56,8 @@ filas que faltaban, recortando el SQL de `publicar.py` (las sentencias de campa�
 consulta SQL (resultado en `informe/cierre_2026-11.md`).
 
 **Lo que hace una persona, no Claude:**
-- Agregar AnnaPCU/Marcomms-Seo-Sem y AnnaPCU/MarComms-Reports a los repositorios del entorno «SEO-SEM» (obligatorio) y el conector de Supabase
+- Agregar AnnaPCU/Marcomms-Seo-Sem y AnnaPCU/MarComms-Reports a los repositorios del entorno «SEO-SEM» (obligatorio; los dos
+  están desde el 9 dic 2026) y el conector de Supabase
   a las tareas semanal, cierre y recomendaciones (desde una sesión no se pueden guardar conectores en esta org).
 - Las reglas de permiso de `.claude/settings.json` (el clasificador no deja que Claude se las agregue): bloque listo en
   `nube/TAREAS.md`, «Permisos».
@@ -96,3 +97,9 @@ verificadas; detalle en `informe/revision_sem_2026-12.md`). Lecciones:
 - `ads_cambios.py` no traduce los eventos `AD_GROUP_ASSET`: quedan con el resumen crudo «ad_group_asset create». El
   4 dic 2026 hubo 84 de esos, con origen `GOOGLE_ADS_API`, en siete campañas de CU Argentina. Falta darles un resumen
   legible (y agruparlos) para la vista «Impacto».
+
+**MarComms-Reports en el entorno (9 dic 2026):** Anna lo agregó a los repositorios de «SEO-SEM». El entorno clona con el
+nombre de GitHub (`/home/user/MarComms-Reports`) y `entrega_paid.py` buscaba solo en minúsculas: ahora lo busca sin
+distinguir mayúsculas. Probado con `--mes 2026-11 --forzar` sin `--push`: validó todo con el tooling de Reports (44
+campañas, ARS 3.065.478,54). El push a `main` de Reports desde una sesión del entorno no se probó (noviembre ya estaba
+entregado): la primera vez real es la tarea del 3 ene 2027.
