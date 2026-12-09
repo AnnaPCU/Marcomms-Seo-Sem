@@ -42,6 +42,9 @@ y el acceso a GitHub estaba limitado a Marcomms-Seo-Sem, así que no se pudo clo
 entregó noviembre. Arreglo (persona): agregar **AnnaPCU/MarComms-Reports** a los repositorios del entorno «SEO-SEM»
 (Settings → Repositories), así la sesión lo trae clonado con push (`/home/user/marcomms-reports`, que
 `entrega_paid.py` ya busca). Después, correr la entrega a mano o esperar a la del mes siguiente (`--mes 2026-11`).
+Noviembre igual quedó entregado: el 3 dic a las 17:30 se corrió `entrega_paid.py` desde la compu y MarComms-Reports
+lo procesó (44 campañas, ARS 3.065.478,54, 1.858 clics). Lo confirmó la padre el 9 dic con la corrida sin `--push`
+(«Nada nuevo para entregar»). Agregar el repo al entorno sigue haciendo falta para que la tarea del día 3 ande sola.
 
 **Cierre de mes (4 dic 2026, programada):** anduvo de punta a punta con el conector. El entorno bloquea
 `api.bcra.gob.ar` (403 del proxy): `ads_historico.py` ahora toma del `informe/tipo_cambio_eur_ars.json` anterior los
