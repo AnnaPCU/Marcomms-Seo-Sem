@@ -1,7 +1,7 @@
 /**
  * Estados del tablero y sus etiquetas. Un solo lugar para el orden de columnas y los textos.
  */
-import type { Estado, Marca, Prioridad, Tipo } from '@/lib/database.types';
+import type { Estado, Marca, Prioridad, Responsable, Tipo } from '@/lib/database.types';
 
 // Color de cada columna: franja superior, punto y fondo de la cabecera.
 export const ESTADOS: { id: Estado; label: string; hint: string; franja: string; punto: string; fondo: string }[] = [
@@ -54,6 +54,9 @@ export function accionesDe(evidencia: Record<string, unknown>): string[] {
   const a = evidencia.acciones;
   return Array.isArray(a) ? ACCIONES.map((x) => x.id).filter((id) => a.includes(id)) : [];
 }
+
+/** Quién lleva cada tarjeta SEM. Vacío por defecto. */
+export const RESPONSABLES: Responsable[] = ['Tomas Misrahi', 'Felipe Señorans'];
 
 // Dominios que aceptan las políticas RLS del esquema (seo_sem.es_del_grupo).
 export const DOMINIOS_PERMITIDOS = ['onepeterson.com', 'controlunion.com'];

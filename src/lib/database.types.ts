@@ -8,6 +8,8 @@ export type Marca = 'CU' | 'PS' | 'PCU';
 export type Tipo = 'SEM' | 'SEO';
 export type Prioridad = 'alta' | 'media' | 'baja';
 export type Estado = 'propuesta' | 'en_proceso' | 'hecha' | 'descartada';
+/** Responsable de una tarjeta SEM (migración 0008). */
+export type Responsable = 'Tomas Misrahi' | 'Felipe Señorans';
 export type Fuente = 'search_console' | 'google_ads';
 /** Cuenta de Google Ads: la actual (en pesos, desde jul 2026) o la anterior «Peterson Technologies» (en euros, feb–jul 2026). */
 export type Cuenta = 'actual' | 'anterior';
@@ -26,7 +28,11 @@ export type RecomendacionRow = {
   sitio: string | null; pagina: string | null; titulo: string; detalle: string; evidencia: Json; prioridad: Prioridad;
   estado: Estado; mes_alta: string; mes_cierre: string | null; motivo_descarte: string | null; verificada_api: boolean;
   verificada_en: string | null; origen: string | null; orden: number; actualizada_por: string | null;
-  created_at: string; updated_at: string;
+  responsable: Responsable | null; created_at: string; updated_at: string;
+}
+/** Comentario libre de una tarjeta (zona de comentarios de «en proceso» y el opcional al pasar a «hecha»). */
+export type RecomendacionComentarioRow = {
+  id: string; recomendacion_id: string; texto: string; estado: string | null; usuario: string | null; created_at: string;
 }
 export type RecomendacionEventoRow = {
   id: string; recomendacion_id: string; de_estado: string | null; a_estado: string; motivo: string | null; usuario: string | null; created_at: string;
@@ -66,6 +72,7 @@ export interface Database {
       grupos: Tabla<GrupoRow>;
       recomendaciones: Tabla<RecomendacionRow>;
       recomendacion_eventos: Tabla<RecomendacionEventoRow>;
+      recomendacion_comentarios: Tabla<RecomendacionComentarioRow>;
       extracciones: Tabla<ExtraccionRow>;
       metricas_mes: Tabla<MetricaMesRow>;
       metricas_grupo_mes: Tabla<MetricaGrupoMesRow>;

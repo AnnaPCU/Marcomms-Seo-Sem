@@ -120,7 +120,7 @@ describe('calcularImpacto', () => {
       { accion: 'agregar', tipo: 'negativa', texto: 'indocert', concordancia: 'amplia' },
       { accion: 'decidir', tipo: 'texto', texto: '¿Subir el presupuesto?' },
     ] }] },
-    prioridad: 'media', estado: 'hecha', mesAlta: '2026-10', mesCierre: '2026-11', motivoDescarte: null, verificadaApi: false, verificadaEn: null,
+    prioridad: 'media', estado: 'hecha', mesAlta: '2026-10', mesCierre: '2026-11', motivoDescarte: null, responsable: null, verificadaApi: false, verificadaEn: null,
     origen: null, orden: 0, actualizadaPor: null, updatedAt: '2026-11-06T20:00:00Z', ...over,
   });
   const ev = (aEstado: string, creadoEn: string): Evento => ({ id: aEstado + creadoEn, recomendacionId: 'r1', deEstado: null, aEstado, motivo: null, usuario: null, creadoEn });

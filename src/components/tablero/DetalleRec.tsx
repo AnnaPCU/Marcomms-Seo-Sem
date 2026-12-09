@@ -2,7 +2,7 @@
 import { useEffect, useState } from 'react';
 import { createPortal } from 'react-dom';
 import { ChevronRight, X } from 'lucide-react';
-import type { Estado } from '@/lib/database.types';
+import type { Estado, Responsable } from '@/lib/database.types';
 import { ESTADOS, ESTADO_BY_ID, MARCA_BY_ID } from '@/constants/estados';
 import { listarEventos, type Evento, type Recomendacion } from '@/services/recomendaciones';
 import { Boton, ChipMarca, ChipPrioridad } from '@/components/shared/Ui';
@@ -11,6 +11,8 @@ import { actualizacionReciente } from '@/utils/revision';
 import type { Contexto } from './TarjetaRec';
 import { FichaAnuncio, FichaPlan, type DatosAnuncio, type DatosPlan } from './Fichas';
 import { FichaCampana, type DatosCampana } from './FichaCampana';
+import SelectorResponsable from './Responsable';
+import Comentarios from './Comentarios';
 
 function valorEvidencia(v: unknown): string {
   if (typeof v === 'number') return v.toLocaleString('es-AR');
@@ -43,6 +45,7 @@ export default function DetalleRec({
   onCerrar,
   onMover,
   onAbrir,
+  onResponsable,
 }: {
   rec: Recomendacion;
   ctx: Contexto;
@@ -51,6 +54,7 @@ export default function DetalleRec({
   onCerrar: () => void;
   onMover: (a: Estado) => void;
   onAbrir: (r: Recomendacion) => void;
+  onResponsable: (r: Responsable | null) => void;
 }) {
   const [eventos, setEventos] = useState<Evento[]>([]);
   useEffect(() => {
@@ -99,7 +103,7 @@ export default function DetalleRec({
 
         <div className="space-y-5 px-5 py-4 text-sm">
           {act && (
-            <p className="rounded-lg border border-amber-200 bg-amber-50 px-3 py-2 text-[13px] text-amber-900">
+            <p className="rounded-lg border border-amber-200 bg-amber-50 px-3 py-2 text-[13px] text-amber-800">
               <span className="font-semibold">
                 Actualizada en la revisión mensual{act.fecha ? ` del ${fecha(act.fecha)}` : ` de ${mesCorto(act.mes)}`}
                 {rec.estado === 'en_proceso' ? ' (ya estaba en proceso)' : ''}.
@@ -127,6 +131,14 @@ export default function DetalleRec({
             )}
             <dt className="text-mc-grey">Estado</dt>
             <dd className="text-mc-navy">{ESTADO_BY_ID[rec.estado]?.label}</dd>
+            {rec.tipo === 'SEM' && (
+              <>
+                <dt className="self-center text-mc-grey">Responsable</dt>
+                <dd>
+                  <SelectorResponsable valor={rec.responsable} onChange={onResponsable} />
+                </dd>
+              </>
+            )}
             {!alGrano && (
               <>
                 <dt className="text-mc-grey">Propuesta en</dt>
@@ -253,6 +265,8 @@ export default function DetalleRec({
               </ul>
             )}
           </section>
+
+          <Comentarios recId={rec.id} estado={rec.estado} />
         </div>
       </aside>
     </div>,
