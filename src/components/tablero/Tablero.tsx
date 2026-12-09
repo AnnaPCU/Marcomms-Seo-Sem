@@ -1,15 +1,15 @@
 /**
  * Tablero Kanban: cuatro columnas (propuesta → en proceso → hecha → descartada), arrastrar y soltar con dnd-kit.
- * Mover a «descartada» pide un motivo. Cada movimiento deja un evento en la base.
+ * Mover a «descartada» pide un motivo; a «hecha», un comentario opcional. Cada movimiento deja un evento en la base.
  */
 import { useRef, useState } from 'react';
 import { useLocation } from 'react-router-dom';
 import { usePersistente } from '@/hooks/usePersistente';
 import { createPortal } from 'react-dom';
 import { DndContext, DragOverlay, PointerSensor, useDroppable, useSensor, useSensors, type DragEndEvent, type DragStartEvent } from '@dnd-kit/core';
-import type { Estado } from '@/lib/database.types';
+import type { Estado, Responsable } from '@/lib/database.types';
 import { ESTADOS } from '@/constants/estados';
-import { cambiarEstado, type Recomendacion } from '@/services/recomendaciones';
+import { asignarResponsable, cambiarEstado, type Recomendacion } from '@/services/recomendaciones';
 import TarjetaRec, { CuerpoTarjeta, type Contexto } from './TarjetaRec';
 import DetalleRec from './DetalleRec';
 import MotivoDescarte from './MotivoDescarte';
@@ -60,7 +60,8 @@ export default function Tablero({ recomendaciones, contexto, aplicarLocal }: Pro
   const abrir = (r: Recomendacion) => {
     if (Date.now() - finArrastre.current > 300) setAbierta(r);
   };
-  const [pendienteDescarte, setPendienteDescarte] = useState<Recomendacion | null>(null);
+  // cierre pendiente de confirmar: descartar pide motivo; pasar a «hecha» ofrece dejar un comentario
+  const [pendiente, setPendiente] = useState<{ rec: Recomendacion; a: 'descartada' | 'hecha' } | null>(null);
   const [error, setError] = useState<string | null>(null);
   const sensores = useSensors(useSensor(PointerSensor, { activationConstraint: { distance: 6 } }));
 
@@ -77,17 +78,33 @@ export default function Tablero({ recomendaciones, contexto, aplicarLocal }: Pro
     }
   }
 
+  async function cambiarResponsable(rec: Recomendacion, responsable: Responsable | null) {
+    if (rec.responsable === responsable) return;
+    const antes = rec.responsable;
+    aplicarLocal((prev) => prev.map((r) => (r.id === rec.id ? { ...r, responsable } : r)));
+    try {
+      await asignarResponsable(rec.id, responsable, 'Equipo MarComms');
+      setError(null);
+    } catch (e) {
+      aplicarLocal((prev) => prev.map((r) => (r.id === rec.id ? { ...r, responsable: antes } : r)));
+      setError(mensajeError(e));
+    }
+  }
+
+  /** Mover desde el tablero o desde el detalle: los cierres pasan antes por el diálogo. */
+  function pedirMover(rec: Recomendacion, a: Estado) {
+    if (rec.estado === a) return;
+    if (a === 'descartada' || a === 'hecha') setPendiente({ rec, a });
+    else void mover(rec, a);
+  }
+
   function alSoltar(ev: DragEndEvent) {
     finArrastre.current = Date.now();
     setActiva(null);
     const rec = ev.active.data.current?.rec as Recomendacion | undefined;
     const destino = ev.over?.id as Estado | undefined;
     if (!rec || !destino || rec.estado === destino) return;
-    if (destino === 'descartada') {
-      setPendienteDescarte(rec);
-      return;
-    }
-    void mover(rec, destino);
+    pedirMover(rec, destino);
   }
 
   const abiertaActual = abierta;
@@ -105,7 +122,7 @@ export default function Tablero({ recomendaciones, contexto, aplicarLocal }: Pro
                 estado={estado}
                 cantidad={lista.length}
                 hijos={lista.map((r) => (
-                  <TarjetaRec key={r.id} rec={r} ctx={contexto(r)} onAbrir={abrir} />
+                  <TarjetaRec key={r.id} rec={r} ctx={contexto(r)} onAbrir={abrir} onResponsable={(x) => void cambiarResponsable(r, x)} />
                 ))}
               />
             );
@@ -124,17 +141,19 @@ export default function Tablero({ recomendaciones, contexto, aplicarLocal }: Pro
           relacionadas={abiertaActual.campanaId ? recomendaciones.filter((r) => r.campanaId === abiertaActual.campanaId && r.id !== abiertaActual.id) : []}
           onAbrir={setAbierta}
           onCerrar={() => setAbierta(null)}
-          onMover={(a) => (a === 'descartada' ? setPendienteDescarte(abiertaActual) : void mover(abiertaActual, a))}
+          onMover={(a) => pedirMover(abiertaActual, a)}
+          onResponsable={(x) => void cambiarResponsable(abiertaActual, x)}
         />
       )}
-      {pendienteDescarte && (
+      {pendiente && (
         <MotivoDescarte
-          titulo={pendienteDescarte.titulo}
-          onCancelar={() => setPendienteDescarte(null)}
-          onConfirmar={(motivo) => {
-            const rec = pendienteDescarte;
-            setPendienteDescarte(null);
-            void mover(rec, 'descartada', motivo);
+          titulo={pendiente.rec.titulo}
+          modo={pendiente.a}
+          onCancelar={() => setPendiente(null)}
+          onConfirmar={(texto) => {
+            const { rec, a } = pendiente;
+            setPendiente(null);
+            void mover(rec, a, texto || undefined);
           }}
         />
       )}

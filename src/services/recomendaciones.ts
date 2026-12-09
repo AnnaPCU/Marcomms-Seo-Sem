@@ -3,7 +3,7 @@
  * Patrón MarComms Hub: fromRow / toRow, funciones puras async, sin estado de React.
  */
 import { supabase } from '@/lib/supabase';
-import type { Estado, Marca, RecomendacionEventoRow, RecomendacionRow, Tipo } from '@/lib/database.types';
+import type { Estado, Marca, RecomendacionComentarioRow, RecomendacionEventoRow, RecomendacionRow, Responsable, Tipo } from '@/lib/database.types';
 
 export interface Recomendacion {
   id: string;
@@ -27,7 +27,17 @@ export interface Recomendacion {
   origen: string | null;
   orden: number;
   actualizadaPor: string | null;
+  responsable: Responsable | null;
   updatedAt: string;
+}
+
+export interface Comentario {
+  id: string;
+  recomendacionId: string;
+  texto: string;
+  estado: string | null;
+  usuario: string | null;
+  creadoEn: string;
 }
 
 export interface Evento {
@@ -63,6 +73,7 @@ export function fromRow(r: RecomendacionRow): Recomendacion {
     origen: r.origen,
     orden: r.orden,
     actualizadaPor: r.actualizada_por,
+    responsable: r.responsable ?? null,
     updatedAt: r.updated_at,
   };
 }
@@ -79,7 +90,14 @@ export async function listarRecomendaciones(tipo?: Tipo): Promise<Recomendacion[
   return (data ?? []).map(fromRow);
 }
 
-/** Cambia el estado, deja el evento y cierra el mes si corresponde. */
+export function comentarioFromRow(r: RecomendacionComentarioRow): Comentario {
+  return { id: r.id, recomendacionId: r.recomendacion_id, texto: r.texto, estado: r.estado, usuario: r.usuario, creadoEn: r.created_at };
+}
+
+/**
+ * Cambia el estado, deja el evento y cierra el mes si corresponde. `motivo` es el del descarte (obligatorio allá) o el
+ * comentario opcional al pasar a «hecha»; ese comentario también queda en la zona de comentarios de la tarjeta.
+ */
 export async function cambiarEstado(rec: Recomendacion, aEstado: Estado, usuario: string | null, motivo?: string): Promise<void> {
   if (rec.estado === aEstado) return;
   const mes = new Date();
@@ -99,6 +117,28 @@ export async function cambiarEstado(rec: Recomendacion, aEstado: Estado, usuario
     .from('recomendacion_eventos')
     .insert({ recomendacion_id: rec.id, de_estado: rec.estado, a_estado: aEstado, motivo: motivo ?? null, usuario });
   if (e2) throw e2;
+  if (aEstado === 'hecha' && motivo) await agregarComentario(rec.id, motivo, 'hecha', usuario);
+}
+
+/** Asigna o quita el responsable de una tarjeta. */
+export async function asignarResponsable(id: string, responsable: Responsable | null, usuario: string | null): Promise<void> {
+  const { error } = await supabase.from('recomendaciones').update({ responsable, actualizada_por: usuario }).eq('id', id);
+  if (error) throw error;
+}
+
+export async function listarComentarios(recomendacionId: string): Promise<Comentario[]> {
+  const { data, error } = await supabase
+    .from('recomendacion_comentarios')
+    .select('*')
+    .eq('recomendacion_id', recomendacionId)
+    .order('created_at', { ascending: true });
+  if (error) throw error;
+  return (data ?? []).map(comentarioFromRow);
+}
+
+export async function agregarComentario(recomendacionId: string, texto: string, estado: Estado, usuario: string | null): Promise<void> {
+  const { error } = await supabase.from('recomendacion_comentarios').insert({ recomendacion_id: recomendacionId, texto: texto.trim(), estado, usuario });
+  if (error) throw error;
 }
 
 /** Guarda el orden de varias tarjetas dentro de una columna. */
