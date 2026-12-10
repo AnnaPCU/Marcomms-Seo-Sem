@@ -96,9 +96,16 @@ export function comentarioFromRow(r: RecomendacionComentarioRow): Comentario {
 
 /**
  * Cambia el estado, deja el evento y cierra el mes si corresponde. `motivo` es el del descarte (obligatorio allá) o el
- * comentario opcional al pasar a «hecha»; ese comentario también queda en la zona de comentarios de la tarjeta.
+ * comentario opcional al pasar a «hecha»; ese comentario también queda en la zona de comentarios de la tarjeta, firmado
+ * por `autorComentario` (el responsable de la tarjeta o el que se eligió en el diálogo).
  */
-export async function cambiarEstado(rec: Recomendacion, aEstado: Estado, usuario: string | null, motivo?: string): Promise<void> {
+export async function cambiarEstado(
+  rec: Recomendacion,
+  aEstado: Estado,
+  usuario: string | null,
+  motivo?: string,
+  autorComentario?: Responsable | null,
+): Promise<void> {
   if (rec.estado === aEstado) return;
   const mes = new Date();
   const mesCierre = `${mes.getFullYear()}-${String(mes.getMonth() + 1).padStart(2, '0')}`;
@@ -117,7 +124,7 @@ export async function cambiarEstado(rec: Recomendacion, aEstado: Estado, usuario
     .from('recomendacion_eventos')
     .insert({ recomendacion_id: rec.id, de_estado: rec.estado, a_estado: aEstado, motivo: motivo ?? null, usuario });
   if (e2) throw e2;
-  if (aEstado === 'hecha' && motivo) await agregarComentario(rec.id, motivo, 'hecha', usuario);
+  if (aEstado === 'hecha' && motivo) await agregarComentario(rec.id, motivo, 'hecha', autorComentario ?? null);
 }
 
 /** Asigna o quita el responsable de una tarjeta. */
@@ -138,6 +145,17 @@ export async function listarComentarios(recomendacionId: string): Promise<Coment
 
 export async function agregarComentario(recomendacionId: string, texto: string, estado: Estado, usuario: string | null): Promise<void> {
   const { error } = await supabase.from('recomendacion_comentarios').insert({ recomendacion_id: recomendacionId, texto: texto.trim(), estado, usuario });
+  if (error) throw error;
+}
+
+/** Corrige el texto o el autor de un comentario. */
+export async function editarComentario(id: string, texto: string, usuario: string | null): Promise<void> {
+  const { error } = await supabase.from('recomendacion_comentarios').update({ texto: texto.trim(), usuario }).eq('id', id);
+  if (error) throw error;
+}
+
+export async function borrarComentario(id: string): Promise<void> {
+  const { error } = await supabase.from('recomendacion_comentarios').delete().eq('id', id);
   if (error) throw error;
 }
 
