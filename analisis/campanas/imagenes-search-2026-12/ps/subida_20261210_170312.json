@@ -1,0 +1,1269 @@
+{
+ "cuenta": "1606422184",
+ "csv": "campanas/imagenes-search-2026-12/ps/imagenes_editor_ps.csv",
+ "fecha": "2026-12-10T17:03:08",
+ "imagenes": [
+  {
+   "nombre": "ps_adobe-forrest-sun-eudr-peterson-02849e_191x1",
+   "recurso": "customers/1606422184/assets/447672150000"
+  },
+  {
+   "nombre": "ps_adobe-forrest-sun-eudr-peterson-02849e_1x1",
+   "recurso": "customers/1606422184/assets/447501303422"
+  },
+  {
+   "nombre": "ps_adobestock-191917594-072df3_191x1",
+   "recurso": "customers/1606422184/assets/447501295031"
+  },
+  {
+   "nombre": "ps_adobestock-191917594-072df3_1x1",
+   "recurso": "customers/1606422184/assets/447672176892"
+  },
+  {
+   "nombre": "ps_adobestock-219678011-6d7d97_191x1",
+   "recurso": "customers/1606422184/assets/447672176895"
+  },
+  {
+   "nombre": "ps_adobestock-219678011-6d7d97_1x1",
+   "recurso": "customers/1606422184/assets/447501303434"
+  },
+  {
+   "nombre": "ps_adobestock-359664176-127e5e_191x1",
+   "recurso": "customers/1606422184/assets/447672150006"
+  },
+  {
+   "nombre": "ps_adobestock-359664176-127e5e_1x1",
+   "recurso": "customers/1606422184/assets/447501303440"
+  },
+  {
+   "nombre": "ps_biomass-biofuel-2-51dec6_191x1",
+   "recurso": "customers/1606422184/assets/447672176904"
+  },
+  {
+   "nombre": "ps_biomass-biofuel-2-51dec6_1x1",
+   "recurso": "customers/1606422184/assets/447672160596"
+  },
+  {
+   "nombre": "ps_corn-b8c7ff_191x1",
+   "recurso": "customers/1606422184/assets/447501299465"
+  },
+  {
+   "nombre": "ps_corn-b8c7ff_1x1",
+   "recurso": "customers/1606422184/assets/447501298286"
+  },
+  {
+   "nombre": "ps_crop-monitoring-2-1-098631_191x1",
+   "recurso": "customers/1606422184/assets/447672139314"
+  },
+  {
+   "nombre": "ps_crop-monitoring-2-1-098631_1x1",
+   "recurso": "customers/1606422184/assets/447501299483"
+  },
+  {
+   "nombre": "ps_factory-6276798-1920-bbdbf8_191x1",
+   "recurso": "customers/1606422184/assets/447501298310"
+  },
+  {
+   "nombre": "ps_factory-6276798-1920-bbdbf8_1x1",
+   "recurso": "customers/1606422184/assets/447603956347"
+  },
+  {
+   "nombre": "ps_forestry-2-46f79f_191x1",
+   "recurso": "customers/1606422184/assets/447501298316"
+  },
+  {
+   "nombre": "ps_forestry-2-46f79f_1x1",
+   "recurso": "customers/1606422184/assets/447501299498"
+  },
+  {
+   "nombre": "ps_man-gdafb3c634-1920-645423_191x1",
+   "recurso": "customers/1606422184/assets/447672121470"
+  },
+  {
+   "nombre": "ps_man-gdafb3c634-1920-645423_1x1",
+   "recurso": "customers/1606422184/assets/447603956359"
+  },
+  {
+   "nombre": "ps_money-2696219-1920-79c4b9_191x1",
+   "recurso": "customers/1606422184/assets/447672177483"
+  },
+  {
+   "nombre": "ps_money-2696219-1920-79c4b9_1x1",
+   "recurso": "customers/1606422184/assets/447501303935"
+  },
+  {
+   "nombre": "ps_people-gd0ce19db5-1920-242186_191x1",
+   "recurso": "customers/1606422184/assets/447672156531"
+  },
+  {
+   "nombre": "ps_people-gd0ce19db5-1920-242186_1x1",
+   "recurso": "customers/1606422184/assets/447672169725"
+  },
+  {
+   "nombre": "ps_pexels-nc-farm-bureau-mark-2889412-fc185f_191x1",
+   "recurso": "customers/1606422184/assets/447672150222"
+  },
+  {
+   "nombre": "ps_pexels-nc-farm-bureau-mark-2889412-fc185f_1x1",
+   "recurso": "customers/1606422184/assets/447672177489"
+  },
+  {
+   "nombre": "ps_pexels-pixabay-265216-b344fa_191x1",
+   "recurso": "customers/1606422184/assets/447501303941"
+  },
+  {
+   "nombre": "ps_pexels-pixabay-265216-b344fa_1x1",
+   "recurso": "customers/1606422184/assets/447672169728"
+  },
+  {
+   "nombre": "ps_smoke-654071-1920-190762_191x1",
+   "recurso": "customers/1606422184/assets/447672177492"
+  },
+  {
+   "nombre": "ps_smoke-654071-1920-190762_1x1",
+   "recurso": "customers/1606422184/assets/447501303944"
+  },
+  {
+   "nombre": "ps_soja-bean-63922f_191x1",
+   "recurso": "customers/1606422184/assets/447603957424"
+  },
+  {
+   "nombre": "ps_soja-bean-63922f_1x1",
+   "recurso": "customers/1606422184/assets/447603952210"
+  },
+  {
+   "nombre": "ps_sustainability-services-af2075_191x1",
+   "recurso": "customers/1606422184/assets/447603958363"
+  },
+  {
+   "nombre": "ps_sustainability-services-af2075_1x1",
+   "recurso": "customers/1606422184/assets/447501301136"
+  },
+  {
+   "nombre": "ps_tobacco-5-2c38d5_191x1",
+   "recurso": "customers/1606422184/assets/447603952216"
+  },
+  {
+   "nombre": "ps_tobacco-5-2c38d5_1x1",
+   "recurso": "customers/1606422184/assets/447603958366"
+  }
+ ],
+ "vinculos": [
+  {
+   "campana": "PS Argentina - Bioenergia / Biocombustibles - Search",
+   "grupo": "Biocombustibles",
+   "imagen": "imagenes/ps_biomass-biofuel-2-51dec6_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500855733~447672160596~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - Bioenergia / Biocombustibles - Search",
+   "grupo": "Biocombustibles",
+   "imagen": "imagenes/ps_biomass-biofuel-2-51dec6_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500855733~447672176904~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - Bioenergia / Biocombustibles - Search",
+   "grupo": "Biocombustibles",
+   "imagen": "imagenes/ps_adobestock-359664176-127e5e_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500855733~447501303440~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - Bioenergia / Biocombustibles - Search",
+   "grupo": "Biocombustibles",
+   "imagen": "imagenes/ps_adobestock-359664176-127e5e_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500855733~447672150006~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - Bioenergia / Biocombustibles - Search",
+   "grupo": "Biocombustibles",
+   "imagen": "imagenes/ps_adobestock-191917594-072df3_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500855733~447672176892~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - Bioenergia / Biocombustibles - Search",
+   "grupo": "Biocombustibles",
+   "imagen": "imagenes/ps_adobestock-191917594-072df3_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500855733~447501295031~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - Bioenergia / Biocombustibles - Search",
+   "grupo": "Bioenergia",
+   "imagen": "imagenes/ps_biomass-biofuel-2-51dec6_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500855493~447672160596~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - Bioenergia / Biocombustibles - Search",
+   "grupo": "Bioenergia",
+   "imagen": "imagenes/ps_biomass-biofuel-2-51dec6_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500855493~447672176904~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - Bioenergia / Biocombustibles - Search",
+   "grupo": "Bioenergia",
+   "imagen": "imagenes/ps_adobestock-359664176-127e5e_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500855493~447501303440~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - Bioenergia / Biocombustibles - Search",
+   "grupo": "Bioenergia",
+   "imagen": "imagenes/ps_adobestock-359664176-127e5e_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500855493~447672150006~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - Bioenergia / Biocombustibles - Search",
+   "grupo": "Bioenergia",
+   "imagen": "imagenes/ps_adobestock-191917594-072df3_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500855493~447672176892~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - Bioenergia / Biocombustibles - Search",
+   "grupo": "Bioenergia",
+   "imagen": "imagenes/ps_adobestock-191917594-072df3_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500855493~447501295031~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - Bioenergia / Biocombustibles - Search",
+   "grupo": "ISCC RED",
+   "imagen": "imagenes/ps_biomass-biofuel-2-51dec6_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500855693~447672160596~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - Bioenergia / Biocombustibles - Search",
+   "grupo": "ISCC RED",
+   "imagen": "imagenes/ps_biomass-biofuel-2-51dec6_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500855693~447672176904~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - Bioenergia / Biocombustibles - Search",
+   "grupo": "ISCC RED",
+   "imagen": "imagenes/ps_adobestock-359664176-127e5e_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500855693~447501303440~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - Bioenergia / Biocombustibles - Search",
+   "grupo": "ISCC RED",
+   "imagen": "imagenes/ps_adobestock-359664176-127e5e_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500855693~447672150006~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - Bioenergia / Biocombustibles - Search",
+   "grupo": "ISCC RED",
+   "imagen": "imagenes/ps_adobestock-191917594-072df3_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500855693~447672176892~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - Bioenergia / Biocombustibles - Search",
+   "grupo": "ISCC RED",
+   "imagen": "imagenes/ps_adobestock-191917594-072df3_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500855693~447501295031~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - Bioenergia / Biocombustibles - Search",
+   "grupo": "Trazabilidad",
+   "imagen": "imagenes/ps_biomass-biofuel-2-51dec6_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500855653~447672160596~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - Bioenergia / Biocombustibles - Search",
+   "grupo": "Trazabilidad",
+   "imagen": "imagenes/ps_biomass-biofuel-2-51dec6_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500855653~447672176904~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - Bioenergia / Biocombustibles - Search",
+   "grupo": "Trazabilidad",
+   "imagen": "imagenes/ps_adobestock-359664176-127e5e_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500855653~447501303440~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - Bioenergia / Biocombustibles - Search",
+   "grupo": "Trazabilidad",
+   "imagen": "imagenes/ps_adobestock-359664176-127e5e_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500855653~447672150006~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - Bioenergia / Biocombustibles - Search",
+   "grupo": "Trazabilidad",
+   "imagen": "imagenes/ps_adobestock-191917594-072df3_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500855653~447672176892~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - Bioenergia / Biocombustibles - Search",
+   "grupo": "Trazabilidad",
+   "imagen": "imagenes/ps_adobestock-191917594-072df3_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500855653~447501295031~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - CeSu - Preparacion para certificaciones - Search",
+   "grupo": "2BSvs",
+   "imagen": "imagenes/ps_adobestock-359664176-127e5e_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500854293~447501303440~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - CeSu - Preparacion para certificaciones - Search",
+   "grupo": "2BSvs",
+   "imagen": "imagenes/ps_adobestock-359664176-127e5e_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500854293~447672150006~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - CeSu - Preparacion para certificaciones - Search",
+   "grupo": "FSA",
+   "imagen": "imagenes/ps_adobestock-359664176-127e5e_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500854493~447501303440~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - CeSu - Preparacion para certificaciones - Search",
+   "grupo": "FSA",
+   "imagen": "imagenes/ps_adobestock-359664176-127e5e_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500854493~447672150006~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - CeSu - Preparacion para certificaciones - Search",
+   "grupo": "Gap analysis",
+   "imagen": "imagenes/ps_adobestock-359664176-127e5e_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500854453~447501303440~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - CeSu - Preparacion para certificaciones - Search",
+   "grupo": "Gap analysis",
+   "imagen": "imagenes/ps_adobestock-359664176-127e5e_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500854453~447672150006~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - CeSu - Preparacion para certificaciones - Search",
+   "grupo": "ISCC",
+   "imagen": "imagenes/ps_adobestock-359664176-127e5e_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500854253~447501303440~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - CeSu - Preparacion para certificaciones - Search",
+   "grupo": "ISCC",
+   "imagen": "imagenes/ps_adobestock-359664176-127e5e_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500854253~447672150006~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - CeSu - Preparacion para certificaciones - Search",
+   "grupo": "Preparación",
+   "imagen": "imagenes/ps_adobestock-359664176-127e5e_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500854213~447501303440~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - CeSu - Preparacion para certificaciones - Search",
+   "grupo": "Preparación",
+   "imagen": "imagenes/ps_adobestock-359664176-127e5e_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500854213~447672150006~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - SuSo - Abastecimiento sostenible - Search",
+   "grupo": "Abastecimiento",
+   "imagen": "imagenes/ps_adobestock-191917594-072df3_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500851333~447672176892~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - SuSo - Abastecimiento sostenible - Search",
+   "grupo": "Abastecimiento",
+   "imagen": "imagenes/ps_adobestock-191917594-072df3_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500851333~447501295031~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - SuSo - Abastecimiento sostenible - Search",
+   "grupo": "Cadena de valor",
+   "imagen": "imagenes/ps_adobestock-191917594-072df3_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500851173~447672176892~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - SuSo - Abastecimiento sostenible - Search",
+   "grupo": "Cadena de valor",
+   "imagen": "imagenes/ps_adobestock-191917594-072df3_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500851173~447501295031~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - SuSo - Abastecimiento sostenible - Search",
+   "grupo": "Proveedores",
+   "imagen": "imagenes/ps_adobestock-191917594-072df3_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500851373~447672176892~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - SuSo - Abastecimiento sostenible - Search",
+   "grupo": "Proveedores",
+   "imagen": "imagenes/ps_adobestock-191917594-072df3_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500851373~447501295031~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - SuSo - Abastecimiento sostenible - Search",
+   "grupo": "Responsible sourcing",
+   "imagen": "imagenes/ps_adobestock-191917594-072df3_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500851133~447672176892~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - SuSo - Abastecimiento sostenible - Search",
+   "grupo": "Responsible sourcing",
+   "imagen": "imagenes/ps_adobestock-191917594-072df3_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500851133~447501295031~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - SuSo - Agricultura regenerativa- Search",
+   "grupo": "Carbono campo",
+   "imagen": "imagenes/ps_adobestock-219678011-6d7d97_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500854773~447501303434~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - SuSo - Agricultura regenerativa- Search",
+   "grupo": "Carbono campo",
+   "imagen": "imagenes/ps_adobestock-219678011-6d7d97_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500854773~447672176895~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - SuSo - Agricultura regenerativa- Search",
+   "grupo": "Impacto",
+   "imagen": "imagenes/ps_adobestock-219678011-6d7d97_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500854733~447501303434~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - SuSo - Agricultura regenerativa- Search",
+   "grupo": "Impacto",
+   "imagen": "imagenes/ps_adobestock-219678011-6d7d97_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500854733~447672176895~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - SuSo - Agricultura regenerativa- Search",
+   "grupo": "Regenerativa",
+   "imagen": "imagenes/ps_adobestock-219678011-6d7d97_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500854533~447501303434~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - SuSo - Agricultura regenerativa- Search",
+   "grupo": "Regenerativa",
+   "imagen": "imagenes/ps_adobestock-219678011-6d7d97_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500854533~447672176895~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - SuSo - Agricultura regenerativa- Search",
+   "grupo": "Transicion",
+   "imagen": "imagenes/ps_adobestock-219678011-6d7d97_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500854693~447501303434~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - SuSo - Agricultura regenerativa- Search",
+   "grupo": "Transicion",
+   "imagen": "imagenes/ps_adobestock-219678011-6d7d97_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500854693~447672176895~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - SuSo - Trazabilidad / EUDR - Search",
+   "grupo": "Due diligence",
+   "imagen": "imagenes/ps_adobe-forrest-sun-eudr-peterson-02849e_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500851413~447501303422~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - SuSo - Trazabilidad / EUDR - Search",
+   "grupo": "Due diligence",
+   "imagen": "imagenes/ps_adobe-forrest-sun-eudr-peterson-02849e_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500851413~447672150000~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - SuSo - Trazabilidad / EUDR - Search",
+   "grupo": "EUDR",
+   "imagen": "imagenes/ps_adobe-forrest-sun-eudr-peterson-02849e_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500851653~447501303422~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - SuSo - Trazabilidad / EUDR - Search",
+   "grupo": "EUDR",
+   "imagen": "imagenes/ps_adobe-forrest-sun-eudr-peterson-02849e_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500851653~447672150000~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - SuSo - Trazabilidad / EUDR - Search",
+   "grupo": "Geolocalizacion",
+   "imagen": "imagenes/ps_adobe-forrest-sun-eudr-peterson-02849e_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500851613~447501303422~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - SuSo - Trazabilidad / EUDR - Search",
+   "grupo": "Geolocalizacion",
+   "imagen": "imagenes/ps_adobe-forrest-sun-eudr-peterson-02849e_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500851613~447672150000~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - SuSo - Trazabilidad / EUDR - Search",
+   "grupo": "Trazabilidad",
+   "imagen": "imagenes/ps_adobe-forrest-sun-eudr-peterson-02849e_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500851573~447501303422~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - SuSo - Trazabilidad / EUDR - Search",
+   "grupo": "Trazabilidad",
+   "imagen": "imagenes/ps_adobe-forrest-sun-eudr-peterson-02849e_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500851573~447672150000~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - SuSe - ESG / Reportes - Search",
+   "grupo": "Consultoria ESG",
+   "imagen": "imagenes/ps_man-gdafb3c634-1920-645423_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500854933~447603956359~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - SuSe - ESG / Reportes - Search",
+   "grupo": "Consultoria ESG",
+   "imagen": "imagenes/ps_man-gdafb3c634-1920-645423_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500854933~447672121470~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - SuSe - ESG / Reportes - Search",
+   "grupo": "Datos ESG",
+   "imagen": "imagenes/ps_man-gdafb3c634-1920-645423_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500855013~447603956359~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - SuSe - ESG / Reportes - Search",
+   "grupo": "Datos ESG",
+   "imagen": "imagenes/ps_man-gdafb3c634-1920-645423_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500855013~447672121470~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - SuSe - ESG / Reportes - Search",
+   "grupo": "Materialidad",
+   "imagen": "imagenes/ps_man-gdafb3c634-1920-645423_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500854973~447603956359~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - SuSe - ESG / Reportes - Search",
+   "grupo": "Materialidad",
+   "imagen": "imagenes/ps_man-gdafb3c634-1920-645423_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500854973~447672121470~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - SuSe - ESG / Reportes - Search",
+   "grupo": "Reportes ESG",
+   "imagen": "imagenes/ps_man-gdafb3c634-1920-645423_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500855173~447603956359~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - SuSe - ESG / Reportes - Search",
+   "grupo": "Reportes ESG",
+   "imagen": "imagenes/ps_man-gdafb3c634-1920-645423_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500855173~447672121470~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - SuSe - Huella de agua - Search",
+   "grupo": "Agua agroindustria",
+   "imagen": "imagenes/ps_factory-6276798-1920-bbdbf8_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500852133~447603956347~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - SuSe - Huella de agua - Search",
+   "grupo": "Agua agroindustria",
+   "imagen": "imagenes/ps_factory-6276798-1920-bbdbf8_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500852133~447501298310~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - SuSe - Huella de agua - Search",
+   "grupo": "Gestion agua",
+   "imagen": "imagenes/ps_factory-6276798-1920-bbdbf8_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500852333~447603956347~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - SuSe - Huella de agua - Search",
+   "grupo": "Gestion agua",
+   "imagen": "imagenes/ps_factory-6276798-1920-bbdbf8_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500852333~447501298310~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - SuSe - Huella de agua - Search",
+   "grupo": "Huella hidrica",
+   "imagen": "imagenes/ps_factory-6276798-1920-bbdbf8_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500852293~447603956347~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - SuSe - Huella de agua - Search",
+   "grupo": "Huella hidrica",
+   "imagen": "imagenes/ps_factory-6276798-1920-bbdbf8_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500852293~447501298310~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - SuSe - Huella de agua - Search",
+   "grupo": "Riesgo hidrico",
+   "imagen": "imagenes/ps_factory-6276798-1920-bbdbf8_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500852373~447603956347~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - SuSe - Huella de agua - Search",
+   "grupo": "Riesgo hidrico",
+   "imagen": "imagenes/ps_factory-6276798-1920-bbdbf8_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500852373~447501298310~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - SuSe - Huella de carbono / GEI - Search",
+   "grupo": "AFOLU",
+   "imagen": "imagenes/ps_factory-6276798-1920-bbdbf8_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500853573~447603956347~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - SuSe - Huella de carbono / GEI - Search",
+   "grupo": "AFOLU",
+   "imagen": "imagenes/ps_factory-6276798-1920-bbdbf8_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500853573~447501298310~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - SuSe - Huella de carbono / GEI - Search",
+   "grupo": "Huella carbono",
+   "imagen": "imagenes/ps_factory-6276798-1920-bbdbf8_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500853493~447603956347~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - SuSe - Huella de carbono / GEI - Search",
+   "grupo": "Huella carbono",
+   "imagen": "imagenes/ps_factory-6276798-1920-bbdbf8_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500853493~447501298310~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - SuSe - Huella de carbono / GEI - Search",
+   "grupo": "Huella producto",
+   "imagen": "imagenes/ps_factory-6276798-1920-bbdbf8_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500853733~447603956347~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - SuSe - Huella de carbono / GEI - Search",
+   "grupo": "Huella producto",
+   "imagen": "imagenes/ps_factory-6276798-1920-bbdbf8_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500853733~447501298310~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - SuSe - Huella de carbono / GEI - Search",
+   "grupo": "Scope 1 2 3",
+   "imagen": "imagenes/ps_factory-6276798-1920-bbdbf8_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500853533~447603956347~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - SuSe - Huella de carbono / GEI - Search",
+   "grupo": "Scope 1 2 3",
+   "imagen": "imagenes/ps_factory-6276798-1920-bbdbf8_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500853533~447501298310~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - SuSo - Abastecimiento sostenible - Search",
+   "grupo": "Abastecimiento",
+   "imagen": "imagenes/ps_corn-b8c7ff_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500851333~447501298286~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - SuSo - Abastecimiento sostenible - Search",
+   "grupo": "Abastecimiento",
+   "imagen": "imagenes/ps_corn-b8c7ff_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500851333~447501299465~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - SuSo - Abastecimiento sostenible - Search",
+   "grupo": "Abastecimiento",
+   "imagen": "imagenes/ps_crop-monitoring-2-1-098631_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500851333~447501299483~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - SuSo - Abastecimiento sostenible - Search",
+   "grupo": "Abastecimiento",
+   "imagen": "imagenes/ps_crop-monitoring-2-1-098631_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500851333~447672139314~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - SuSo - Abastecimiento sostenible - Search",
+   "grupo": "Abastecimiento",
+   "imagen": "imagenes/ps_forestry-2-46f79f_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500851333~447501299498~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - SuSo - Abastecimiento sostenible - Search",
+   "grupo": "Abastecimiento",
+   "imagen": "imagenes/ps_forestry-2-46f79f_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500851333~447501298316~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - SuSo - Abastecimiento sostenible - Search",
+   "grupo": "Cadena de valor",
+   "imagen": "imagenes/ps_corn-b8c7ff_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500851173~447501298286~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - SuSo - Abastecimiento sostenible - Search",
+   "grupo": "Cadena de valor",
+   "imagen": "imagenes/ps_corn-b8c7ff_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500851173~447501299465~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - SuSo - Abastecimiento sostenible - Search",
+   "grupo": "Cadena de valor",
+   "imagen": "imagenes/ps_crop-monitoring-2-1-098631_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500851173~447501299483~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - SuSo - Abastecimiento sostenible - Search",
+   "grupo": "Cadena de valor",
+   "imagen": "imagenes/ps_crop-monitoring-2-1-098631_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500851173~447672139314~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - SuSo - Abastecimiento sostenible - Search",
+   "grupo": "Cadena de valor",
+   "imagen": "imagenes/ps_forestry-2-46f79f_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500851173~447501299498~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - SuSo - Abastecimiento sostenible - Search",
+   "grupo": "Cadena de valor",
+   "imagen": "imagenes/ps_forestry-2-46f79f_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500851173~447501298316~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - SuSo - Abastecimiento sostenible - Search",
+   "grupo": "Proveedores",
+   "imagen": "imagenes/ps_corn-b8c7ff_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500851373~447501298286~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - SuSo - Abastecimiento sostenible - Search",
+   "grupo": "Proveedores",
+   "imagen": "imagenes/ps_corn-b8c7ff_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500851373~447501299465~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - SuSo - Abastecimiento sostenible - Search",
+   "grupo": "Proveedores",
+   "imagen": "imagenes/ps_crop-monitoring-2-1-098631_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500851373~447501299483~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - SuSo - Abastecimiento sostenible - Search",
+   "grupo": "Proveedores",
+   "imagen": "imagenes/ps_crop-monitoring-2-1-098631_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500851373~447672139314~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - SuSo - Abastecimiento sostenible - Search",
+   "grupo": "Proveedores",
+   "imagen": "imagenes/ps_forestry-2-46f79f_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500851373~447501299498~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - SuSo - Abastecimiento sostenible - Search",
+   "grupo": "Proveedores",
+   "imagen": "imagenes/ps_forestry-2-46f79f_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500851373~447501298316~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - SuSo - Abastecimiento sostenible - Search",
+   "grupo": "Responsible sourcing",
+   "imagen": "imagenes/ps_corn-b8c7ff_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500851133~447501298286~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - SuSo - Abastecimiento sostenible - Search",
+   "grupo": "Responsible sourcing",
+   "imagen": "imagenes/ps_corn-b8c7ff_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500851133~447501299465~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - SuSo - Abastecimiento sostenible - Search",
+   "grupo": "Responsible sourcing",
+   "imagen": "imagenes/ps_crop-monitoring-2-1-098631_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500851133~447501299483~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - SuSo - Abastecimiento sostenible - Search",
+   "grupo": "Responsible sourcing",
+   "imagen": "imagenes/ps_crop-monitoring-2-1-098631_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500851133~447672139314~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - SuSo - Abastecimiento sostenible - Search",
+   "grupo": "Responsible sourcing",
+   "imagen": "imagenes/ps_forestry-2-46f79f_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500851133~447501299498~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - SuSo - Abastecimiento sostenible - Search",
+   "grupo": "Responsible sourcing",
+   "imagen": "imagenes/ps_forestry-2-46f79f_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500851133~447501298316~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - Bioenergia / Biocombustibles - Search",
+   "grupo": "Biocombustibles",
+   "imagen": "imagenes/ps_people-gd0ce19db5-1920-242186_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500855733~447672169725~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - Bioenergia / Biocombustibles - Search",
+   "grupo": "Biocombustibles",
+   "imagen": "imagenes/ps_people-gd0ce19db5-1920-242186_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500855733~447672156531~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - Bioenergia / Biocombustibles - Search",
+   "grupo": "Bioenergia",
+   "imagen": "imagenes/ps_people-gd0ce19db5-1920-242186_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500855493~447672169725~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - Bioenergia / Biocombustibles - Search",
+   "grupo": "Bioenergia",
+   "imagen": "imagenes/ps_people-gd0ce19db5-1920-242186_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500855493~447672156531~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - Bioenergia / Biocombustibles - Search",
+   "grupo": "ISCC RED",
+   "imagen": "imagenes/ps_people-gd0ce19db5-1920-242186_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500855693~447672169725~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - Bioenergia / Biocombustibles - Search",
+   "grupo": "ISCC RED",
+   "imagen": "imagenes/ps_people-gd0ce19db5-1920-242186_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500855693~447672156531~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - Bioenergia / Biocombustibles - Search",
+   "grupo": "Trazabilidad",
+   "imagen": "imagenes/ps_people-gd0ce19db5-1920-242186_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500855653~447672169725~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - Bioenergia / Biocombustibles - Search",
+   "grupo": "Trazabilidad",
+   "imagen": "imagenes/ps_people-gd0ce19db5-1920-242186_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500855653~447672156531~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - SuSe - ESG / Reportes - Search",
+   "grupo": "Consultoria ESG",
+   "imagen": "imagenes/ps_smoke-654071-1920-190762_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500854933~447501303944~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - SuSe - ESG / Reportes - Search",
+   "grupo": "Consultoria ESG",
+   "imagen": "imagenes/ps_smoke-654071-1920-190762_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500854933~447672177492~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - SuSe - ESG / Reportes - Search",
+   "grupo": "Consultoria ESG",
+   "imagen": "imagenes/ps_money-2696219-1920-79c4b9_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500854933~447501303935~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - SuSe - ESG / Reportes - Search",
+   "grupo": "Consultoria ESG",
+   "imagen": "imagenes/ps_money-2696219-1920-79c4b9_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500854933~447672177483~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - SuSe - ESG / Reportes - Search",
+   "grupo": "Datos ESG",
+   "imagen": "imagenes/ps_smoke-654071-1920-190762_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500855013~447501303944~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - SuSe - ESG / Reportes - Search",
+   "grupo": "Datos ESG",
+   "imagen": "imagenes/ps_smoke-654071-1920-190762_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500855013~447672177492~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - SuSe - ESG / Reportes - Search",
+   "grupo": "Datos ESG",
+   "imagen": "imagenes/ps_money-2696219-1920-79c4b9_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500855013~447501303935~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - SuSe - ESG / Reportes - Search",
+   "grupo": "Datos ESG",
+   "imagen": "imagenes/ps_money-2696219-1920-79c4b9_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500855013~447672177483~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - SuSe - ESG / Reportes - Search",
+   "grupo": "Materialidad",
+   "imagen": "imagenes/ps_smoke-654071-1920-190762_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500854973~447501303944~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - SuSe - ESG / Reportes - Search",
+   "grupo": "Materialidad",
+   "imagen": "imagenes/ps_smoke-654071-1920-190762_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500854973~447672177492~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - SuSe - ESG / Reportes - Search",
+   "grupo": "Materialidad",
+   "imagen": "imagenes/ps_money-2696219-1920-79c4b9_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500854973~447501303935~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - SuSe - ESG / Reportes - Search",
+   "grupo": "Materialidad",
+   "imagen": "imagenes/ps_money-2696219-1920-79c4b9_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500854973~447672177483~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - SuSe - ESG / Reportes - Search",
+   "grupo": "Reportes ESG",
+   "imagen": "imagenes/ps_smoke-654071-1920-190762_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500855173~447501303944~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - SuSe - ESG / Reportes - Search",
+   "grupo": "Reportes ESG",
+   "imagen": "imagenes/ps_smoke-654071-1920-190762_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500855173~447672177492~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - SuSe - ESG / Reportes - Search",
+   "grupo": "Reportes ESG",
+   "imagen": "imagenes/ps_money-2696219-1920-79c4b9_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500855173~447501303935~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - SuSe - ESG / Reportes - Search",
+   "grupo": "Reportes ESG",
+   "imagen": "imagenes/ps_money-2696219-1920-79c4b9_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500855173~447672177483~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - SuSo - Abastecimiento sostenible - Search",
+   "grupo": "Abastecimiento",
+   "imagen": "imagenes/ps_pexels-nc-farm-bureau-mark-2889412-fc185f_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500851333~447672177489~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - SuSo - Abastecimiento sostenible - Search",
+   "grupo": "Abastecimiento",
+   "imagen": "imagenes/ps_pexels-nc-farm-bureau-mark-2889412-fc185f_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500851333~447672150222~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - SuSo - Abastecimiento sostenible - Search",
+   "grupo": "Abastecimiento",
+   "imagen": "imagenes/ps_pexels-pixabay-265216-b344fa_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500851333~447672169728~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - SuSo - Abastecimiento sostenible - Search",
+   "grupo": "Abastecimiento",
+   "imagen": "imagenes/ps_pexels-pixabay-265216-b344fa_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500851333~447501303941~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - SuSo - Abastecimiento sostenible - Search",
+   "grupo": "Cadena de valor",
+   "imagen": "imagenes/ps_pexels-nc-farm-bureau-mark-2889412-fc185f_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500851173~447672177489~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - SuSo - Abastecimiento sostenible - Search",
+   "grupo": "Cadena de valor",
+   "imagen": "imagenes/ps_pexels-nc-farm-bureau-mark-2889412-fc185f_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500851173~447672150222~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - SuSo - Abastecimiento sostenible - Search",
+   "grupo": "Cadena de valor",
+   "imagen": "imagenes/ps_pexels-pixabay-265216-b344fa_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500851173~447672169728~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - SuSo - Abastecimiento sostenible - Search",
+   "grupo": "Cadena de valor",
+   "imagen": "imagenes/ps_pexels-pixabay-265216-b344fa_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500851173~447501303941~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - SuSo - Abastecimiento sostenible - Search",
+   "grupo": "Proveedores",
+   "imagen": "imagenes/ps_pexels-nc-farm-bureau-mark-2889412-fc185f_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500851373~447672177489~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - SuSo - Abastecimiento sostenible - Search",
+   "grupo": "Proveedores",
+   "imagen": "imagenes/ps_pexels-nc-farm-bureau-mark-2889412-fc185f_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500851373~447672150222~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - SuSo - Abastecimiento sostenible - Search",
+   "grupo": "Proveedores",
+   "imagen": "imagenes/ps_pexels-pixabay-265216-b344fa_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500851373~447672169728~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - SuSo - Abastecimiento sostenible - Search",
+   "grupo": "Proveedores",
+   "imagen": "imagenes/ps_pexels-pixabay-265216-b344fa_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500851373~447501303941~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - SuSo - Abastecimiento sostenible - Search",
+   "grupo": "Responsible sourcing",
+   "imagen": "imagenes/ps_pexels-nc-farm-bureau-mark-2889412-fc185f_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500851133~447672177489~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - SuSo - Abastecimiento sostenible - Search",
+   "grupo": "Responsible sourcing",
+   "imagen": "imagenes/ps_pexels-nc-farm-bureau-mark-2889412-fc185f_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500851133~447672150222~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - SuSo - Abastecimiento sostenible - Search",
+   "grupo": "Responsible sourcing",
+   "imagen": "imagenes/ps_pexels-pixabay-265216-b344fa_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500851133~447672169728~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - SuSo - Abastecimiento sostenible - Search",
+   "grupo": "Responsible sourcing",
+   "imagen": "imagenes/ps_pexels-pixabay-265216-b344fa_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500851133~447501303941~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - SuSo - Agricultura regenerativa- Search",
+   "grupo": "Carbono campo",
+   "imagen": "imagenes/ps_pexels-nc-farm-bureau-mark-2889412-fc185f_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500854773~447672177489~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - SuSo - Agricultura regenerativa- Search",
+   "grupo": "Carbono campo",
+   "imagen": "imagenes/ps_pexels-nc-farm-bureau-mark-2889412-fc185f_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500854773~447672150222~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - SuSo - Agricultura regenerativa- Search",
+   "grupo": "Impacto",
+   "imagen": "imagenes/ps_pexels-nc-farm-bureau-mark-2889412-fc185f_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500854733~447672177489~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - SuSo - Agricultura regenerativa- Search",
+   "grupo": "Impacto",
+   "imagen": "imagenes/ps_pexels-nc-farm-bureau-mark-2889412-fc185f_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500854733~447672150222~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - SuSo - Agricultura regenerativa- Search",
+   "grupo": "Regenerativa",
+   "imagen": "imagenes/ps_pexels-nc-farm-bureau-mark-2889412-fc185f_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500854533~447672177489~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - SuSo - Agricultura regenerativa- Search",
+   "grupo": "Regenerativa",
+   "imagen": "imagenes/ps_pexels-nc-farm-bureau-mark-2889412-fc185f_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500854533~447672150222~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - SuSo - Agricultura regenerativa- Search",
+   "grupo": "Transicion",
+   "imagen": "imagenes/ps_pexels-nc-farm-bureau-mark-2889412-fc185f_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500854693~447672177489~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - SuSo - Agricultura regenerativa- Search",
+   "grupo": "Transicion",
+   "imagen": "imagenes/ps_pexels-nc-farm-bureau-mark-2889412-fc185f_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500854693~447672150222~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - Bioenergia / Biocombustibles - Search",
+   "grupo": "Biocombustibles",
+   "imagen": "imagenes/ps_soja-bean-63922f_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500855733~447603952210~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - Bioenergia / Biocombustibles - Search",
+   "grupo": "Biocombustibles",
+   "imagen": "imagenes/ps_soja-bean-63922f_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500855733~447603957424~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - Bioenergia / Biocombustibles - Search",
+   "grupo": "Bioenergia",
+   "imagen": "imagenes/ps_soja-bean-63922f_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500855493~447603952210~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - Bioenergia / Biocombustibles - Search",
+   "grupo": "Bioenergia",
+   "imagen": "imagenes/ps_soja-bean-63922f_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500855493~447603957424~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - Bioenergia / Biocombustibles - Search",
+   "grupo": "ISCC RED",
+   "imagen": "imagenes/ps_soja-bean-63922f_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500855693~447603952210~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - Bioenergia / Biocombustibles - Search",
+   "grupo": "ISCC RED",
+   "imagen": "imagenes/ps_soja-bean-63922f_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500855693~447603957424~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - Bioenergia / Biocombustibles - Search",
+   "grupo": "Trazabilidad",
+   "imagen": "imagenes/ps_soja-bean-63922f_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500855653~447603952210~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - Bioenergia / Biocombustibles - Search",
+   "grupo": "Trazabilidad",
+   "imagen": "imagenes/ps_soja-bean-63922f_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500855653~447603957424~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - SuSe - ESG / Reportes - Search",
+   "grupo": "Consultoria ESG",
+   "imagen": "imagenes/ps_sustainability-services-af2075_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500854933~447501301136~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - SuSe - ESG / Reportes - Search",
+   "grupo": "Consultoria ESG",
+   "imagen": "imagenes/ps_sustainability-services-af2075_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500854933~447603958363~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - SuSe - ESG / Reportes - Search",
+   "grupo": "Datos ESG",
+   "imagen": "imagenes/ps_sustainability-services-af2075_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500855013~447501301136~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - SuSe - ESG / Reportes - Search",
+   "grupo": "Datos ESG",
+   "imagen": "imagenes/ps_sustainability-services-af2075_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500855013~447603958363~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - SuSe - ESG / Reportes - Search",
+   "grupo": "Materialidad",
+   "imagen": "imagenes/ps_sustainability-services-af2075_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500854973~447501301136~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - SuSe - ESG / Reportes - Search",
+   "grupo": "Materialidad",
+   "imagen": "imagenes/ps_sustainability-services-af2075_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500854973~447603958363~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - SuSe - ESG / Reportes - Search",
+   "grupo": "Reportes ESG",
+   "imagen": "imagenes/ps_sustainability-services-af2075_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500855173~447501301136~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - SuSe - ESG / Reportes - Search",
+   "grupo": "Reportes ESG",
+   "imagen": "imagenes/ps_sustainability-services-af2075_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500855173~447603958363~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - SuSo - Abastecimiento sostenible - Search",
+   "grupo": "Abastecimiento",
+   "imagen": "imagenes/ps_tobacco-5-2c38d5_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500851333~447603958366~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - SuSo - Abastecimiento sostenible - Search",
+   "grupo": "Abastecimiento",
+   "imagen": "imagenes/ps_tobacco-5-2c38d5_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500851333~447603952216~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - SuSo - Abastecimiento sostenible - Search",
+   "grupo": "Cadena de valor",
+   "imagen": "imagenes/ps_tobacco-5-2c38d5_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500851173~447603958366~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - SuSo - Abastecimiento sostenible - Search",
+   "grupo": "Cadena de valor",
+   "imagen": "imagenes/ps_tobacco-5-2c38d5_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500851173~447603952216~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - SuSo - Abastecimiento sostenible - Search",
+   "grupo": "Proveedores",
+   "imagen": "imagenes/ps_tobacco-5-2c38d5_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500851373~447603958366~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - SuSo - Abastecimiento sostenible - Search",
+   "grupo": "Proveedores",
+   "imagen": "imagenes/ps_tobacco-5-2c38d5_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500851373~447603952216~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - SuSo - Abastecimiento sostenible - Search",
+   "grupo": "Responsible sourcing",
+   "imagen": "imagenes/ps_tobacco-5-2c38d5_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500851133~447603958366~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - SuSo - Abastecimiento sostenible - Search",
+   "grupo": "Responsible sourcing",
+   "imagen": "imagenes/ps_tobacco-5-2c38d5_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500851133~447603952216~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - SuSo - Trazabilidad / EUDR - Search",
+   "grupo": "Due diligence",
+   "imagen": "imagenes/ps_soja-bean-63922f_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500851413~447603952210~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - SuSo - Trazabilidad / EUDR - Search",
+   "grupo": "Due diligence",
+   "imagen": "imagenes/ps_soja-bean-63922f_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500851413~447603957424~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - SuSo - Trazabilidad / EUDR - Search",
+   "grupo": "EUDR",
+   "imagen": "imagenes/ps_soja-bean-63922f_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500851653~447603952210~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - SuSo - Trazabilidad / EUDR - Search",
+   "grupo": "EUDR",
+   "imagen": "imagenes/ps_soja-bean-63922f_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500851653~447603957424~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - SuSo - Trazabilidad / EUDR - Search",
+   "grupo": "Geolocalizacion",
+   "imagen": "imagenes/ps_soja-bean-63922f_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500851613~447603952210~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - SuSo - Trazabilidad / EUDR - Search",
+   "grupo": "Geolocalizacion",
+   "imagen": "imagenes/ps_soja-bean-63922f_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500851613~447603957424~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - SuSo - Trazabilidad / EUDR - Search",
+   "grupo": "Trazabilidad",
+   "imagen": "imagenes/ps_soja-bean-63922f_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500851573~447603952210~AD_IMAGE"
+  },
+  {
+   "campana": "PS Argentina - SuSo - Trazabilidad / EUDR - Search",
+   "grupo": "Trazabilidad",
+   "imagen": "imagenes/ps_soja-bean-63922f_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500851573~447603957424~AD_IMAGE"
+  }
+ ]
+}

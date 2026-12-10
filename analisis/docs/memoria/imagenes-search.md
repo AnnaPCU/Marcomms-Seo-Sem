@@ -21,8 +21,10 @@ la extracción masiva desde la landing de cada anuncio.
   (212) y Peterson Solutions (186).
 - 10 dic 2026, con el OK de Anna para «todas las activas», en tandas verificadas (`--solo-activos --verificar`):
   CU España 42 vínculos (15 grupos, 34 imágenes) y CU Portugal 40 (13 grupos, 24 nuevas + 12 reutilizadas de España),
-  42/42 y 40/40 en la cuenta. Pendientes de esa misma autorización: CU Canadá 108, CU Estados Unidos 14,
-  PCU Argentina y España ISO 27001 16, y Peterson Solutions (CSV aparte) 186.
+  42/42 y 40/40 en la cuenta. Ese mismo día, con su OK (incluye Canadá Forestry y Aqua, que el brief daba por pausar
+  pero siguen activas): CU Canadá 108, CU Estados Unidos 14, PCU Argentina y España ISO 27001 16, y Peterson
+  Solutions 186 en corrida aparte. Cierre: CU 304/304 (84 aprobadas, 220 en revisión), PS 186/186 en revisión,
+  cero imágenes cruzadas entre marcas. Quedan además 32 imágenes automáticas de Google (25 CU, 7 PS) sin revisar.
 - Antes de esa prueba la cuenta no tenía ninguna imagen vinculada a campañas ni grupos.
 - Al 9 dic 2026 las 84 están ELIGIBLE (aprobadas) y sirviendo: 303 impresiones y 11 clics del 5 al 9 dic. En la
   interfaz no aparecen dentro del anuncio (el RSA solo tiene títulos y descripciones): son recursos del grupo que Google

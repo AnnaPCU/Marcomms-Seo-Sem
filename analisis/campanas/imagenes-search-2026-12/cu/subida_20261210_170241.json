@@ -1,0 +1,113 @@
+{
+ "cuenta": "1606422184",
+ "csv": "campanas/imagenes-search-2026-12/cu/imagenes_editor_cu.csv",
+ "fecha": "2026-12-10T17:02:40",
+ "imagenes": [
+  {
+   "nombre": "cu_adi-goldstein-eusvweosble-unsplash-88cee2_191x1",
+   "recurso": "customers/1606422184/assets/447603846379"
+  },
+  {
+   "nombre": "cu_adi-goldstein-eusvweosble-unsplash-88cee2_1x1",
+   "recurso": "customers/1606422184/assets/447501224021"
+  }
+ ],
+ "vinculos": [
+  {
+   "campana": "PCU - Argentina - Competidores ISO 27001 - Search",
+   "grupo": "Comparación",
+   "imagen": "imagenes/cu_adi-goldstein-eusvweosble-unsplash-88cee2_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/203717218047~447501224021~AD_IMAGE"
+  },
+  {
+   "campana": "PCU - Argentina - Competidores ISO 27001 - Search",
+   "grupo": "Comparación",
+   "imagen": "imagenes/cu_adi-goldstein-eusvweosble-unsplash-88cee2_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/203717218047~447603846379~AD_IMAGE"
+  },
+  {
+   "campana": "PCU - Argentina - ISO 27001 - Search",
+   "grupo": "Compra",
+   "imagen": "imagenes/cu_adi-goldstein-eusvweosble-unsplash-88cee2_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/203717217807~447501224021~AD_IMAGE"
+  },
+  {
+   "campana": "PCU - Argentina - ISO 27001 - Search",
+   "grupo": "Compra",
+   "imagen": "imagenes/cu_adi-goldstein-eusvweosble-unsplash-88cee2_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/203717217807~447603846379~AD_IMAGE"
+  },
+  {
+   "campana": "PCU - Argentina - ISO 27001 - Search",
+   "grupo": "Proceso",
+   "imagen": "imagenes/cu_adi-goldstein-eusvweosble-unsplash-88cee2_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/203717218007~447501224021~AD_IMAGE"
+  },
+  {
+   "campana": "PCU - Argentina - ISO 27001 - Search",
+   "grupo": "Proceso",
+   "imagen": "imagenes/cu_adi-goldstein-eusvweosble-unsplash-88cee2_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/203717218007~447603846379~AD_IMAGE"
+  },
+  {
+   "campana": "PCU - Argentina - ISO 27001 - Search",
+   "grupo": "Renovación",
+   "imagen": "imagenes/cu_adi-goldstein-eusvweosble-unsplash-88cee2_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/203717217967~447501224021~AD_IMAGE"
+  },
+  {
+   "campana": "PCU - Argentina - ISO 27001 - Search",
+   "grupo": "Renovación",
+   "imagen": "imagenes/cu_adi-goldstein-eusvweosble-unsplash-88cee2_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/203717217967~447603846379~AD_IMAGE"
+  },
+  {
+   "campana": "PCU - España - Competidores ISO 27001 - Search",
+   "grupo": "Comparación",
+   "imagen": "imagenes/cu_adi-goldstein-eusvweosble-unsplash-88cee2_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/203717218447~447501224021~AD_IMAGE"
+  },
+  {
+   "campana": "PCU - España - Competidores ISO 27001 - Search",
+   "grupo": "Comparación",
+   "imagen": "imagenes/cu_adi-goldstein-eusvweosble-unsplash-88cee2_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/203717218447~447603846379~AD_IMAGE"
+  },
+  {
+   "campana": "PCU - España - ISO 27001 - Search",
+   "grupo": "Compra",
+   "imagen": "imagenes/cu_adi-goldstein-eusvweosble-unsplash-88cee2_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/203717218207~447501224021~AD_IMAGE"
+  },
+  {
+   "campana": "PCU - España - ISO 27001 - Search",
+   "grupo": "Compra",
+   "imagen": "imagenes/cu_adi-goldstein-eusvweosble-unsplash-88cee2_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/203717218207~447603846379~AD_IMAGE"
+  },
+  {
+   "campana": "PCU - España - ISO 27001 - Search",
+   "grupo": "Proceso",
+   "imagen": "imagenes/cu_adi-goldstein-eusvweosble-unsplash-88cee2_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/203717218287~447501224021~AD_IMAGE"
+  },
+  {
+   "campana": "PCU - España - ISO 27001 - Search",
+   "grupo": "Proceso",
+   "imagen": "imagenes/cu_adi-goldstein-eusvweosble-unsplash-88cee2_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/203717218287~447603846379~AD_IMAGE"
+  },
+  {
+   "campana": "PCU - España - ISO 27001 - Search",
+   "grupo": "Renovación",
+   "imagen": "imagenes/cu_adi-goldstein-eusvweosble-unsplash-88cee2_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/203717218247~447501224021~AD_IMAGE"
+  },
+  {
+   "campana": "PCU - España - ISO 27001 - Search",
+   "grupo": "Renovación",
+   "imagen": "imagenes/cu_adi-goldstein-eusvweosble-unsplash-88cee2_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/203717218247~447603846379~AD_IMAGE"
+  }
+ ]
+}

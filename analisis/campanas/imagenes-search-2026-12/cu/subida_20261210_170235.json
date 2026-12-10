@@ -1,0 +1,101 @@
+{
+ "cuenta": "1606422184",
+ "csv": "campanas/imagenes-search-2026-12/cu/imagenes_editor_cu.csv",
+ "fecha": "2026-12-10T17:02:34",
+ "imagenes": [
+  {
+   "nombre": "cu_adobestock-206718506-e8dc9b_191x1",
+   "recurso": "customers/1606422184/assets/447501223421"
+  },
+  {
+   "nombre": "cu_adobestock-206718506-e8dc9b_1x1",
+   "recurso": "customers/1606422184/assets/447603873661"
+  }
+ ],
+ "vinculos": [
+  {
+   "campana": "CU United States - Organic - Competidores USDA NOP - Search",
+   "grupo": "Comparación",
+   "imagen": "imagenes/cu_adobestock-206718506-e8dc9b_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/202741193035~447603873661~AD_IMAGE"
+  },
+  {
+   "campana": "CU United States - Organic - Competidores USDA NOP - Search",
+   "grupo": "Comparación",
+   "imagen": "imagenes/cu_adobestock-206718506-e8dc9b_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/202741193035~447501223421~AD_IMAGE"
+  },
+  {
+   "campana": "CU United States - Organic - Competidores USDA NOP - Search",
+   "grupo": "Comparación regional",
+   "imagen": "imagenes/cu_adobestock-206718506-e8dc9b_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/202741193195~447603873661~AD_IMAGE"
+  },
+  {
+   "campana": "CU United States - Organic - Competidores USDA NOP - Search",
+   "grupo": "Comparación regional",
+   "imagen": "imagenes/cu_adobestock-206718506-e8dc9b_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/202741193195~447501223421~AD_IMAGE"
+  },
+  {
+   "campana": "CU United States - Organic - USDA NOP - Search",
+   "grupo": "Handlers Brands Processors",
+   "imagen": "imagenes/cu_adobestock-206718506-e8dc9b_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/201092356484~447603873661~AD_IMAGE"
+  },
+  {
+   "campana": "CU United States - Organic - USDA NOP - Search",
+   "grupo": "Handlers Brands Processors",
+   "imagen": "imagenes/cu_adobestock-206718506-e8dc9b_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/201092356484~447501223421~AD_IMAGE"
+  },
+  {
+   "campana": "CU United States - Organic - USDA NOP - Search",
+   "grupo": "Import Export Trade",
+   "imagen": "imagenes/cu_adobestock-206718506-e8dc9b_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/201092356444~447603873661~AD_IMAGE"
+  },
+  {
+   "campana": "CU United States - Organic - USDA NOP - Search",
+   "grupo": "Import Export Trade",
+   "imagen": "imagenes/cu_adobestock-206718506-e8dc9b_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/201092356444~447501223421~AD_IMAGE"
+  },
+  {
+   "campana": "CU United States - Organic - USDA NOP - Search",
+   "grupo": "Multi-Site Multi-Scope",
+   "imagen": "imagenes/cu_adobestock-206718506-e8dc9b_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/201092356524~447603873661~AD_IMAGE"
+  },
+  {
+   "campana": "CU United States - Organic - USDA NOP - Search",
+   "grupo": "Multi-Site Multi-Scope",
+   "imagen": "imagenes/cu_adobestock-206718506-e8dc9b_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/201092356524~447501223421~AD_IMAGE"
+  },
+  {
+   "campana": "CU United States - Organic - USDA NOP - Search",
+   "grupo": "SOE & Import Compliance",
+   "imagen": "imagenes/cu_adobestock-206718506-e8dc9b_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/201092356284~447603873661~AD_IMAGE"
+  },
+  {
+   "campana": "CU United States - Organic - USDA NOP - Search",
+   "grupo": "SOE & Import Compliance",
+   "imagen": "imagenes/cu_adobestock-206718506-e8dc9b_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/201092356284~447501223421~AD_IMAGE"
+  },
+  {
+   "campana": "CU United States - Organic - USDA NOP - Search",
+   "grupo": "Switch & Get Certified",
+   "imagen": "imagenes/cu_adobestock-206718506-e8dc9b_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/201092356244~447603873661~AD_IMAGE"
+  },
+  {
+   "campana": "CU United States - Organic - USDA NOP - Search",
+   "grupo": "Switch & Get Certified",
+   "imagen": "imagenes/cu_adobestock-206718506-e8dc9b_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/201092356244~447501223421~AD_IMAGE"
+  }
+ ]
+}

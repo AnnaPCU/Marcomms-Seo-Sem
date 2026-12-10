@@ -1,0 +1,721 @@
+{
+ "cuenta": "1606422184",
+ "csv": "campanas/imagenes-search-2026-12/cu/imagenes_editor_cu.csv",
+ "fecha": "2026-12-10T17:02:23",
+ "imagenes": [
+  {
+   "nombre": "cu_adobestock-140205741-a805f2_191x1",
+   "recurso": "customers/1606422184/assets/447603850606"
+  },
+  {
+   "nombre": "cu_adobestock-140205741-a805f2_1x1",
+   "recurso": "customers/1606422184/assets/447672064020"
+  },
+  {
+   "nombre": "cu_adobestock-452701671-f9f44b_191x1",
+   "recurso": "customers/1606422184/assets/447501215156"
+  },
+  {
+   "nombre": "cu_adobestock-452701671-f9f44b_1x1",
+   "recurso": "customers/1606422184/assets/447603850618"
+  },
+  {
+   "nombre": "cu_adobestock-78605716-9b4923_191x1",
+   "recurso": "customers/1606422184/assets/447501215165"
+  },
+  {
+   "nombre": "cu_adobestock-78605716-9b4923_1x1",
+   "recurso": "customers/1606422184/assets/447603848728"
+  },
+  {
+   "nombre": "cu_agriculture-3ae9fe_191x1",
+   "recurso": "customers/1606422184/assets/447672068691"
+  },
+  {
+   "nombre": "cu_agriculture-3ae9fe_1x1",
+   "recurso": "customers/1606422184/assets/447603840637"
+  },
+  {
+   "nombre": "cu_aquaculture-and-fisheries-2-3a5f5c_191x1",
+   "recurso": "customers/1606422184/assets/447603851848"
+  },
+  {
+   "nombre": "cu_aquaculture-and-fisheries-2-3a5f5c_1x1",
+   "recurso": "customers/1606422184/assets/447603849622"
+  },
+  {
+   "nombre": "cu_erik-ohsmhhk-bb0-unsplash-424202_191x1",
+   "recurso": "customers/1606422184/assets/447672069006"
+  },
+  {
+   "nombre": "cu_erik-ohsmhhk-bb0-unsplash-424202_1x1",
+   "recurso": "customers/1606422184/assets/447501217772"
+  },
+  {
+   "nombre": "cu_food-4-34031d_191x1",
+   "recurso": "customers/1606422184/assets/447672064455"
+  },
+  {
+   "nombre": "cu_food-4-34031d_1x1",
+   "recurso": "customers/1606422184/assets/447603840925"
+  },
+  {
+   "nombre": "cu_wood-trunks-1032461-960-720-a31d24_191x1",
+   "recurso": "customers/1606422184/assets/447603849637"
+  },
+  {
+   "nombre": "cu_wood-trunks-1032461-960-720-a31d24_1x1",
+   "recurso": "customers/1606422184/assets/447603851866"
+  }
+ ],
+ "vinculos": [
+  {
+   "campana": "CU Canada - Canada Gap - Search",
+   "grupo": "CanadaGAP audit",
+   "imagen": "imagenes/cu_adobestock-624378758-de3802_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500850933~447669407814~AD_IMAGE"
+  },
+  {
+   "campana": "CU Canada - Canada Gap - Search",
+   "grupo": "CanadaGAP audit",
+   "imagen": "imagenes/cu_adobestock-624378758-de3802_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500850933~447601151431~AD_IMAGE"
+  },
+  {
+   "campana": "CU Canada - Canada Gap - Search",
+   "grupo": "CanadaGAP audit",
+   "imagen": "imagenes/cu_adobestock-452701671-f9f44b_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500850933~447603850618~AD_IMAGE"
+  },
+  {
+   "campana": "CU Canada - Canada Gap - Search",
+   "grupo": "CanadaGAP audit",
+   "imagen": "imagenes/cu_adobestock-452701671-f9f44b_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500850933~447501215156~AD_IMAGE"
+  },
+  {
+   "campana": "CU Canada - Canada Gap - Search",
+   "grupo": "CanadaGAP cert",
+   "imagen": "imagenes/cu_adobestock-624378758-de3802_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500850893~447669407814~AD_IMAGE"
+  },
+  {
+   "campana": "CU Canada - Canada Gap - Search",
+   "grupo": "CanadaGAP cert",
+   "imagen": "imagenes/cu_adobestock-624378758-de3802_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500850893~447601151431~AD_IMAGE"
+  },
+  {
+   "campana": "CU Canada - Canada Gap - Search",
+   "grupo": "CanadaGAP cert",
+   "imagen": "imagenes/cu_adobestock-452701671-f9f44b_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500850893~447603850618~AD_IMAGE"
+  },
+  {
+   "campana": "CU Canada - Canada Gap - Search",
+   "grupo": "CanadaGAP cert",
+   "imagen": "imagenes/cu_adobestock-452701671-f9f44b_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500850893~447501215156~AD_IMAGE"
+  },
+  {
+   "campana": "CU Canada - Canada Gap - Search",
+   "grupo": "Fresh produce",
+   "imagen": "imagenes/cu_adobestock-624378758-de3802_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500850853~447669407814~AD_IMAGE"
+  },
+  {
+   "campana": "CU Canada - Canada Gap - Search",
+   "grupo": "Fresh produce",
+   "imagen": "imagenes/cu_adobestock-624378758-de3802_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500850853~447601151431~AD_IMAGE"
+  },
+  {
+   "campana": "CU Canada - Canada Gap - Search",
+   "grupo": "Fresh produce",
+   "imagen": "imagenes/cu_adobestock-452701671-f9f44b_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500850853~447603850618~AD_IMAGE"
+  },
+  {
+   "campana": "CU Canada - Canada Gap - Search",
+   "grupo": "Fresh produce",
+   "imagen": "imagenes/cu_adobestock-452701671-f9f44b_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500850853~447501215156~AD_IMAGE"
+  },
+  {
+   "campana": "CU Canada - Canada Gap - Search",
+   "grupo": "Greenhouse",
+   "imagen": "imagenes/cu_adobestock-624378758-de3802_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500850653~447669407814~AD_IMAGE"
+  },
+  {
+   "campana": "CU Canada - Canada Gap - Search",
+   "grupo": "Greenhouse",
+   "imagen": "imagenes/cu_adobestock-624378758-de3802_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500850653~447601151431~AD_IMAGE"
+  },
+  {
+   "campana": "CU Canada - Canada Gap - Search",
+   "grupo": "Greenhouse",
+   "imagen": "imagenes/cu_adobestock-452701671-f9f44b_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500850653~447603850618~AD_IMAGE"
+  },
+  {
+   "campana": "CU Canada - Canada Gap - Search",
+   "grupo": "Greenhouse",
+   "imagen": "imagenes/cu_adobestock-452701671-f9f44b_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500850653~447501215156~AD_IMAGE"
+  },
+  {
+   "campana": "CU Canada - Canada Gap - Search",
+   "grupo": "Handling brokerage",
+   "imagen": "imagenes/cu_adobestock-624378758-de3802_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500850693~447669407814~AD_IMAGE"
+  },
+  {
+   "campana": "CU Canada - Canada Gap - Search",
+   "grupo": "Handling brokerage",
+   "imagen": "imagenes/cu_adobestock-624378758-de3802_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500850693~447601151431~AD_IMAGE"
+  },
+  {
+   "campana": "CU Canada - Canada Gap - Search",
+   "grupo": "Handling brokerage",
+   "imagen": "imagenes/cu_adobestock-452701671-f9f44b_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500850693~447603850618~AD_IMAGE"
+  },
+  {
+   "campana": "CU Canada - Canada Gap - Search",
+   "grupo": "Handling brokerage",
+   "imagen": "imagenes/cu_adobestock-452701671-f9f44b_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500850693~447501215156~AD_IMAGE"
+  },
+  {
+   "campana": "CU Canada - Canada Gap - Search",
+   "grupo": "Packing storage",
+   "imagen": "imagenes/cu_adobestock-624378758-de3802_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500851093~447669407814~AD_IMAGE"
+  },
+  {
+   "campana": "CU Canada - Canada Gap - Search",
+   "grupo": "Packing storage",
+   "imagen": "imagenes/cu_adobestock-624378758-de3802_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500851093~447601151431~AD_IMAGE"
+  },
+  {
+   "campana": "CU Canada - Canada Gap - Search",
+   "grupo": "Packing storage",
+   "imagen": "imagenes/cu_adobestock-452701671-f9f44b_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500851093~447603850618~AD_IMAGE"
+  },
+  {
+   "campana": "CU Canada - Canada Gap - Search",
+   "grupo": "Packing storage",
+   "imagen": "imagenes/cu_adobestock-452701671-f9f44b_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500851093~447501215156~AD_IMAGE"
+  },
+  {
+   "campana": "CU Canada - Forestry - Search",
+   "grupo": "Biomass",
+   "imagen": "imagenes/cu_adobestock-78605716-9b4923_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500852813~447603848728~AD_IMAGE"
+  },
+  {
+   "campana": "CU Canada - Forestry - Search",
+   "grupo": "Biomass",
+   "imagen": "imagenes/cu_adobestock-78605716-9b4923_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500852813~447501215165~AD_IMAGE"
+  },
+  {
+   "campana": "CU Canada - Forestry - Search",
+   "grupo": "Biomass",
+   "imagen": "imagenes/cu_adobestock-140205741-a805f2_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500852813~447672064020~AD_IMAGE"
+  },
+  {
+   "campana": "CU Canada - Forestry - Search",
+   "grupo": "Biomass",
+   "imagen": "imagenes/cu_adobestock-140205741-a805f2_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500852813~447603850606~AD_IMAGE"
+  },
+  {
+   "campana": "CU Canada - Forestry - Search",
+   "grupo": "Chain of Custody",
+   "imagen": "imagenes/cu_adobestock-78605716-9b4923_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500852533~447603848728~AD_IMAGE"
+  },
+  {
+   "campana": "CU Canada - Forestry - Search",
+   "grupo": "Chain of Custody",
+   "imagen": "imagenes/cu_adobestock-78605716-9b4923_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500852533~447501215165~AD_IMAGE"
+  },
+  {
+   "campana": "CU Canada - Forestry - Search",
+   "grupo": "Chain of Custody",
+   "imagen": "imagenes/cu_adobestock-140205741-a805f2_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500852533~447672064020~AD_IMAGE"
+  },
+  {
+   "campana": "CU Canada - Forestry - Search",
+   "grupo": "Chain of Custody",
+   "imagen": "imagenes/cu_adobestock-140205741-a805f2_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500852533~447603850606~AD_IMAGE"
+  },
+  {
+   "campana": "CU Canada - Forestry - Search",
+   "grupo": "FSC",
+   "imagen": "imagenes/cu_adobestock-78605716-9b4923_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500852573~447603848728~AD_IMAGE"
+  },
+  {
+   "campana": "CU Canada - Forestry - Search",
+   "grupo": "FSC",
+   "imagen": "imagenes/cu_adobestock-78605716-9b4923_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500852573~447501215165~AD_IMAGE"
+  },
+  {
+   "campana": "CU Canada - Forestry - Search",
+   "grupo": "FSC",
+   "imagen": "imagenes/cu_adobestock-140205741-a805f2_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500852573~447672064020~AD_IMAGE"
+  },
+  {
+   "campana": "CU Canada - Forestry - Search",
+   "grupo": "FSC",
+   "imagen": "imagenes/cu_adobestock-140205741-a805f2_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500852573~447603850606~AD_IMAGE"
+  },
+  {
+   "campana": "CU Canada - Forestry - Search",
+   "grupo": "Forestry cert",
+   "imagen": "imagenes/cu_adobestock-78605716-9b4923_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500852613~447603848728~AD_IMAGE"
+  },
+  {
+   "campana": "CU Canada - Forestry - Search",
+   "grupo": "Forestry cert",
+   "imagen": "imagenes/cu_adobestock-78605716-9b4923_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500852613~447501215165~AD_IMAGE"
+  },
+  {
+   "campana": "CU Canada - Forestry - Search",
+   "grupo": "Forestry cert",
+   "imagen": "imagenes/cu_adobestock-140205741-a805f2_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500852613~447672064020~AD_IMAGE"
+  },
+  {
+   "campana": "CU Canada - Forestry - Search",
+   "grupo": "Forestry cert",
+   "imagen": "imagenes/cu_adobestock-140205741-a805f2_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500852613~447603850606~AD_IMAGE"
+  },
+  {
+   "campana": "CU Canada - Forestry - Search",
+   "grupo": "Legal sourcing",
+   "imagen": "imagenes/cu_adobestock-78605716-9b4923_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500852853~447603848728~AD_IMAGE"
+  },
+  {
+   "campana": "CU Canada - Forestry - Search",
+   "grupo": "Legal sourcing",
+   "imagen": "imagenes/cu_adobestock-78605716-9b4923_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500852853~447501215165~AD_IMAGE"
+  },
+  {
+   "campana": "CU Canada - Forestry - Search",
+   "grupo": "Legal sourcing",
+   "imagen": "imagenes/cu_adobestock-140205741-a805f2_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500852853~447672064020~AD_IMAGE"
+  },
+  {
+   "campana": "CU Canada - Forestry - Search",
+   "grupo": "Legal sourcing",
+   "imagen": "imagenes/cu_adobestock-140205741-a805f2_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500852853~447603850606~AD_IMAGE"
+  },
+  {
+   "campana": "CU Canada - Forestry - Search",
+   "grupo": "PEFC",
+   "imagen": "imagenes/cu_adobestock-78605716-9b4923_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500852773~447603848728~AD_IMAGE"
+  },
+  {
+   "campana": "CU Canada - Forestry - Search",
+   "grupo": "PEFC",
+   "imagen": "imagenes/cu_adobestock-78605716-9b4923_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500852773~447501215165~AD_IMAGE"
+  },
+  {
+   "campana": "CU Canada - Forestry - Search",
+   "grupo": "PEFC",
+   "imagen": "imagenes/cu_adobestock-140205741-a805f2_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500852773~447672064020~AD_IMAGE"
+  },
+  {
+   "campana": "CU Canada - Forestry - Search",
+   "grupo": "PEFC",
+   "imagen": "imagenes/cu_adobestock-140205741-a805f2_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500852773~447603850606~AD_IMAGE"
+  },
+  {
+   "campana": "CU Canada - GLOBALG.A.P. - Search",
+   "grupo": "Chain of Custody",
+   "imagen": "imagenes/cu_agriculture-3ae9fe_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500851853~447603840637~AD_IMAGE"
+  },
+  {
+   "campana": "CU Canada - GLOBALG.A.P. - Search",
+   "grupo": "Chain of Custody",
+   "imagen": "imagenes/cu_agriculture-3ae9fe_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500851853~447672068691~AD_IMAGE"
+  },
+  {
+   "campana": "CU Canada - GLOBALG.A.P. - Search",
+   "grupo": "Chain of Custody",
+   "imagen": "imagenes/cu_adobestock-624378758-de3802_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500851853~447669407814~AD_IMAGE"
+  },
+  {
+   "campana": "CU Canada - GLOBALG.A.P. - Search",
+   "grupo": "Chain of Custody",
+   "imagen": "imagenes/cu_adobestock-624378758-de3802_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500851853~447601151431~AD_IMAGE"
+  },
+  {
+   "campana": "CU Canada - GLOBALG.A.P. - Search",
+   "grupo": "Farm assurance",
+   "imagen": "imagenes/cu_agriculture-3ae9fe_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500851813~447603840637~AD_IMAGE"
+  },
+  {
+   "campana": "CU Canada - GLOBALG.A.P. - Search",
+   "grupo": "Farm assurance",
+   "imagen": "imagenes/cu_agriculture-3ae9fe_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500851813~447672068691~AD_IMAGE"
+  },
+  {
+   "campana": "CU Canada - GLOBALG.A.P. - Search",
+   "grupo": "Farm assurance",
+   "imagen": "imagenes/cu_adobestock-624378758-de3802_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500851813~447669407814~AD_IMAGE"
+  },
+  {
+   "campana": "CU Canada - GLOBALG.A.P. - Search",
+   "grupo": "Farm assurance",
+   "imagen": "imagenes/cu_adobestock-624378758-de3802_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500851813~447601151431~AD_IMAGE"
+  },
+  {
+   "campana": "CU Canada - GLOBALG.A.P. - Search",
+   "grupo": "GLOBALG.A.P audit",
+   "imagen": "imagenes/cu_agriculture-3ae9fe_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500852093~447603840637~AD_IMAGE"
+  },
+  {
+   "campana": "CU Canada - GLOBALG.A.P. - Search",
+   "grupo": "GLOBALG.A.P audit",
+   "imagen": "imagenes/cu_agriculture-3ae9fe_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500852093~447672068691~AD_IMAGE"
+  },
+  {
+   "campana": "CU Canada - GLOBALG.A.P. - Search",
+   "grupo": "GLOBALG.A.P audit",
+   "imagen": "imagenes/cu_adobestock-624378758-de3802_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500852093~447669407814~AD_IMAGE"
+  },
+  {
+   "campana": "CU Canada - GLOBALG.A.P. - Search",
+   "grupo": "GLOBALG.A.P audit",
+   "imagen": "imagenes/cu_adobestock-624378758-de3802_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500852093~447601151431~AD_IMAGE"
+  },
+  {
+   "campana": "CU Canada - GLOBALG.A.P. - Search",
+   "grupo": "GLOBALG.A.P cert",
+   "imagen": "imagenes/cu_agriculture-3ae9fe_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500852053~447603840637~AD_IMAGE"
+  },
+  {
+   "campana": "CU Canada - GLOBALG.A.P. - Search",
+   "grupo": "GLOBALG.A.P cert",
+   "imagen": "imagenes/cu_agriculture-3ae9fe_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500852053~447672068691~AD_IMAGE"
+  },
+  {
+   "campana": "CU Canada - GLOBALG.A.P. - Search",
+   "grupo": "GLOBALG.A.P cert",
+   "imagen": "imagenes/cu_adobestock-624378758-de3802_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500852053~447669407814~AD_IMAGE"
+  },
+  {
+   "campana": "CU Canada - GLOBALG.A.P. - Search",
+   "grupo": "GLOBALG.A.P cert",
+   "imagen": "imagenes/cu_adobestock-624378758-de3802_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500852053~447601151431~AD_IMAGE"
+  },
+  {
+   "campana": "CU Canada - GLOBALG.A.P. - Search",
+   "grupo": "IFA",
+   "imagen": "imagenes/cu_agriculture-3ae9fe_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500851893~447603840637~AD_IMAGE"
+  },
+  {
+   "campana": "CU Canada - GLOBALG.A.P. - Search",
+   "grupo": "IFA",
+   "imagen": "imagenes/cu_agriculture-3ae9fe_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500851893~447672068691~AD_IMAGE"
+  },
+  {
+   "campana": "CU Canada - GLOBALG.A.P. - Search",
+   "grupo": "IFA",
+   "imagen": "imagenes/cu_adobestock-624378758-de3802_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500851893~447669407814~AD_IMAGE"
+  },
+  {
+   "campana": "CU Canada - GLOBALG.A.P. - Search",
+   "grupo": "IFA",
+   "imagen": "imagenes/cu_adobestock-624378758-de3802_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500851893~447601151431~AD_IMAGE"
+  },
+  {
+   "campana": "CU Canada - Smeta - Search",
+   "grupo": "Smeta",
+   "imagen": "imagenes/cu_adobestock-624378758-de3802_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500850613~447669407814~AD_IMAGE"
+  },
+  {
+   "campana": "CU Canada - Smeta - Search",
+   "grupo": "Smeta",
+   "imagen": "imagenes/cu_adobestock-624378758-de3802_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500850613~447601151431~AD_IMAGE"
+  },
+  {
+   "campana": "CU Canada - Canada Gap - Search",
+   "grupo": "CanadaGAP audit",
+   "imagen": "imagenes/cu_food-4-34031d_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500850933~447603840925~AD_IMAGE"
+  },
+  {
+   "campana": "CU Canada - Canada Gap - Search",
+   "grupo": "CanadaGAP audit",
+   "imagen": "imagenes/cu_food-4-34031d_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500850933~447672064455~AD_IMAGE"
+  },
+  {
+   "campana": "CU Canada - Canada Gap - Search",
+   "grupo": "CanadaGAP cert",
+   "imagen": "imagenes/cu_food-4-34031d_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500850893~447603840925~AD_IMAGE"
+  },
+  {
+   "campana": "CU Canada - Canada Gap - Search",
+   "grupo": "CanadaGAP cert",
+   "imagen": "imagenes/cu_food-4-34031d_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500850893~447672064455~AD_IMAGE"
+  },
+  {
+   "campana": "CU Canada - Canada Gap - Search",
+   "grupo": "Fresh produce",
+   "imagen": "imagenes/cu_food-4-34031d_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500850853~447603840925~AD_IMAGE"
+  },
+  {
+   "campana": "CU Canada - Canada Gap - Search",
+   "grupo": "Fresh produce",
+   "imagen": "imagenes/cu_food-4-34031d_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500850853~447672064455~AD_IMAGE"
+  },
+  {
+   "campana": "CU Canada - Canada Gap - Search",
+   "grupo": "Greenhouse",
+   "imagen": "imagenes/cu_food-4-34031d_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500850653~447603840925~AD_IMAGE"
+  },
+  {
+   "campana": "CU Canada - Canada Gap - Search",
+   "grupo": "Greenhouse",
+   "imagen": "imagenes/cu_food-4-34031d_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500850653~447672064455~AD_IMAGE"
+  },
+  {
+   "campana": "CU Canada - Canada Gap - Search",
+   "grupo": "Handling brokerage",
+   "imagen": "imagenes/cu_food-4-34031d_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500850693~447603840925~AD_IMAGE"
+  },
+  {
+   "campana": "CU Canada - Canada Gap - Search",
+   "grupo": "Handling brokerage",
+   "imagen": "imagenes/cu_food-4-34031d_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500850693~447672064455~AD_IMAGE"
+  },
+  {
+   "campana": "CU Canada - Canada Gap - Search",
+   "grupo": "Packing storage",
+   "imagen": "imagenes/cu_food-4-34031d_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500851093~447603840925~AD_IMAGE"
+  },
+  {
+   "campana": "CU Canada - Canada Gap - Search",
+   "grupo": "Packing storage",
+   "imagen": "imagenes/cu_food-4-34031d_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500851093~447672064455~AD_IMAGE"
+  },
+  {
+   "campana": "CU Canada - Forestry - Search",
+   "grupo": "Biomass",
+   "imagen": "imagenes/cu_wood-trunks-1032461-960-720-a31d24_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500852813~447603851866~AD_IMAGE"
+  },
+  {
+   "campana": "CU Canada - Forestry - Search",
+   "grupo": "Biomass",
+   "imagen": "imagenes/cu_wood-trunks-1032461-960-720-a31d24_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500852813~447603849637~AD_IMAGE"
+  },
+  {
+   "campana": "CU Canada - Forestry - Search",
+   "grupo": "Chain of Custody",
+   "imagen": "imagenes/cu_wood-trunks-1032461-960-720-a31d24_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500852533~447603851866~AD_IMAGE"
+  },
+  {
+   "campana": "CU Canada - Forestry - Search",
+   "grupo": "Chain of Custody",
+   "imagen": "imagenes/cu_wood-trunks-1032461-960-720-a31d24_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500852533~447603849637~AD_IMAGE"
+  },
+  {
+   "campana": "CU Canada - Forestry - Search",
+   "grupo": "FSC",
+   "imagen": "imagenes/cu_wood-trunks-1032461-960-720-a31d24_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500852573~447603851866~AD_IMAGE"
+  },
+  {
+   "campana": "CU Canada - Forestry - Search",
+   "grupo": "FSC",
+   "imagen": "imagenes/cu_wood-trunks-1032461-960-720-a31d24_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500852573~447603849637~AD_IMAGE"
+  },
+  {
+   "campana": "CU Canada - Forestry - Search",
+   "grupo": "Forestry cert",
+   "imagen": "imagenes/cu_wood-trunks-1032461-960-720-a31d24_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500852613~447603851866~AD_IMAGE"
+  },
+  {
+   "campana": "CU Canada - Forestry - Search",
+   "grupo": "Forestry cert",
+   "imagen": "imagenes/cu_wood-trunks-1032461-960-720-a31d24_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500852613~447603849637~AD_IMAGE"
+  },
+  {
+   "campana": "CU Canada - Forestry - Search",
+   "grupo": "Legal sourcing",
+   "imagen": "imagenes/cu_wood-trunks-1032461-960-720-a31d24_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500852853~447603851866~AD_IMAGE"
+  },
+  {
+   "campana": "CU Canada - Forestry - Search",
+   "grupo": "Legal sourcing",
+   "imagen": "imagenes/cu_wood-trunks-1032461-960-720-a31d24_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500852853~447603849637~AD_IMAGE"
+  },
+  {
+   "campana": "CU Canada - Forestry - Search",
+   "grupo": "PEFC",
+   "imagen": "imagenes/cu_wood-trunks-1032461-960-720-a31d24_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500852773~447603851866~AD_IMAGE"
+  },
+  {
+   "campana": "CU Canada - Forestry - Search",
+   "grupo": "PEFC",
+   "imagen": "imagenes/cu_wood-trunks-1032461-960-720-a31d24_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500852773~447603849637~AD_IMAGE"
+  },
+  {
+   "campana": "CU Canada - Smeta - Search",
+   "grupo": "Smeta",
+   "imagen": "imagenes/cu_erik-ohsmhhk-bb0-unsplash-424202_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500850613~447501217772~AD_IMAGE"
+  },
+  {
+   "campana": "CU Canada - Smeta - Search",
+   "grupo": "Smeta",
+   "imagen": "imagenes/cu_erik-ohsmhhk-bb0-unsplash-424202_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500850613~447672069006~AD_IMAGE"
+  },
+  {
+   "campana": "CU Canada - Smeta - Search",
+   "grupo": "Smeta",
+   "imagen": "imagenes/cu_pexels-quang-nguyen-vinh-4543993-8e0169_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500850613~447601143544~AD_IMAGE"
+  },
+  {
+   "campana": "CU Canada - Smeta - Search",
+   "grupo": "Smeta",
+   "imagen": "imagenes/cu_pexels-quang-nguyen-vinh-4543993-8e0169_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500850613~447601132519~AD_IMAGE"
+  },
+  {
+   "campana": "CU Canada- Aqua / Fisheries - Search",
+   "grupo": "ASC",
+   "imagen": "imagenes/cu_aquaculture-and-fisheries-2-3a5f5c_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500853973~447603849622~AD_IMAGE"
+  },
+  {
+   "campana": "CU Canada- Aqua / Fisheries - Search",
+   "grupo": "ASC",
+   "imagen": "imagenes/cu_aquaculture-and-fisheries-2-3a5f5c_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500853973~447603851848~AD_IMAGE"
+  },
+  {
+   "campana": "CU Canada- Aqua / Fisheries - Search",
+   "grupo": "Aqua certification",
+   "imagen": "imagenes/cu_aquaculture-and-fisheries-2-3a5f5c_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500853773~447603849622~AD_IMAGE"
+  },
+  {
+   "campana": "CU Canada- Aqua / Fisheries - Search",
+   "grupo": "Aqua certification",
+   "imagen": "imagenes/cu_aquaculture-and-fisheries-2-3a5f5c_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500853773~447603851848~AD_IMAGE"
+  },
+  {
+   "campana": "CU Canada- Aqua / Fisheries - Search",
+   "grupo": "BAP",
+   "imagen": "imagenes/cu_aquaculture-and-fisheries-2-3a5f5c_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500853813~447603849622~AD_IMAGE"
+  },
+  {
+   "campana": "CU Canada- Aqua / Fisheries - Search",
+   "grupo": "BAP",
+   "imagen": "imagenes/cu_aquaculture-and-fisheries-2-3a5f5c_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500853813~447603851848~AD_IMAGE"
+  },
+  {
+   "campana": "CU Canada- Aqua / Fisheries - Search",
+   "grupo": "MSC",
+   "imagen": "imagenes/cu_aquaculture-and-fisheries-2-3a5f5c_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500854013~447603849622~AD_IMAGE"
+  },
+  {
+   "campana": "CU Canada- Aqua / Fisheries - Search",
+   "grupo": "MSC",
+   "imagen": "imagenes/cu_aquaculture-and-fisheries-2-3a5f5c_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500854013~447603851848~AD_IMAGE"
+  },
+  {
+   "campana": "CU Canada- Aqua / Fisheries - Search",
+   "grupo": "Seafood traceability",
+   "imagen": "imagenes/cu_aquaculture-and-fisheries-2-3a5f5c_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500854053~447603849622~AD_IMAGE"
+  },
+  {
+   "campana": "CU Canada- Aqua / Fisheries - Search",
+   "grupo": "Seafood traceability",
+   "imagen": "imagenes/cu_aquaculture-and-fisheries-2-3a5f5c_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500854053~447603851848~AD_IMAGE"
+  }
+ ]
+}
