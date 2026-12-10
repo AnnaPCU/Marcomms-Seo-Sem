@@ -1,0 +1,345 @@
+{
+ "cuenta": "1606422184",
+ "csv": "campanas/imagenes-search-2026-12/cu/imagenes_editor_cu.csv",
+ "fecha": "2026-12-10T16:44:06",
+ "imagenes": [
+  {
+   "nombre": "cu_adobestock-128206740-d15678_191x1",
+   "recurso": "customers/1606422184/assets/447601167991"
+  },
+  {
+   "nombre": "cu_adobestock-128206740-d15678_1x1",
+   "recurso": "customers/1606422184/assets/447669407796"
+  },
+  {
+   "nombre": "cu_adobestock-14721611-17f699_191x1",
+   "recurso": "customers/1606422184/assets/447601175854"
+  },
+  {
+   "nombre": "cu_adobestock-14721611-17f699_1x1",
+   "recurso": "customers/1606422184/assets/447498469679"
+  },
+  {
+   "nombre": "cu_adobestock-267678687-17d104_191x1",
+   "recurso": "customers/1606422184/assets/447669407799"
+  },
+  {
+   "nombre": "cu_adobestock-267678687-17d104_1x1",
+   "recurso": "customers/1606422184/assets/447601148236"
+  },
+  {
+   "nombre": "cu_adobestock-363114860-cac75e_191x1",
+   "recurso": "customers/1606422184/assets/447601151425"
+  },
+  {
+   "nombre": "cu_adobestock-363114860-cac75e_1x1",
+   "recurso": "customers/1606422184/assets/447601175857"
+  },
+  {
+   "nombre": "cu_adobestock-55775771-1fdc92_191x1",
+   "recurso": "customers/1606422184/assets/447601144171"
+  },
+  {
+   "nombre": "cu_adobestock-55775771-1fdc92_1x1",
+   "recurso": "customers/1606422184/assets/447669407811"
+  },
+  {
+   "nombre": "cu_adobestock-624378758-de3802_191x1",
+   "recurso": "customers/1606422184/assets/447601151431"
+  },
+  {
+   "nombre": "cu_adobestock-624378758-de3802_1x1",
+   "recurso": "customers/1606422184/assets/447669407814"
+  },
+  {
+   "nombre": "cu_forest-4-557c8a_191x1",
+   "recurso": "customers/1606422184/assets/447498371423"
+  },
+  {
+   "nombre": "cu_forest-4-557c8a_1x1",
+   "recurso": "customers/1606422184/assets/447601175878"
+  },
+  {
+   "nombre": "cu_pexels-krizjohn-rosales-761297-367932_191x1",
+   "recurso": "customers/1606422184/assets/447669407817"
+  },
+  {
+   "nombre": "cu_pexels-krizjohn-rosales-761297-367932_1x1",
+   "recurso": "customers/1606422184/assets/447601175881"
+  },
+  {
+   "nombre": "cu_pexels-red-zeppelin-4148472-0326e5_191x1",
+   "recurso": "customers/1606422184/assets/447601168165"
+  },
+  {
+   "nombre": "cu_pexels-red-zeppelin-4148472-0326e5_1x1",
+   "recurso": "customers/1606422184/assets/447601184836"
+  },
+  {
+   "nombre": "cu_pexels-rodion-kutsaiev-17346092-74a03f_191x1",
+   "recurso": "customers/1606422184/assets/447601168168"
+  },
+  {
+   "nombre": "cu_pexels-rodion-kutsaiev-17346092-74a03f_1x1",
+   "recurso": "customers/1606422184/assets/447498448094"
+  },
+  {
+   "nombre": "cu_pexels-ulrick-trappschuh-15407739-4babe4_191x1",
+   "recurso": "customers/1606422184/assets/447601185094"
+  },
+  {
+   "nombre": "cu_pexels-ulrick-trappschuh-15407739-4babe4_1x1",
+   "recurso": "customers/1606422184/assets/447601168354"
+  },
+  {
+   "nombre": "cu_plastic-91e101_191x1",
+   "recurso": "customers/1606422184/assets/447601148326"
+  },
+  {
+   "nombre": "cu_plastic-91e101_1x1",
+   "recurso": "customers/1606422184/assets/447601168357"
+  }
+ ],
+ "vinculos": [
+  {
+   "campana": "CU Portugal - Bioenergia - Search",
+   "grupo": "ISCC",
+   "imagen": "imagenes/cu_adobestock-128206740-d15678_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500855453~447669407796~AD_IMAGE"
+  },
+  {
+   "campana": "CU Portugal - Bioenergia - Search",
+   "grupo": "ISCC",
+   "imagen": "imagenes/cu_adobestock-128206740-d15678_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500855453~447601167991~AD_IMAGE"
+  },
+  {
+   "campana": "CU Portugal - Biomasa - Search",
+   "grupo": "SURE",
+   "imagen": "imagenes/cu_adobestock-363114860-cac75e_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500855413~447601175857~AD_IMAGE"
+  },
+  {
+   "campana": "CU Portugal - Biomasa - Search",
+   "grupo": "SURE",
+   "imagen": "imagenes/cu_adobestock-363114860-cac75e_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500855413~447601151425~AD_IMAGE"
+  },
+  {
+   "campana": "CU Portugal - GMP+ - SEARCH",
+   "grupo": "Certificación",
+   "imagen": "imagenes/cu_adobestock-267678687-17d104_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500849973~447601148236~AD_IMAGE"
+  },
+  {
+   "campana": "CU Portugal - GMP+ - SEARCH",
+   "grupo": "Certificación",
+   "imagen": "imagenes/cu_adobestock-267678687-17d104_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500849973~447669407799~AD_IMAGE"
+  },
+  {
+   "campana": "CU Portugal - GMP+ - SEARCH",
+   "grupo": "Feed Safety",
+   "imagen": "imagenes/cu_adobestock-267678687-17d104_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500850133~447601148236~AD_IMAGE"
+  },
+  {
+   "campana": "CU Portugal - GMP+ - SEARCH",
+   "grupo": "Feed Safety",
+   "imagen": "imagenes/cu_adobestock-267678687-17d104_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500850133~447669407799~AD_IMAGE"
+  },
+  {
+   "campana": "CU Portugal - GMP+ - SEARCH",
+   "grupo": "Renovacion / Transferencia",
+   "imagen": "imagenes/cu_adobestock-267678687-17d104_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500850173~447601148236~AD_IMAGE"
+  },
+  {
+   "campana": "CU Portugal - GMP+ - SEARCH",
+   "grupo": "Renovacion / Transferencia",
+   "imagen": "imagenes/cu_adobestock-267678687-17d104_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500850173~447669407799~AD_IMAGE"
+  },
+  {
+   "campana": "CU Portugal - Textile - Search",
+   "grupo": "GOTS",
+   "imagen": "imagenes/cu_adobestock-201320952-67b13a_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500856173~447601106896~AD_IMAGE"
+  },
+  {
+   "campana": "CU Portugal - Textile - Search",
+   "grupo": "GOTS",
+   "imagen": "imagenes/cu_adobestock-201320952-67b13a_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500856173~447601123969~AD_IMAGE"
+  },
+  {
+   "campana": "CU Portugal - Textile - Search",
+   "grupo": "Higg FEM",
+   "imagen": "imagenes/cu_adobestock-14721611-17f699_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500856133~447498469679~AD_IMAGE"
+  },
+  {
+   "campana": "CU Portugal - Textile - Search",
+   "grupo": "Higg FEM",
+   "imagen": "imagenes/cu_adobestock-14721611-17f699_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500856133~447601175854~AD_IMAGE"
+  },
+  {
+   "campana": "CU Portugal - Forestal - Search",
+   "grupo": "FSC",
+   "imagen": "imagenes/cu_forest-4-557c8a_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/204560282609~447601175878~AD_IMAGE"
+  },
+  {
+   "campana": "CU Portugal - Forestal - Search",
+   "grupo": "FSC",
+   "imagen": "imagenes/cu_forest-4-557c8a_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/204560282609~447498371423~AD_IMAGE"
+  },
+  {
+   "campana": "CU Portugal - Plasticos - Search",
+   "grupo": "RecyClass",
+   "imagen": "imagenes/cu_pexels-krizjohn-rosales-761297-367932_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500856893~447601175881~AD_IMAGE"
+  },
+  {
+   "campana": "CU Portugal - Plasticos - Search",
+   "grupo": "RecyClass",
+   "imagen": "imagenes/cu_pexels-krizjohn-rosales-761297-367932_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500856893~447669407817~AD_IMAGE"
+  },
+  {
+   "campana": "CU Portugal - Plasticos - Search",
+   "grupo": "UNE 15343",
+   "imagen": "imagenes/cu_adobestock-55775771-1fdc92_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500856853~447669407811~AD_IMAGE"
+  },
+  {
+   "campana": "CU Portugal - Plasticos - Search",
+   "grupo": "UNE 15343",
+   "imagen": "imagenes/cu_adobestock-55775771-1fdc92_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500856853~447601144171~AD_IMAGE"
+  },
+  {
+   "campana": "CU Portugal - Smeta - Search",
+   "grupo": "Smeta",
+   "imagen": "imagenes/cu_adobestock-624378758-de3802_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500855933~447669407814~AD_IMAGE"
+  },
+  {
+   "campana": "CU Portugal - Smeta - Search",
+   "grupo": "Smeta",
+   "imagen": "imagenes/cu_adobestock-624378758-de3802_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500855933~447601151431~AD_IMAGE"
+  },
+  {
+   "campana": "CU Portugal - Textile - Search",
+   "grupo": "GRS",
+   "imagen": "imagenes/cu_adobestock-55775771-77d752_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500855973~447498446999~AD_IMAGE"
+  },
+  {
+   "campana": "CU Portugal - Textile - Search",
+   "grupo": "GRS",
+   "imagen": "imagenes/cu_adobestock-55775771-77d752_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500855973~447669397734~AD_IMAGE"
+  },
+  {
+   "campana": "CU Portugal - Biomasa - Search",
+   "grupo": "SURE",
+   "imagen": "imagenes/cu_pexels-red-zeppelin-4148472-0326e5_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500855413~447601184836~AD_IMAGE"
+  },
+  {
+   "campana": "CU Portugal - Biomasa - Search",
+   "grupo": "SURE",
+   "imagen": "imagenes/cu_pexels-red-zeppelin-4148472-0326e5_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500855413~447601168165~AD_IMAGE"
+  },
+  {
+   "campana": "CU Portugal - Forestal - Search",
+   "grupo": "FSC",
+   "imagen": "imagenes/cu_pexels-rodion-kutsaiev-17346092-74a03f_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/204560282609~447498448094~AD_IMAGE"
+  },
+  {
+   "campana": "CU Portugal - Forestal - Search",
+   "grupo": "FSC",
+   "imagen": "imagenes/cu_pexels-rodion-kutsaiev-17346092-74a03f_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/204560282609~447601168168~AD_IMAGE"
+  },
+  {
+   "campana": "CU Portugal - Forestal - Search",
+   "grupo": "PEFC",
+   "imagen": "imagenes/cu_pexels-paula-128639-a794c0_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500855253~447669398343~AD_IMAGE"
+  },
+  {
+   "campana": "CU Portugal - Forestal - Search",
+   "grupo": "PEFC",
+   "imagen": "imagenes/cu_pexels-paula-128639-a794c0_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500855253~447498466676~AD_IMAGE"
+  },
+  {
+   "campana": "CU Portugal - Smeta - Search",
+   "grupo": "Smeta",
+   "imagen": "imagenes/cu_pexels-safari-consoler-15897036-0eda79_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500855933~447498466685~AD_IMAGE"
+  },
+  {
+   "campana": "CU Portugal - Smeta - Search",
+   "grupo": "Smeta",
+   "imagen": "imagenes/cu_pexels-safari-consoler-15897036-0eda79_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500855933~447601124074~AD_IMAGE"
+  },
+  {
+   "campana": "CU Portugal - Smeta - Search",
+   "grupo": "Smeta",
+   "imagen": "imagenes/cu_pexels-quang-nguyen-vinh-4543993-8e0169_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500855933~447601143544~AD_IMAGE"
+  },
+  {
+   "campana": "CU Portugal - Smeta - Search",
+   "grupo": "Smeta",
+   "imagen": "imagenes/cu_pexels-quang-nguyen-vinh-4543993-8e0169_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500855933~447601132519~AD_IMAGE"
+  },
+  {
+   "campana": "CU Portugal - Forestal - Search",
+   "grupo": "PEFC",
+   "imagen": "imagenes/cu_pexels-ulrick-trappschuh-15407739-4babe4_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500855253~447601168354~AD_IMAGE"
+  },
+  {
+   "campana": "CU Portugal - Forestal - Search",
+   "grupo": "PEFC",
+   "imagen": "imagenes/cu_pexels-ulrick-trappschuh-15407739-4babe4_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500855253~447601185094~AD_IMAGE"
+  },
+  {
+   "campana": "CU Portugal - Plasticos - Search",
+   "grupo": "RecyClass",
+   "imagen": "imagenes/cu_plastic-91e101_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500856893~447601168357~AD_IMAGE"
+  },
+  {
+   "campana": "CU Portugal - Plasticos - Search",
+   "grupo": "RecyClass",
+   "imagen": "imagenes/cu_plastic-91e101_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500856893~447601148326~AD_IMAGE"
+  },
+  {
+   "campana": "CU Portugal - Textile - Search",
+   "grupo": "Higg FEM",
+   "imagen": "imagenes/cu_textiles-sale-8bec42_1x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500856133~447498467999~AD_IMAGE"
+  },
+  {
+   "campana": "CU Portugal - Textile - Search",
+   "grupo": "Higg FEM",
+   "imagen": "imagenes/cu_textiles-sale-8bec42_191x1.jpg",
+   "recurso": "customers/1606422184/adGroupAssets/198500856133~447601124188~AD_IMAGE"
+  }
+ ]
+}

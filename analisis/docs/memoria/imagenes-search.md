@@ -19,6 +19,10 @@ la extracción masiva desde la landing de cada anuncio.
   todas las campañas «CU Argentina - » (84 vínculos en 21 grupos, 56 imágenes), todas en revisión de Google. Sin subir,
   a la espera de su decisión: «PCU - Argentina» ISO 27001 (8 vínculos), CU España, Portugal, Canadá y Estados Unidos
   (212) y Peterson Solutions (186).
+- 10 dic 2026, con el OK de Anna para «todas las activas», en tandas verificadas (`--solo-activos --verificar`):
+  CU España 42 vínculos (15 grupos, 34 imágenes) y CU Portugal 40 (13 grupos, 24 nuevas + 12 reutilizadas de España),
+  42/42 y 40/40 en la cuenta. Pendientes de esa misma autorización: CU Canadá 108, CU Estados Unidos 14,
+  PCU Argentina y España ISO 27001 16, y Peterson Solutions (CSV aparte) 186.
 - Antes de esa prueba la cuenta no tenía ninguna imagen vinculada a campañas ni grupos.
 - Al 9 dic 2026 las 84 están ELIGIBLE (aprobadas) y sirviendo: 303 impresiones y 11 clics del 5 al 9 dic. En la
   interfaz no aparecen dentro del anuncio (el RSA solo tiene títulos y descripciones): son recursos del grupo que Google

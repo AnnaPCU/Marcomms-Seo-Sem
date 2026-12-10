@@ -12,6 +12,10 @@ con su CSV.
         sube de verdad, solo ese grupo
   python scripts/ads_imagenes_subir.py <csv> --prefijo "CU Argentina - " --aplicar
         sube de verdad las campañas cuyo nombre empieza así
+  python scripts/ads_imagenes_subir.py <csv> --prefijo "CU España - " --solo-activos --verificar
+        solo lectura: compara lo que pide el CSV con lo que hay en la cuenta (faltan, de más, estado)
+
+--solo-activos deja afuera los grupos que hoy no tienen campaña, grupo y al menos un anuncio habilitados.
 
 ESCRIBE EN LA CUENTA EN VIVO cuando lleva --aplicar: hace falta un «sí» explícito de quien administra la cuenta para
 cada tanda. Sin --aplicar no cambia nada. Es idempotente: no repite imágenes ni vínculos que ya existen. Cada corrida
@@ -62,12 +66,45 @@ def deshacer(ruta):
     return 0
 
 
+def verificar(svc, cid, filas):
+    """Solo lectura: lo que pide el CSV contra los vínculos AD_IMAGE que hay en la cuenta para esos grupos."""
+    import collections
+    nombre = lambda ruta: os.path.splitext(os.path.basename(ruta))[0]  # noqa: E731
+    esperado = {(f["Campaign"], f["Ad group"], nombre(f["Image"])) for f in filas}
+    grupos = {(f["Campaign"], f["Ad group"]) for f in filas}
+    hay, estados, automaticas = set(), collections.Counter(), 0
+    for r in consulta(svc, cid, "SELECT campaign.name, ad_group.name, asset.name, ad_group_asset.source, "
+                                "ad_group_asset.primary_status FROM ad_group_asset WHERE ad_group_asset.field_type = "
+                                "'AD_IMAGE' AND ad_group_asset.status != 'REMOVED'"):
+        if (r.campaign.name, r.ad_group.name) not in grupos:
+            continue
+        if r.ad_group_asset.source.name != "ADVERTISER":
+            automaticas += 1
+            continue
+        k = (r.campaign.name, r.ad_group.name, r.asset.name)
+        hay.add(k)
+        if k in esperado:
+            estados[r.ad_group_asset.primary_status.name] += 1
+    faltan, sobran = sorted(esperado - hay), sorted(hay - esperado)
+    print(f"Verificación · {len(grupos)} grupos · esperados {len(esperado)} · en la cuenta {len(esperado & hay)} · "
+          f"faltan {len(faltan)} · de más {len(sobran)} · automáticas de Google en esos grupos {automaticas}")
+    print("  estado de los vínculos:", dict(estados))
+    for k in faltan[:20]:
+        print("  falta:", " | ".join(k))
+    for k in sobran[:20]:
+        print("  de más:", " | ".join(k))
+    return 1 if faltan or sobran else 0
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("csv", nargs="?")
     ap.add_argument("--grupo", action="append", help='limitar a "Campaña|Grupo" (se puede repetir)')
     ap.add_argument("--prefijo", help='limitar a las campañas cuyo nombre empieza así, p. ej. "CU Argentina - "')
     ap.add_argument("--aplicar", action="store_true", help="escribir en la cuenta; sin esto solo valida")
+    ap.add_argument("--solo-activos", action="store_true",
+                    help="solo grupos con campaña, grupo y al menos un anuncio habilitados hoy")
+    ap.add_argument("--verificar", action="store_true", help="solo lectura: compara el CSV con la cuenta")
     ap.add_argument("--deshacer", help="registro de una subida anterior: quita los vínculos que creó")
     a = ap.parse_args()
     if a.deshacer:
@@ -92,6 +129,18 @@ def main():
     grupos = {(r.campaign.name, r.ad_group.name): r.ad_group.resource_name for r in consulta(
         svc, cid, "SELECT campaign.name, ad_group.name, ad_group.resource_name FROM ad_group "
                   "WHERE campaign.status != 'REMOVED' AND ad_group.status != 'REMOVED'")}
+    if a.solo_activos:
+        activos = {(r.campaign.name, r.ad_group.name) for r in consulta(
+            svc, cid, "SELECT campaign.name, ad_group.name FROM ad_group_ad WHERE campaign.status = 'ENABLED' "
+                      "AND ad_group.status = 'ENABLED' AND ad_group_ad.status = 'ENABLED'")}
+        fuera = sorted({(f["Campaign"], f["Ad group"]) for f in filas} - activos)
+        for g in fuera:
+            print(f"  fuera (no activo hoy): {g[0]} | {g[1]}")
+        filas = [f for f in filas if (f["Campaign"], f["Ad group"]) in activos]
+        if not filas:
+            sys.exit("No hay filas de grupos activos.")
+    if a.verificar:
+        return verificar(svc, cid, filas)
     sin_grupo = sorted({(f["Campaign"], f["Ad group"]) for f in filas} - set(grupos))
     if sin_grupo:
         sys.exit(f"Grupos del CSV que no existen en la cuenta: {sin_grupo}")
