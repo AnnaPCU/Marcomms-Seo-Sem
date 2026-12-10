@@ -1,10 +1,13 @@
 /**
  * Diálogo antes de cerrar una recomendación. Al descartarla pide el motivo (obligatorio); al pasarla a «hecha» ofrece
- * dejar un comentario (opcional: se puede confirmar en blanco).
+ * dejar un comentario (opcional: se puede confirmar en blanco). El comentario va firmado por el responsable de la tarjeta;
+ * si no tiene, se pide elegir quién comenta.
  */
 import { useState } from 'react';
 import { createPortal } from 'react-dom';
+import type { Responsable } from '@/lib/database.types';
 import { Boton } from '@/components/shared/Ui';
+import { ElegirAutor } from './Comentarios';
 
 type Modo = 'descartada' | 'hecha';
 
@@ -26,25 +29,31 @@ const TEXTOS: Record<Modo, { titulo: string; etiqueta: string; placeholder: stri
 export default function MotivoDescarte({
   titulo,
   modo = 'descartada',
+  responsable = null,
   onCancelar,
   onConfirmar,
 }: {
   titulo: string;
   modo?: Modo;
+  /** Responsable de la tarjeta: firma el comentario de «hecha». */
+  responsable?: Responsable | null;
   onCancelar: () => void;
-  /** En «hecha» llega vacío si no se escribió nada. */
-  onConfirmar: (texto: string) => void;
+  /** En «hecha» el texto llega vacío si no se escribió nada; `autor` firma el comentario. */
+  onConfirmar: (texto: string, autor: Responsable | null) => void;
 }) {
   const [texto, setTexto] = useState('');
+  const [autorElegido, setAutorElegido] = useState<Responsable | null>(null);
   const t = TEXTOS[modo];
   const obligatorio = modo === 'descartada';
-  const listo = !obligatorio || !!texto.trim();
+  const pideAutor = !obligatorio && !!texto.trim() && !responsable;
+  const autor = responsable ?? autorElegido;
+  const listo = obligatorio ? !!texto.trim() : !pideAutor || !!autorElegido;
   return createPortal(
     <div className="fixed inset-0 z-50 flex items-center justify-center bg-mc-fuerte/40 p-4" role="dialog" aria-modal="true">
       <form
         onSubmit={(e) => {
           e.preventDefault();
-          if (listo) onConfirmar(texto.trim());
+          if (listo) onConfirmar(texto.trim(), autor);
         }}
         className="w-full max-w-md rounded-card bg-mc-sup p-5 shadow-card animate-fade-in"
       >
@@ -63,6 +72,12 @@ export default function MotivoDescarte({
           placeholder={t.placeholder}
           className="mt-1 w-full rounded-lg border border-mc-hair bg-mc-sup px-3 py-2 text-sm focus:border-mc-blue focus:outline-none"
         />
+        {pideAutor && (
+          <div className="mt-2">
+            <ElegirAutor valor={autorElegido} onChange={setAutorElegido} />
+          </div>
+        )}
+        {!obligatorio && !!texto.trim() && responsable && <p className="mt-1 text-[12px] text-mc-grey">Comenta {responsable}</p>}
         <div className="mt-4 flex justify-end gap-2">
           <Boton onClick={onCancelar}>Cancelar</Boton>
           <Boton tipo={obligatorio ? 'peligro' : 'primario'} type="submit" disabled={!listo}>

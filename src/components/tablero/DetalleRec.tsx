@@ -266,7 +266,7 @@ export default function DetalleRec({
             )}
           </section>
 
-          <Comentarios recId={rec.id} estado={rec.estado} />
+          <Comentarios recId={rec.id} estado={rec.estado} responsable={rec.responsable} />
         </div>
       </aside>
     </div>,

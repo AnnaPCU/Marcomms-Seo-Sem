@@ -65,12 +65,12 @@ export default function Tablero({ recomendaciones, contexto, aplicarLocal }: Pro
   const [error, setError] = useState<string | null>(null);
   const sensores = useSensors(useSensor(PointerSensor, { activationConstraint: { distance: 6 } }));
 
-  async function mover(rec: Recomendacion, a: Estado, motivo?: string) {
+  async function mover(rec: Recomendacion, a: Estado, motivo?: string, autorComentario?: Responsable | null) {
     if (rec.estado === a) return;
     const antes = rec.estado;
     aplicarLocal((prev) => prev.map((r) => (r.id === rec.id ? { ...r, estado: a, motivoDescarte: a === 'descartada' ? (motivo ?? null) : null } : r)));
     try {
-      await cambiarEstado(rec, a, 'Equipo MarComms', motivo);
+      await cambiarEstado(rec, a, 'Equipo MarComms', motivo, autorComentario ?? rec.responsable);
       setError(null);
     } catch (e) {
       aplicarLocal((prev) => prev.map((r) => (r.id === rec.id ? { ...r, estado: antes } : r)));
@@ -149,11 +149,12 @@ export default function Tablero({ recomendaciones, contexto, aplicarLocal }: Pro
         <MotivoDescarte
           titulo={pendiente.rec.titulo}
           modo={pendiente.a}
+          responsable={pendiente.rec.responsable}
           onCancelar={() => setPendiente(null)}
-          onConfirmar={(texto) => {
+          onConfirmar={(texto, autor) => {
             const { rec, a } = pendiente;
             setPendiente(null);
-            void mover(rec, a, texto || undefined);
+            void mover(rec, a, texto || undefined, autor);
           }}
         />
       )}
